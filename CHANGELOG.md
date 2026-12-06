@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-06
+
 ### Added
 
 - **Four house styles**: SilkCircuit Wire (day), Foil (evening), Prism
