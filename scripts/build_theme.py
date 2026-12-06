@@ -9,11 +9,25 @@ CSS variables, so a variant is nothing but its palette block. Home Assistant's
 YAML loader has no merge keys, so we expand that one body across every variant
 here instead of leaning on anchors.
 
-Palettes are the canonical SilkCircuit colors, lifted from the source of truth
-in ``silkcircuit-nvim`` (lua/silkcircuit/variants.lua): Neon, Vibrant, Soft,
-Glow and Dawn. The flagship is purple-primary (#e135ff) with the signature
-pink glow; "SilkCircuit Auto" follows the system light/dark setting, pairing
-Dawn by day with Neon by night.
+Two families share that body:
+
+* The classic palettes are the canonical SilkCircuit colors, lifted from the
+  source of truth in ``silkcircuit-nvim`` (lua/silkcircuit/variants.lua): Neon,
+  Vibrant, Soft, Glow and Dawn. The flagship is purple-primary (#e135ff) with
+  the signature pink glow; "SilkCircuit Auto" follows the system light/dark
+  setting, pairing Dawn by day with Neon by night.
+* The house styles (Wire, Foil, Prism, Ember) are one flat, hairline interface
+  at four intensities, meant to be switched through the day with
+  ``frontend.set_theme``. They layer ``HOUSE_OVERRIDES`` on the shared body.
+
+Flat themes are written with literal hex values wherever a rule is a plain
+``var(--color-x)``. Home Assistant only derives its ``--rgb-*`` triplets and
+its primary palette from literal colors, so a theme made of ``var()`` leaves
+those at the stock defaults.
+
+Every theme also publishes ``--silk-*`` variables (surfaces, semantic colors
+and a few flags) for dashboards and cards that want to follow the active
+variant without hardcoding a palette.
 
 Run:  python3 scripts/build_theme.py   (or: uv run scripts/build_theme.py)
 """
@@ -220,7 +234,107 @@ PALETTES: dict[str, dict[str, str]] = {
         "divider": "#e0d6f5",
         "glow": "#b40077",
     },
+    # ---- House styles: one flat, hairline interface at four intensities ----
+    # Wire is the day style: panels lifted a step, text at full strength.
+    "wire": {
+        "primary": "#e135ff",
+        "primary-light": "#f2a6ff",
+        "primary-dark": "#b06cff",
+        "pink": "#ff6ac1",
+        "pink-light": "#ff99dd",
+        "magenta": "#ff00ff",
+        "cyan": "#80ffea",
+        "cyan-light": "#b3fff2",
+        "green": "#50fa7b",
+        "green-light": "#7dffa0",
+        "yellow": "#f1fa8c",
+        "orange": "#ffb86c",
+        "coral": "#ff6ac1",
+        "teal": "#4fffb0",
+        "red": "#ff6363",
+        "text": "#f4f2fb",
+        "text-muted": "#d6d0ee",
+        "text-disabled": "#6c6c90",
+        "text-on-accent": "#12001a",
+        "muted": "#9c9cc0",
+        "muted-dark": "#5a5a7a",
+        "white": "#ffffff",
+        "off-white": "#f4f2fb",
+        "bg": "#0a0812",
+        "bg-card": "#151225",
+        "bg-elevated": "#1e1a32",
+        "bg-sidebar": "#151225",
+        "divider": "#34305a",
+        "glow": "#e135ff",
+    },
+    # Foil is the evening style and the house default.
+    "foil": {
+        "primary": "#e135ff",
+        "primary-light": "#f2a6ff",
+        "primary-dark": "#b06cff",
+        "pink": "#ff6ac1",
+        "pink-light": "#ff99dd",
+        "magenta": "#ff00ff",
+        "cyan": "#80ffea",
+        "cyan-light": "#b3fff2",
+        "green": "#50fa7b",
+        "green-light": "#7dffa0",
+        "yellow": "#f1fa8c",
+        "orange": "#ffb86c",
+        "coral": "#ff6ac1",
+        "teal": "#4fffb0",
+        "red": "#ff6363",
+        "text": "#eceaf6",
+        "text-muted": "#c9c2e6",
+        "text-disabled": "#5a5a7a",
+        "text-on-accent": "#12001a",
+        "muted": "#8c8cb0",
+        "muted-dark": "#5a5a7a",
+        "white": "#ffffff",
+        "off-white": "#eceaf6",
+        "bg": "#0a0812",
+        "bg-card": "#12101a",
+        "bg-elevated": "#1a162a",
+        "bg-sidebar": "#12101a",
+        "divider": "#2a2440",
+        "glow": "#e135ff",
+    },
+    # Ember is the night style: a near-black field, warm text, and every blue
+    # and cyan remapped to amber and rose so nothing on screen can wake a room.
+    "ember": {
+        "primary": "#a02a8c",
+        "primary-light": "#c96ab8",
+        "primary-dark": "#6e1c60",
+        "pink": "#ff6a8a",
+        "pink-light": "#ff9aae",
+        "magenta": "#a02a8c",
+        "cyan": "#ff9a6c",
+        "cyan-light": "#ffb894",
+        "green": "#8a9a5c",
+        "green-light": "#a3b277",
+        "yellow": "#c9a35c",
+        "orange": "#ff9a6c",
+        "coral": "#ff6a8a",
+        "teal": "#8a9a5c",
+        "red": "#ff6363",
+        "text": "#c79aa6",
+        "text-muted": "#9a7684",
+        "text-disabled": "#4a3844",
+        "text-on-accent": "#e8b8c8",
+        "muted": "#6e5464",
+        "muted-dark": "#4a3844",
+        "white": "#e8d8dc",
+        "off-white": "#d8c0c8",
+        "bg": "#050308",
+        "bg-card": "#0a070e",
+        "bg-elevated": "#120c16",
+        "bg-sidebar": "#0a070e",
+        "divider": "#1c1220",
+        "glow": "#a02a8c",
+    },
 }
+# Prism is Foil's palette with the loud flags on (grid floor, corner ticks).
+PALETTES["prism"] = dict(PALETTES["foil"])
 
 # Themes registered in the HA picker. (display name, palette key).
 FLAT_THEMES = [
@@ -229,7 +343,13 @@ FLAT_THEMES = [
     ("SilkCircuit Soft", "soft"),
     ("SilkCircuit Glow", "glow"),
     ("SilkCircuit Dawn", "dawn"),
+    ("SilkCircuit Wire", "wire"),
+    ("SilkCircuit Foil", "foil"),
+    ("SilkCircuit Prism", "prism"),
+    ("SilkCircuit Ember", "ember"),
 ]
+# The house styles: the same flat interface, switched through the day.
+HOUSE_STYLES = ("wire", "foil", "prism", "ember")
 # Auto follows the OS light/dark setting: Dawn by day, Neon by night.
 AUTO_NAME = "SilkCircuit Auto"
 
@@ -242,14 +362,16 @@ APPEARANCE = {
     "soft": "dark",
     "glow": "dark",
     "dawn": "light",
+    "wire": "dark",
+    "foil": "dark",
+    "prism": "dark",
+    "ember": "dark",
 }
 
 # All visual rules. Resolves entirely through var(--color-*), so it is identical
-# for every variant; only __CARD_MOD_THEME__ is substituted per theme. Authored
-# at indent 2 (theme level); card-mod literal blocks indent their content to 4.
+# for every variant. Authored at indent 2 (theme level), one `key: value` per
+# line, which is what lets override_body() and resolve_literals() work on it.
 BODY = """\
-  card-mod-theme: __CARD_MOD_THEME__
-
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
@@ -297,6 +419,27 @@ BODY = """\
   table-row-background-color: var(--color-bg-card)
   table-row-alternative-background-color: var(--color-bg-elevated)
   data-table-background-color: var(--color-bg)
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: var(--color-bg)
+  ha-panel-toolbar-background: var(--color-bg)
+  ha-data-table-background: var(--color-bg)
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: var(--color-bg-elevated)
+  ha-color-form-background-hover: var(--color-divider)
+  ha-color-form-background-disabled: var(--color-bg)
+  ha-color-surface-default: var(--color-bg-card)
+  ha-color-surface-low: var(--color-bg)
+  ha-color-on-surface-default: var(--color-text)
+  ha-color-border-neutral-quiet: var(--color-divider)
+  ha-color-border-neutral-normal: var(--color-muted-dark)
+  ha-color-text-primary: var(--color-text)
+  ha-color-text-secondary: var(--color-text-muted)
+  ha-color-text-disabled: var(--color-text-disabled)
+  ha-color-text-link: var(--color-primary)
+  ha-color-focus: var(--color-cyan)
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
@@ -517,104 +660,158 @@ BODY = """\
   plant-ok-color: var(--color-green)
   plant-problem-color: var(--color-red)
   scrollbar-thumb-color: var(--color-divider)
-
-  # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
-  # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
 """
+
+
+# What the house styles change on top of the shared body: flat panels, hairline
+# borders, no shadows or glow. Purple is selected, cyan is interactive, green is
+# fine and red is wrong; "off" is quiet, not an error. Keys already in BODY are
+# replaced in place, the rest are appended.
+HOUSE_OVERRIDES: dict[str, str] = {
+    "accent-color": "var(--color-cyan)",
+    "light-accent-color": "var(--color-cyan-light)",
+    "ha-card-border-radius": '"8px"',
+    "ha-card-box-shadow": '"none"',
+    "ha-card-border-width": '"1px"',
+    "ha-card-border-color": "var(--color-divider)",
+    "app-header-border-bottom": '"1px solid var(--color-divider)"',
+    "sidebar-icon-color": "var(--color-muted)",
+    "sidebar-selected-background-color": "var(--color-bg-elevated)",
+    "sidebar-selected-icon-color": "var(--color-primary)",
+    "sidebar-selected-text-color": "var(--color-primary)",
+    "state-icon-color": "var(--color-muted)",
+    "state-icon-active-color": "var(--color-cyan)",
+    "state-on-color": "var(--color-cyan)",
+    "state-off-color": "var(--color-muted-dark)",
+    "paper-item-icon-color": "var(--color-muted)",
+    "paper-item-icon-active-color": "var(--color-cyan)",
+    "paper-item-icon_-_color": "var(--color-muted)",
+    "paper-slider-knob-color": "var(--color-cyan)",
+    "paper-slider-pin-color": "var(--color-cyan)",
+    "paper-slider-active-color": "var(--color-cyan)",
+    "paper-slider-secondary-color": "var(--color-primary)",
+    "switch-checked-button-color": "var(--color-bg)",
+    "switch-checked-track-color": "var(--color-cyan)",
+    "paper-toggle-button-checked-button-color": "var(--color-bg)",
+    "paper-toggle-button-checked-bar-color": "var(--color-cyan)",
+    "mdc-theme-secondary": "var(--color-cyan)",
+    "history-graph-color": "var(--color-coral)",
+    "logbook-entry-color": "var(--color-coral)",
+    "mini-media-player-accent-color": "var(--color-cyan)",
+    # Type: Manrope for words, Sora for headings. The theme only names the
+    # families; the files are served by whatever dashboard bundle uses them,
+    # and Roboto stays in the stack so nothing changes where they are absent.
+    "ha-font-family-body": "'\"Manrope\", Roboto, Noto, sans-serif'",
+    "ha-font-family-heading": '\'"Sora", "Manrope", Roboto, Noto, sans-serif\'',
+    "ha-card-header-font-family": "var(--ha-font-family-heading)",
+}
+
+# Prism only: the grid floor behind every panel.
+PRISM_PANEL_BACKGROUND = (
+    '"linear-gradient(rgba(225, 53, 255, 0.07) 1px, transparent 1px) 0 0 / 100% 40px, '
+    "linear-gradient(90deg, rgba(128, 255, 234, 0.05) 1px, transparent 1px) 0 0 / 40px 100%, "
+    '#0a0812"'
+)
+
+# --silk-* variables: the contract with dashboards and cards. Classic variants
+# map them from their palette; house styles pin the exact interface values.
+SILK_ORDER = [
+    "silk-style",
+    "silk-bg",
+    "silk-panel",
+    "silk-raise",
+    "silk-line",
+    "silk-line-strong",
+    "silk-fg",
+    "silk-dim",
+    "silk-mute",
+    "silk-purple",
+    "silk-cyan",
+    "silk-coral",
+    "silk-yellow",
+    "silk-green",
+    "silk-red",
+    "silk-on-accent",
+    "silk-select",
+    "silk-select-ink",
+    "silk-foil",
+    "silk-scan",
+    "silk-grid",
+    "silk-ticks",
+    "silk-pixel-brightness",
+    "silk-pixel-saturation",
+]
+SILK_DEFAULT: dict[str, str] = {
+    "silk-style": '"classic"',
+    "silk-bg": "var(--color-bg)",
+    "silk-panel": "var(--color-bg-card)",
+    "silk-raise": "var(--color-bg-elevated)",
+    "silk-line": "var(--color-divider)",
+    "silk-line-strong": "var(--color-muted-dark)",
+    "silk-fg": "var(--color-text)",
+    "silk-dim": "var(--color-muted)",
+    "silk-mute": "var(--color-muted-dark)",
+    "silk-purple": "var(--color-primary)",
+    "silk-cyan": "var(--color-cyan)",
+    "silk-coral": "var(--color-coral)",
+    "silk-yellow": "var(--color-yellow)",
+    "silk-green": "var(--color-green)",
+    "silk-red": "var(--color-red)",
+    "silk-on-accent": "var(--color-text-on-accent)",
+    "silk-select": "var(--color-primary)",
+    "silk-select-ink": "var(--color-text-on-accent)",
+    # Flags are "1" or "0": foil edges on live things, scanlines on pixel
+    # fields, the grid floor, corner ticks. Brightness and saturation scale
+    # any pixels a card draws itself.
+    "silk-foil": '"1"',
+    "silk-scan": '"1"',
+    "silk-grid": '"0"',
+    "silk-ticks": '"0"',
+    "silk-pixel-brightness": '"1"',
+    "silk-pixel-saturation": '"1"',
+}
+SILK_STYLE: dict[str, dict[str, str]] = {
+    "wire": {
+        "silk-style": '"wire"',
+        "silk-line-strong": '"#474070"',
+        "silk-foil": '"0"',
+        "silk-scan": '"0"',
+    },
+    "foil": {
+        "silk-style": '"foil"',
+        "silk-line-strong": '"#3a3358"',
+    },
+    "prism": {
+        "silk-style": '"prism"',
+        "silk-line-strong": '"#3a3358"',
+        "silk-grid": '"1"',
+        "silk-ticks": '"1"',
+    },
+    "ember": {
+        "silk-style": '"ember"',
+        "silk-line-strong": '"#2a1a2e"',
+        "silk-select": '"#5a1a52"',
+        "silk-select-ink": '"#e8b8c8"',
+        "silk-foil": '"0"',
+        "silk-scan": '"0"',
+        "silk-pixel-brightness": '"0.5"',
+        "silk-pixel-saturation": '"0.75"',
+    },
+}
+
+# Rules HA needs as literal colors even in the Auto theme, whose body has to
+# stay on var() because its palette swaps per mode. Repeated inside each mode.
+AUTO_LITERALS = [
+    ("primary-color", "primary"),
+    ("accent-color", "pink"),
+    ("primary-text-color", "text"),
+    ("secondary-text-color", "text-muted"),
+    ("primary-background-color", "bg"),
+    ("card-background-color", "bg-card"),
+]
+
+KEY_RE = re.compile(r"^  ([A-Za-z0-9_-]+): (.*)$")
+LITERAL_RE = re.compile(r"^(\s+[A-Za-z0-9_-]+): var\(--color-([a-z-]+)\)\s*$")
 
 
 def hex_to_rgb(value: str) -> str:
@@ -647,8 +844,66 @@ def color_block(palette_key: str, indent: int) -> str:
     return "\n".join(lines) + "\n"
 
 
-def body_for(theme_name: str) -> str:
-    return BODY.replace("__CARD_MOD_THEME__", theme_name)
+def override_body(body: str, overrides: dict[str, str], heading: str) -> str:
+    """Replace keys the body already has, append the ones it does not.
+
+    HA rejects duplicate YAML keys, so an override can never be a second line.
+    """
+    seen: set[str] = set()
+    out: list[str] = []
+    for line in body.splitlines():
+        m = KEY_RE.match(line)
+        if m and m.group(1) in overrides:
+            out.append(f"  {m.group(1)}: {overrides[m.group(1)]}")
+            seen.add(m.group(1))
+        else:
+            out.append(line)
+    extra = [k for k in overrides if k not in seen]
+    if extra:
+        bar = "  # " + "=" * 44
+        out += ["", bar, f"  # {heading}", bar]
+        out += [f"  {k}: {overrides[k]}" for k in extra]
+    return "\n".join(out) + "\n"
+
+
+def silk_block(palette_key: str | None) -> str:
+    """The --silk-* contract for one theme (None = the Auto theme)."""
+    values = dict(SILK_DEFAULT)
+    values.update(SILK_STYLE.get(palette_key or "", {}))
+    bar = "  # " + "=" * 44
+    lines = ["", bar, "  # SILK — variables for dashboards and cards", bar]
+    lines += [f"  {key}: {values[key]}" for key in SILK_ORDER]
+    return "\n".join(lines) + "\n"
+
+
+def resolve_literals(block: str, palette_key: str) -> str:
+    """Turn `key: var(--color-x)` into `key: "#hex"` for a single-palette theme.
+
+    HA derives --rgb-<key> and its primary palette only from literal colors.
+    rgba(var(--color-x-rgb), a) values are left alone.
+    """
+    pal = PALETTES[palette_key]
+    out: list[str] = []
+    for line in block.splitlines():
+        m = LITERAL_RE.match(line)
+        if m and m.group(2) in pal:
+            out.append(f'{m.group(1)}: "{pal[m.group(2)]}"')
+        else:
+            out.append(line)
+    return "\n".join(out) + "\n"
+
+
+def body_for(palette_key: str | None) -> str:
+    """The rule body for one theme, before literal resolution."""
+    body = BODY
+    if palette_key in HOUSE_STYLES:
+        overrides = dict(HOUSE_OVERRIDES)
+        if palette_key == "prism":
+            overrides["ha-panel-background"] = PRISM_PANEL_BACKGROUND
+        body = override_body(
+            body, overrides, "HOUSE STYLE — flat panels, hairlines, Sora and Manrope"
+        )
+    return body.rstrip("\n") + "\n" + silk_block(palette_key)
 
 
 def reindent(block: str, spaces: int) -> str:
@@ -660,13 +915,34 @@ def reindent(block: str, spaces: int) -> str:
     )
 
 
+def mode_block(palette_key: str) -> str:
+    """One Auto mode: its palette plus the literals HA has to see as colors."""
+    pal = PALETTES[palette_key]
+    block = color_block(palette_key, indent=2)
+    block += "".join(f'  {key}: "{pal[token]}"\n' for key, token in AUTO_LITERALS)
+    return reindent(block, 6)
+
+
 def check_tokens() -> None:
-    """Every var(--color-*) the body references must exist in every palette."""
-    referenced = set(re.findall(r"var\(--color-([a-zA-Z0-9_-]+?)(?:-rgb)?\)", BODY))
-    known = set(TOKEN_ORDER)
-    unknown = referenced - known
+    """Every var(--color-*) referenced anywhere must exist in every palette."""
+    sources = [BODY, *HOUSE_OVERRIDES.values(), *SILK_DEFAULT.values()]
+    referenced: set[str] = set()
+    for text in sources:
+        referenced |= set(
+            re.findall(r"var\(--color-([a-zA-Z0-9_-]+?)(?:-rgb)?\)", text)
+        )
+    unknown = referenced - set(TOKEN_ORDER)
     if unknown:
-        raise SystemExit(f"BODY references undefined color tokens: {sorted(unknown)}")
+        raise SystemExit(f"rules reference undefined color tokens: {sorted(unknown)}")
+    body_keys = [m.group(1) for m in map(KEY_RE.match, BODY.splitlines()) if m]
+    dupes = sorted({k for k in body_keys if body_keys.count(k) > 1})
+    if dupes:
+        raise SystemExit(f"BODY defines keys twice: {dupes}")
+    clash = sorted(set(body_keys) & set(SILK_ORDER))
+    if clash:
+        raise SystemExit(f"BODY must not define silk variables: {clash}")
+    if set(SILK_ORDER) != set(SILK_DEFAULT):
+        raise SystemExit("SILK_ORDER and SILK_DEFAULT disagree")
 
 
 def build() -> str:
@@ -678,25 +954,26 @@ def build() -> str:
         "# Source of truth: scripts/build_theme.py (palettes from silkcircuit-nvim).",
         "# Regenerate:  python3 scripts/build_theme.py",
         "#",
-        "# Variants: SilkCircuit (neon), Vibrant, Soft, Glow, Dawn (light), Auto.",
+        "# Classic: SilkCircuit (neon), Vibrant, Soft, Glow, Dawn (light), Auto.",
+        "# House styles: Wire (day), Foil (evening), Prism (live), Ember (night).",
         "",
     ]
     for name, key in FLAT_THEMES:
         out.append(f"{name}:")
         out.append(color_block(key, indent=2).rstrip("\n"))
-        out.append(body_for(name).rstrip("\n"))
+        out.append(resolve_literals(body_for(key), key).rstrip("\n"))
         out.append("  modes:")
         out.append(f"    {APPEARANCE[key]}: {{}}")
         out.append("")
 
     # Auto: shared body at theme level, palette swapped per light/dark mode.
     out.append(f"{AUTO_NAME}:")
-    out.append(body_for(AUTO_NAME).rstrip("\n"))
+    out.append(body_for(None).rstrip("\n"))
     out.append("  modes:")
     out.append("    dark:")
-    out.append(reindent(color_block("neon", indent=2), 6).rstrip("\n"))
+    out.append(mode_block("neon").rstrip("\n"))
     out.append("    light:")
-    out.append(reindent(color_block("dawn", indent=2), 6).rstrip("\n"))
+    out.append(mode_block("dawn").rstrip("\n"))
     out.append("")
     return "\n".join(out) + "\n"
 

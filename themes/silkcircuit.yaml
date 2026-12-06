@@ -4,7 +4,8 @@
 # Source of truth: scripts/build_theme.py (palettes from silkcircuit-nvim).
 # Regenerate:  python3 scripts/build_theme.py
 #
-# Variants: SilkCircuit (neon), Vibrant, Soft, Glow, Dawn (light), Auto.
+# Classic: SilkCircuit (neon), Vibrant, Soft, Glow, Dawn (light), Auto.
+# House styles: Wire (day), Foil (evening), Prism (live), Ember (night).
 
 SilkCircuit:
   # SilkCircuit neon palette
@@ -66,115 +67,134 @@ SilkCircuit:
   color-divider-rgb: "51, 43, 77"
   color-glow: "#ff6ac1"
   color-glow-rgb: "255, 106, 193"
-  card-mod-theme: SilkCircuit
-
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
-  primary-color: var(--color-primary)
-  light-primary-color: var(--color-primary-light)
-  dark-primary-color: var(--color-primary-dark)
-  accent-color: var(--color-pink)
-  light-accent-color: var(--color-pink-light)
-  secondary-color: var(--color-cyan)
+  primary-color: "#e135ff"
+  light-primary-color: "#f2a6ff"
+  dark-primary-color: "#b06cff"
+  accent-color: "#ff6ac1"
+  light-accent-color: "#ff99dd"
+  secondary-color: "#80ffea"
 
   # Dashboard-facing palette aliases
-  purple-color: var(--color-primary)
-  pink-color: var(--color-pink)
-  light-pink-color: var(--color-pink-light)
-  dark-pink-color: var(--color-primary-dark)
-  magenta-color: var(--color-magenta)
-  blue-color: var(--color-cyan)
-  cyan-color: var(--color-cyan)
-  green-color: var(--color-green)
-  yellow-color: var(--color-yellow)
-  red-color: var(--color-red)
-  orange-color: var(--color-orange)
-  coral-color: var(--color-coral)
-  teal-color: var(--color-teal)
+  purple-color: "#e135ff"
+  pink-color: "#ff6ac1"
+  light-pink-color: "#ff99dd"
+  dark-pink-color: "#b06cff"
+  magenta-color: "#ff00ff"
+  blue-color: "#80ffea"
+  cyan-color: "#80ffea"
+  green-color: "#50fa7b"
+  yellow-color: "#f1fa8c"
+  red-color: "#ff6363"
+  orange-color: "#ffb86c"
+  coral-color: "#ff6ac1"
+  teal-color: "#4fffb0"
 
   # Status
-  info-color: var(--color-cyan)
-  success-color: var(--color-green)
-  warning-color: var(--color-yellow)
-  error-color: var(--color-red)
+  info-color: "#80ffea"
+  success-color: "#50fa7b"
+  warning-color: "#f1fa8c"
+  error-color: "#ff6363"
 
   # ============================================
   # BACKGROUNDS
   # ============================================
-  primary-background-color: var(--color-bg)
-  secondary-background-color: var(--color-bg-card)
-  card-background-color: var(--color-bg-card)
-  ha-card-background: var(--color-bg-card)
-  divider-color: var(--color-divider)
-  paper-dialog-background-color: var(--color-bg-card)
-  markdown-code-background-color: var(--color-bg-elevated)
-  code-editor-background-color: var(--color-bg-elevated)
-  material-background-color: var(--color-bg-card)
-  material-secondary-background-color: var(--color-bg-elevated)
-  table-row-background-color: var(--color-bg-card)
-  table-row-alternative-background-color: var(--color-bg-elevated)
-  data-table-background-color: var(--color-bg)
+  primary-background-color: "#12101a"
+  secondary-background-color: "#1a162a"
+  card-background-color: "#1a162a"
+  ha-card-background: "#1a162a"
+  divider-color: "#332b4d"
+  paper-dialog-background-color: "#1a162a"
+  markdown-code-background-color: "#221c34"
+  code-editor-background-color: "#221c34"
+  material-background-color: "#1a162a"
+  material-secondary-background-color: "#221c34"
+  table-row-background-color: "#1a162a"
+  table-row-alternative-background-color: "#221c34"
+  data-table-background-color: "#12101a"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#12101a"
+  ha-panel-toolbar-background: "#12101a"
+  ha-data-table-background: "#12101a"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#221c34"
+  ha-color-form-background-hover: "#332b4d"
+  ha-color-form-background-disabled: "#12101a"
+  ha-color-surface-default: "#1a162a"
+  ha-color-surface-low: "#12101a"
+  ha-color-on-surface-default: "#f8f8f2"
+  ha-color-border-neutral-quiet: "#332b4d"
+  ha-color-border-neutral-normal: "#5a5a7a"
+  ha-color-text-primary: "#f8f8f2"
+  ha-color-text-secondary: "#c9c2e6"
+  ha-color-text-disabled: "#8c86a8"
+  ha-color-text-link: "#e135ff"
+  ha-color-focus: "#80ffea"
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
   # ============================================
-  text-primary-color: var(--color-text)
-  primary-text-color: var(--color-text)
-  text-secondary-color: var(--color-text-muted)
-  secondary-text-color: var(--color-text-muted)
-  text-accent-color: var(--color-text-on-accent)
-  text-dark-color: var(--color-text-on-accent)
-  text-very-light-color: var(--color-text)
-  disabled-text-color: var(--color-text-disabled)
-  app-header-text-color: var(--color-text)
-  paper-card-header-color: var(--color-text)
-  paper-card-header-text-color: var(--color-text)
-  paper-font-headline_-_color: var(--color-text)
-  paper-font-subhead_-_color: var(--color-text-muted)
-  paper-font-body1_-_color: var(--color-text)
-  paper-font-caption_-_color: var(--color-text-muted)
-  paper-grey-50: var(--color-text)
-  paper-grey-200: var(--color-bg-card)
+  text-primary-color: "#f8f8f2"
+  primary-text-color: "#f8f8f2"
+  text-secondary-color: "#c9c2e6"
+  secondary-text-color: "#c9c2e6"
+  text-accent-color: "#12101a"
+  text-dark-color: "#12101a"
+  text-very-light-color: "#f8f8f2"
+  disabled-text-color: "#8c86a8"
+  app-header-text-color: "#f8f8f2"
+  paper-card-header-color: "#f8f8f2"
+  paper-card-header-text-color: "#f8f8f2"
+  paper-font-headline_-_color: "#f8f8f2"
+  paper-font-subhead_-_color: "#c9c2e6"
+  paper-font-body1_-_color: "#f8f8f2"
+  paper-font-caption_-_color: "#c9c2e6"
+  paper-grey-50: "#f8f8f2"
+  paper-grey-200: "#1a162a"
 
   # ============================================
   # SIDEBAR & HEADER
   # ============================================
-  sidebar-background-color: var(--color-bg-sidebar)
-  sidebar-icon-color: var(--color-primary)
-  sidebar-text-color: var(--color-text)
+  sidebar-background-color: "#0a0812"
+  sidebar-icon-color: "#e135ff"
+  sidebar-text-color: "#f8f8f2"
   sidebar-selected-background-color: rgba(var(--color-cyan-rgb), 0.18)
-  sidebar-selected-icon-color: var(--color-cyan)
-  sidebar-selected-text-color: var(--color-cyan)
-  app-header-background-color: var(--color-bg)
+  sidebar-selected-icon-color: "#80ffea"
+  sidebar-selected-text-color: "#80ffea"
+  app-header-background-color: "#12101a"
   app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-drawer-background-color: var(--color-bg-sidebar)
-  paper-drawer-text-color: var(--color-text)
-  paper-drawer-selected-color: var(--color-primary)
-  paper-menu-background-color: var(--color-bg-card)
-  paper-menu-color: var(--color-text)
-  paper-menu-disabled-color: var(--color-text-disabled)
+  paper-drawer-background-color: "#0a0812"
+  paper-drawer-text-color: "#f8f8f2"
+  paper-drawer-selected-color: "#e135ff"
+  paper-menu-background-color: "#1a162a"
+  paper-menu-color: "#f8f8f2"
+  paper-menu-disabled-color: "#8c86a8"
 
   # ============================================
   # CARDS & STATE
   # ============================================
   ha-card-border-radius: "12px"
   ha-card-box-shadow: "0 2px 4px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12), 0 0 12px rgba(var(--color-glow-rgb), 0.3)"
-  paper-card-background-color: var(--color-bg-card)
-  state-icon-color: var(--color-primary)
-  state-icon-active-color: var(--color-pink)
-  state-icon-unavailable-color: var(--color-muted-dark)
-  state-on-color: var(--color-green)
-  state-off-color: var(--color-red)
-  state-idle-color: var(--color-cyan)
-  state-standby-color: var(--color-orange)
-  state-unknown-color: var(--color-muted)
-  paper-item-icon-color: var(--color-primary)
-  paper-item-icon-active-color: var(--color-pink)
-  paper-item-icon_-_color: var(--color-primary)
+  paper-card-background-color: "#1a162a"
+  state-icon-color: "#e135ff"
+  state-icon-active-color: "#ff6ac1"
+  state-icon-unavailable-color: "#5a5a7a"
+  state-on-color: "#50fa7b"
+  state-off-color: "#ff6363"
+  state-idle-color: "#80ffea"
+  state-standby-color: "#ffb86c"
+  state-unknown-color: "#8c8cb0"
+  paper-item-icon-color: "#e135ff"
+  paper-item-icon-active-color: "#ff6ac1"
+  paper-item-icon_-_color: "#e135ff"
   paper-item-min-height: "36px"
   paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-item-selected_-_color: var(--color-text)
+  paper-item-selected_-_color: "#f8f8f2"
   paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused-before_-_opacity: "0.12"
@@ -183,255 +203,186 @@ SilkCircuit:
   # ============================================
   # CONTROLS — sliders, switches, toggles
   # ============================================
-  paper-slider-knob-color: var(--color-primary)
-  paper-slider-knob-start-color: var(--color-muted)
-  paper-slider-pin-color: var(--color-primary)
-  paper-slider-active-color: var(--color-primary)
-  paper-slider-secondary-color: var(--color-pink)
+  paper-slider-knob-color: "#e135ff"
+  paper-slider-knob-start-color: "#8c8cb0"
+  paper-slider-pin-color: "#e135ff"
+  paper-slider-active-color: "#e135ff"
+  paper-slider-secondary-color: "#ff6ac1"
   paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
-  switch-checked-button-color: var(--color-primary)
+  switch-checked-button-color: "#e135ff"
   switch-checked-track-color: rgba(var(--color-primary-rgb), 0.6)
-  switch-unchecked-button-color: var(--color-muted)
+  switch-unchecked-button-color: "#8c8cb0"
   switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-toggle-button-checked-button-color: var(--color-primary)
+  paper-toggle-button-checked-button-color: "#e135ff"
   paper-toggle-button-checked-bar-color: rgba(var(--color-primary-rgb), 0.6)
-  paper-toggle-button-unchecked-button-color: var(--color-muted)
+  paper-toggle-button-unchecked-button-color: "#8c8cb0"
   paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-active-color: var(--color-primary)
+  paper-progress-active-color: "#e135ff"
   paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-disabled-active-color: var(--color-text-disabled)
-  paper-progress-secondary-color: var(--color-pink)
-  paper-spinner-color: var(--color-primary)
-  paper-spinner-layer-1-color: var(--color-primary)
-  paper-spinner-layer-2-color: var(--color-green)
-  paper-spinner-layer-3-color: var(--color-pink)
-  paper-spinner-layer-4-color: var(--color-cyan)
+  paper-progress-disabled-active-color: "#8c86a8"
+  paper-progress-secondary-color: "#ff6ac1"
+  paper-spinner-color: "#e135ff"
+  paper-spinner-layer-1-color: "#e135ff"
+  paper-spinner-layer-2-color: "#50fa7b"
+  paper-spinner-layer-3-color: "#ff6ac1"
+  paper-spinner-layer-4-color: "#80ffea"
 
   # ============================================
   # DROPDOWNS, MENUS & TABS
   # ============================================
-  paper-listbox-background-color: var(--color-bg-card)
-  paper-listbox-color: var(--color-text)
-  paper-dropdown-menu-color: var(--color-text)
-  paper-dropdown-menu-label-color: var(--color-text-muted)
-  input-dropdown-icon-color: var(--color-primary)
-  mdc-select-fill-color: var(--color-bg-elevated)
-  mdc-select-ink-color: var(--color-text)
-  mdc-select-label-ink-color: var(--color-text-muted)
-  mdc-select-idle-line-color: var(--color-primary)
-  mdc-select-dropdown-icon-color: var(--color-primary)
-  mdc-select-hover-line-color: var(--color-pink)
-  mdc-text-field-fill-color: var(--color-bg-elevated)
-  mdc-text-field-disabled-fill-color: var(--color-bg)
-  mdc-text-field-ink-color: var(--color-text)
-  mdc-text-field-label-ink-color: var(--color-text)
-  paper-tabs-selection-bar-color: var(--color-primary)
-  paper-tab-ink: var(--color-primary)
+  paper-listbox-background-color: "#1a162a"
+  paper-listbox-color: "#f8f8f2"
+  paper-dropdown-menu-color: "#f8f8f2"
+  paper-dropdown-menu-label-color: "#c9c2e6"
+  input-dropdown-icon-color: "#e135ff"
+  mdc-select-fill-color: "#221c34"
+  mdc-select-ink-color: "#f8f8f2"
+  mdc-select-label-ink-color: "#c9c2e6"
+  mdc-select-idle-line-color: "#e135ff"
+  mdc-select-dropdown-icon-color: "#e135ff"
+  mdc-select-hover-line-color: "#ff6ac1"
+  mdc-text-field-fill-color: "#221c34"
+  mdc-text-field-disabled-fill-color: "#12101a"
+  mdc-text-field-ink-color: "#f8f8f2"
+  mdc-text-field-label-ink-color: "#f8f8f2"
+  paper-tabs-selection-bar-color: "#e135ff"
+  paper-tab-ink: "#e135ff"
   paper-tabs-container-color: "transparent"
   paper-tabs-content-container_-_background-color: "transparent"
-  paper-tabs-selection-bar_-_border-color: var(--color-primary)
+  paper-tabs-selection-bar_-_border-color: "#e135ff"
 
   # ============================================
   # FORMS & INPUTS
   # ============================================
-  input-background-color: var(--color-bg-elevated)
-  input-fill-color: var(--color-bg-elevated)
-  input-ink-color: var(--color-text)
-  input-label-ink-color: var(--color-text-muted)
-  input-disabled-ink-color: var(--color-text-disabled)
-  input-disabled-fill-color: var(--color-bg)
-  input-idle-line-color: var(--color-primary)
-  input-hover-line-color: var(--color-pink)
-  input-disabled-line-color: var(--color-muted-dark)
-  input-outlined-idle-border-color: var(--color-primary)
-  input-outlined-hover-border-color: var(--color-pink)
-  input-outlined-disabled-border-color: var(--color-muted-dark)
-  paper-input-container-color: var(--color-text-muted)
-  paper-input-container-focus-color: var(--color-primary)
-  paper-input-container-invalid-color: var(--color-red)
-  paper-input-container-input-color: var(--color-text)
-  paper-checkbox-checkmark-color: var(--color-text-on-accent)
-  paper-checkbox-checked-color: var(--color-primary)
-  paper-checkbox-checked-ink-color: var(--color-primary)
-  paper-checkbox-unchecked-color: var(--color-primary)
-  paper-checkbox-unchecked-ink-color: var(--color-primary)
-  paper-checkbox-label-color: var(--color-text)
-  paper-checkbox-label-checked-color: var(--color-text)
-  paper-checkbox-disabled-color: var(--color-muted-dark)
-  paper-checkbox-disabled-ink-color: var(--color-muted-dark)
-  mdc-checkbox-unchecked-color: var(--color-muted)
-  paper-radio-button-checked-color: var(--color-primary)
-  paper-radio-button-checked-ink-color: var(--color-primary)
-  paper-radio-button-unchecked-color: var(--color-primary)
-  paper-radio-button-unchecked-ink-color: var(--color-primary)
-  paper-radio-button-label-color: var(--color-text)
-  paper-radio-button-disabled-color: var(--color-muted-dark)
+  input-background-color: "#221c34"
+  input-fill-color: "#221c34"
+  input-ink-color: "#f8f8f2"
+  input-label-ink-color: "#c9c2e6"
+  input-disabled-ink-color: "#8c86a8"
+  input-disabled-fill-color: "#12101a"
+  input-idle-line-color: "#e135ff"
+  input-hover-line-color: "#ff6ac1"
+  input-disabled-line-color: "#5a5a7a"
+  input-outlined-idle-border-color: "#e135ff"
+  input-outlined-hover-border-color: "#ff6ac1"
+  input-outlined-disabled-border-color: "#5a5a7a"
+  paper-input-container-color: "#c9c2e6"
+  paper-input-container-focus-color: "#e135ff"
+  paper-input-container-invalid-color: "#ff6363"
+  paper-input-container-input-color: "#f8f8f2"
+  paper-checkbox-checkmark-color: "#12101a"
+  paper-checkbox-checked-color: "#e135ff"
+  paper-checkbox-checked-ink-color: "#e135ff"
+  paper-checkbox-unchecked-color: "#e135ff"
+  paper-checkbox-unchecked-ink-color: "#e135ff"
+  paper-checkbox-label-color: "#f8f8f2"
+  paper-checkbox-label-checked-color: "#f8f8f2"
+  paper-checkbox-disabled-color: "#5a5a7a"
+  paper-checkbox-disabled-ink-color: "#5a5a7a"
+  mdc-checkbox-unchecked-color: "#8c8cb0"
+  paper-radio-button-checked-color: "#e135ff"
+  paper-radio-button-checked-ink-color: "#e135ff"
+  paper-radio-button-unchecked-color: "#e135ff"
+  paper-radio-button-unchecked-ink-color: "#e135ff"
+  paper-radio-button-label-color: "#f8f8f2"
+  paper-radio-button-disabled-color: "#5a5a7a"
   paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
-  paper-button-disabled-text-color: var(--color-text-disabled)
+  paper-button-disabled-text-color: "#8c86a8"
   paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
-  paper-button-disabled_-_color: var(--color-text-disabled)
+  paper-button-disabled_-_color: "#8c86a8"
   paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
-  paper-dialog-button-color: var(--color-primary)
+  paper-dialog-button-color: "#e135ff"
 
   # ============================================
   # MDC THEMING
   # ============================================
-  mdc-theme-primary: var(--color-primary)
-  mdc-theme-secondary: var(--color-pink)
-  mdc-theme-background: var(--color-bg)
-  mdc-theme-surface: var(--color-bg-card)
-  mdc-theme-on-primary: var(--color-text-on-accent)
-  mdc-theme-on-secondary: var(--color-text-on-accent)
-  mdc-theme-on-surface: var(--color-text)
+  mdc-theme-primary: "#e135ff"
+  mdc-theme-secondary: "#ff6ac1"
+  mdc-theme-background: "#12101a"
+  mdc-theme-surface: "#1a162a"
+  mdc-theme-on-primary: "#12101a"
+  mdc-theme-on-secondary: "#12101a"
+  mdc-theme-on-surface: "#f8f8f2"
 
   # ============================================
   # CHIPS, DIALOGS, BADGES
   # ============================================
-  paper-chip-background-color: var(--color-bg-card)
-  paper-chip-icon-color: var(--color-primary)
-  paper-chip-text-color: var(--color-text)
+  paper-chip-background-color: "#1a162a"
+  paper-chip-icon-color: "#e135ff"
+  paper-chip-text-color: "#f8f8f2"
   paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-chip-selected-text-color: var(--color-text)
-  paper-toast-background-color: var(--color-bg-card)
-  paper-datepicker-ink-color: var(--color-text)
-  paper-datepicker-accent-color: var(--color-primary)
-  paper-datepicker-toggled-color: var(--color-primary)
-  paper-datepicker-disabled-color: var(--color-muted-dark)
-  paper-datepicker-calendar-color: var(--color-bg-card)
-  label-badge-red: var(--color-red)
-  label-badge-green: var(--color-green)
-  label-badge-blue: var(--color-cyan)
-  label-badge-yellow: var(--color-yellow)
-  label-badge-gray: var(--color-muted)
-  label-badge-text-color: var(--color-text)
+  paper-chip-selected-text-color: "#f8f8f2"
+  paper-toast-background-color: "#1a162a"
+  paper-datepicker-ink-color: "#f8f8f2"
+  paper-datepicker-accent-color: "#e135ff"
+  paper-datepicker-toggled-color: "#e135ff"
+  paper-datepicker-disabled-color: "#5a5a7a"
+  paper-datepicker-calendar-color: "#1a162a"
+  label-badge-red: "#ff6363"
+  label-badge-green: "#50fa7b"
+  label-badge-blue: "#80ffea"
+  label-badge-yellow: "#f1fa8c"
+  label-badge-gray: "#8c8cb0"
+  label-badge-text-color: "#f8f8f2"
   label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
 
   # ============================================
   # DOMAIN-SPECIFIC
   # ============================================
-  energy-grid-consumption-color: var(--color-red)
-  energy-grid-return-color: var(--color-green)
-  energy-solar-color: var(--color-yellow)
-  energy-battery-in-color: var(--color-cyan)
-  energy-battery-out-color: var(--color-orange)
-  energy-gas-color: var(--color-red)
-  energy-water-color: var(--color-cyan)
-  history-graph-color: var(--color-pink)
-  light-color: var(--color-yellow)
-  logbook-entry-color: var(--color-pink)
+  energy-grid-consumption-color: "#ff6363"
+  energy-grid-return-color: "#50fa7b"
+  energy-solar-color: "#f1fa8c"
+  energy-battery-in-color: "#80ffea"
+  energy-battery-out-color: "#ffb86c"
+  energy-gas-color: "#ff6363"
+  energy-water-color: "#80ffea"
+  history-graph-color: "#ff6ac1"
+  light-color: "#f1fa8c"
+  logbook-entry-color: "#ff6ac1"
   media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
-  mini-media-player-base-color: var(--color-text)
-  mini-media-player-accent-color: var(--color-pink)
-  svg-card-presets-color: var(--color-text)
-  weather-day-color: var(--color-yellow)
-  weather-night-color: var(--color-cyan)
-  climate-heat-color: var(--color-red)
-  climate-cool-color: var(--color-cyan)
-  climate-fan-only-color: var(--color-green)
-  climate-auto-color: var(--color-primary)
-  climate-dry-color: var(--color-orange)
-  climate-idle-color: var(--color-text-muted)
-  climate-off-color: var(--color-muted-dark)
-  plant-ok-color: var(--color-green)
-  plant-problem-color: var(--color-red)
-  scrollbar-thumb-color: var(--color-divider)
+  mini-media-player-base-color: "#f8f8f2"
+  mini-media-player-accent-color: "#ff6ac1"
+  svg-card-presets-color: "#f8f8f2"
+  weather-day-color: "#f1fa8c"
+  weather-night-color: "#80ffea"
+  climate-heat-color: "#ff6363"
+  climate-cool-color: "#80ffea"
+  climate-fan-only-color: "#50fa7b"
+  climate-auto-color: "#e135ff"
+  climate-dry-color: "#ffb86c"
+  climate-idle-color: "#c9c2e6"
+  climate-off-color: "#5a5a7a"
+  plant-ok-color: "#50fa7b"
+  plant-problem-color: "#ff6363"
+  scrollbar-thumb-color: "#332b4d"
 
   # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
+  # SILK — variables for dashboards and cards
   # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
+  silk-style: "classic"
+  silk-bg: "#12101a"
+  silk-panel: "#1a162a"
+  silk-raise: "#221c34"
+  silk-line: "#332b4d"
+  silk-line-strong: "#5a5a7a"
+  silk-fg: "#f8f8f2"
+  silk-dim: "#8c8cb0"
+  silk-mute: "#5a5a7a"
+  silk-purple: "#e135ff"
+  silk-cyan: "#80ffea"
+  silk-coral: "#ff6ac1"
+  silk-yellow: "#f1fa8c"
+  silk-green: "#50fa7b"
+  silk-red: "#ff6363"
+  silk-on-accent: "#12101a"
+  silk-select: "#e135ff"
+  silk-select-ink: "#12101a"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
   modes:
     dark: {}
 
@@ -495,115 +446,134 @@ SilkCircuit Vibrant:
   color-divider-rgb: "46, 35, 72"
   color-glow: "#ff00cc"
   color-glow-rgb: "255, 0, 204"
-  card-mod-theme: SilkCircuit Vibrant
-
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
-  primary-color: var(--color-primary)
-  light-primary-color: var(--color-primary-light)
-  dark-primary-color: var(--color-primary-dark)
-  accent-color: var(--color-pink)
-  light-accent-color: var(--color-pink-light)
-  secondary-color: var(--color-cyan)
+  primary-color: "#ff00ff"
+  light-primary-color: "#ff66ff"
+  dark-primary-color: "#c200c2"
+  accent-color: "#ff00cc"
+  light-accent-color: "#ff66dd"
+  secondary-color: "#00ffcc"
 
   # Dashboard-facing palette aliases
-  purple-color: var(--color-primary)
-  pink-color: var(--color-pink)
-  light-pink-color: var(--color-pink-light)
-  dark-pink-color: var(--color-primary-dark)
-  magenta-color: var(--color-magenta)
-  blue-color: var(--color-cyan)
-  cyan-color: var(--color-cyan)
-  green-color: var(--color-green)
-  yellow-color: var(--color-yellow)
-  red-color: var(--color-red)
-  orange-color: var(--color-orange)
-  coral-color: var(--color-coral)
-  teal-color: var(--color-teal)
+  purple-color: "#ff00ff"
+  pink-color: "#ff00cc"
+  light-pink-color: "#ff66dd"
+  dark-pink-color: "#c200c2"
+  magenta-color: "#ff00ff"
+  blue-color: "#00ffcc"
+  cyan-color: "#00ffcc"
+  green-color: "#00ff66"
+  yellow-color: "#ffcc00"
+  red-color: "#ff3366"
+  orange-color: "#ff00aa"
+  coral-color: "#f78c6c"
+  teal-color: "#00ffaa"
 
   # Status
-  info-color: var(--color-cyan)
-  success-color: var(--color-green)
-  warning-color: var(--color-yellow)
-  error-color: var(--color-red)
+  info-color: "#00ffcc"
+  success-color: "#00ff66"
+  warning-color: "#ffcc00"
+  error-color: "#ff3366"
 
   # ============================================
   # BACKGROUNDS
   # ============================================
-  primary-background-color: var(--color-bg)
-  secondary-background-color: var(--color-bg-card)
-  card-background-color: var(--color-bg-card)
-  ha-card-background: var(--color-bg-card)
-  divider-color: var(--color-divider)
-  paper-dialog-background-color: var(--color-bg-card)
-  markdown-code-background-color: var(--color-bg-elevated)
-  code-editor-background-color: var(--color-bg-elevated)
-  material-background-color: var(--color-bg-card)
-  material-secondary-background-color: var(--color-bg-elevated)
-  table-row-background-color: var(--color-bg-card)
-  table-row-alternative-background-color: var(--color-bg-elevated)
-  data-table-background-color: var(--color-bg)
+  primary-background-color: "#0f0c1a"
+  secondary-background-color: "#171225"
+  card-background-color: "#171225"
+  ha-card-background: "#171225"
+  divider-color: "#2e2348"
+  paper-dialog-background-color: "#171225"
+  markdown-code-background-color: "#1f1733"
+  code-editor-background-color: "#1f1733"
+  material-background-color: "#171225"
+  material-secondary-background-color: "#1f1733"
+  table-row-background-color: "#171225"
+  table-row-alternative-background-color: "#1f1733"
+  data-table-background-color: "#0f0c1a"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#0f0c1a"
+  ha-panel-toolbar-background: "#0f0c1a"
+  ha-data-table-background: "#0f0c1a"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#1f1733"
+  ha-color-form-background-hover: "#2e2348"
+  ha-color-form-background-disabled: "#0f0c1a"
+  ha-color-surface-default: "#171225"
+  ha-color-surface-low: "#0f0c1a"
+  ha-color-on-surface-default: "#f8f8f2"
+  ha-color-border-neutral-quiet: "#2e2348"
+  ha-color-border-neutral-normal: "#4a4a68"
+  ha-color-text-primary: "#f8f8f2"
+  ha-color-text-secondary: "#d0c5e0"
+  ha-color-text-disabled: "#8c86a8"
+  ha-color-text-link: "#ff00ff"
+  ha-color-focus: "#00ffcc"
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
   # ============================================
-  text-primary-color: var(--color-text)
-  primary-text-color: var(--color-text)
-  text-secondary-color: var(--color-text-muted)
-  secondary-text-color: var(--color-text-muted)
-  text-accent-color: var(--color-text-on-accent)
-  text-dark-color: var(--color-text-on-accent)
-  text-very-light-color: var(--color-text)
-  disabled-text-color: var(--color-text-disabled)
-  app-header-text-color: var(--color-text)
-  paper-card-header-color: var(--color-text)
-  paper-card-header-text-color: var(--color-text)
-  paper-font-headline_-_color: var(--color-text)
-  paper-font-subhead_-_color: var(--color-text-muted)
-  paper-font-body1_-_color: var(--color-text)
-  paper-font-caption_-_color: var(--color-text-muted)
-  paper-grey-50: var(--color-text)
-  paper-grey-200: var(--color-bg-card)
+  text-primary-color: "#f8f8f2"
+  primary-text-color: "#f8f8f2"
+  text-secondary-color: "#d0c5e0"
+  secondary-text-color: "#d0c5e0"
+  text-accent-color: "#0f0c1a"
+  text-dark-color: "#0f0c1a"
+  text-very-light-color: "#f8f8f2"
+  disabled-text-color: "#8c86a8"
+  app-header-text-color: "#f8f8f2"
+  paper-card-header-color: "#f8f8f2"
+  paper-card-header-text-color: "#f8f8f2"
+  paper-font-headline_-_color: "#f8f8f2"
+  paper-font-subhead_-_color: "#d0c5e0"
+  paper-font-body1_-_color: "#f8f8f2"
+  paper-font-caption_-_color: "#d0c5e0"
+  paper-grey-50: "#f8f8f2"
+  paper-grey-200: "#171225"
 
   # ============================================
   # SIDEBAR & HEADER
   # ============================================
-  sidebar-background-color: var(--color-bg-sidebar)
-  sidebar-icon-color: var(--color-primary)
-  sidebar-text-color: var(--color-text)
+  sidebar-background-color: "#08060f"
+  sidebar-icon-color: "#ff00ff"
+  sidebar-text-color: "#f8f8f2"
   sidebar-selected-background-color: rgba(var(--color-cyan-rgb), 0.18)
-  sidebar-selected-icon-color: var(--color-cyan)
-  sidebar-selected-text-color: var(--color-cyan)
-  app-header-background-color: var(--color-bg)
+  sidebar-selected-icon-color: "#00ffcc"
+  sidebar-selected-text-color: "#00ffcc"
+  app-header-background-color: "#0f0c1a"
   app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-drawer-background-color: var(--color-bg-sidebar)
-  paper-drawer-text-color: var(--color-text)
-  paper-drawer-selected-color: var(--color-primary)
-  paper-menu-background-color: var(--color-bg-card)
-  paper-menu-color: var(--color-text)
-  paper-menu-disabled-color: var(--color-text-disabled)
+  paper-drawer-background-color: "#08060f"
+  paper-drawer-text-color: "#f8f8f2"
+  paper-drawer-selected-color: "#ff00ff"
+  paper-menu-background-color: "#171225"
+  paper-menu-color: "#f8f8f2"
+  paper-menu-disabled-color: "#8c86a8"
 
   # ============================================
   # CARDS & STATE
   # ============================================
   ha-card-border-radius: "12px"
   ha-card-box-shadow: "0 2px 4px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12), 0 0 12px rgba(var(--color-glow-rgb), 0.3)"
-  paper-card-background-color: var(--color-bg-card)
-  state-icon-color: var(--color-primary)
-  state-icon-active-color: var(--color-pink)
-  state-icon-unavailable-color: var(--color-muted-dark)
-  state-on-color: var(--color-green)
-  state-off-color: var(--color-red)
-  state-idle-color: var(--color-cyan)
-  state-standby-color: var(--color-orange)
-  state-unknown-color: var(--color-muted)
-  paper-item-icon-color: var(--color-primary)
-  paper-item-icon-active-color: var(--color-pink)
-  paper-item-icon_-_color: var(--color-primary)
+  paper-card-background-color: "#171225"
+  state-icon-color: "#ff00ff"
+  state-icon-active-color: "#ff00cc"
+  state-icon-unavailable-color: "#4a4a68"
+  state-on-color: "#00ff66"
+  state-off-color: "#ff3366"
+  state-idle-color: "#00ffcc"
+  state-standby-color: "#ff00aa"
+  state-unknown-color: "#7a7a9c"
+  paper-item-icon-color: "#ff00ff"
+  paper-item-icon-active-color: "#ff00cc"
+  paper-item-icon_-_color: "#ff00ff"
   paper-item-min-height: "36px"
   paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-item-selected_-_color: var(--color-text)
+  paper-item-selected_-_color: "#f8f8f2"
   paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused-before_-_opacity: "0.12"
@@ -612,255 +582,186 @@ SilkCircuit Vibrant:
   # ============================================
   # CONTROLS — sliders, switches, toggles
   # ============================================
-  paper-slider-knob-color: var(--color-primary)
-  paper-slider-knob-start-color: var(--color-muted)
-  paper-slider-pin-color: var(--color-primary)
-  paper-slider-active-color: var(--color-primary)
-  paper-slider-secondary-color: var(--color-pink)
+  paper-slider-knob-color: "#ff00ff"
+  paper-slider-knob-start-color: "#7a7a9c"
+  paper-slider-pin-color: "#ff00ff"
+  paper-slider-active-color: "#ff00ff"
+  paper-slider-secondary-color: "#ff00cc"
   paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
-  switch-checked-button-color: var(--color-primary)
+  switch-checked-button-color: "#ff00ff"
   switch-checked-track-color: rgba(var(--color-primary-rgb), 0.6)
-  switch-unchecked-button-color: var(--color-muted)
+  switch-unchecked-button-color: "#7a7a9c"
   switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-toggle-button-checked-button-color: var(--color-primary)
+  paper-toggle-button-checked-button-color: "#ff00ff"
   paper-toggle-button-checked-bar-color: rgba(var(--color-primary-rgb), 0.6)
-  paper-toggle-button-unchecked-button-color: var(--color-muted)
+  paper-toggle-button-unchecked-button-color: "#7a7a9c"
   paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-active-color: var(--color-primary)
+  paper-progress-active-color: "#ff00ff"
   paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-disabled-active-color: var(--color-text-disabled)
-  paper-progress-secondary-color: var(--color-pink)
-  paper-spinner-color: var(--color-primary)
-  paper-spinner-layer-1-color: var(--color-primary)
-  paper-spinner-layer-2-color: var(--color-green)
-  paper-spinner-layer-3-color: var(--color-pink)
-  paper-spinner-layer-4-color: var(--color-cyan)
+  paper-progress-disabled-active-color: "#8c86a8"
+  paper-progress-secondary-color: "#ff00cc"
+  paper-spinner-color: "#ff00ff"
+  paper-spinner-layer-1-color: "#ff00ff"
+  paper-spinner-layer-2-color: "#00ff66"
+  paper-spinner-layer-3-color: "#ff00cc"
+  paper-spinner-layer-4-color: "#00ffcc"
 
   # ============================================
   # DROPDOWNS, MENUS & TABS
   # ============================================
-  paper-listbox-background-color: var(--color-bg-card)
-  paper-listbox-color: var(--color-text)
-  paper-dropdown-menu-color: var(--color-text)
-  paper-dropdown-menu-label-color: var(--color-text-muted)
-  input-dropdown-icon-color: var(--color-primary)
-  mdc-select-fill-color: var(--color-bg-elevated)
-  mdc-select-ink-color: var(--color-text)
-  mdc-select-label-ink-color: var(--color-text-muted)
-  mdc-select-idle-line-color: var(--color-primary)
-  mdc-select-dropdown-icon-color: var(--color-primary)
-  mdc-select-hover-line-color: var(--color-pink)
-  mdc-text-field-fill-color: var(--color-bg-elevated)
-  mdc-text-field-disabled-fill-color: var(--color-bg)
-  mdc-text-field-ink-color: var(--color-text)
-  mdc-text-field-label-ink-color: var(--color-text)
-  paper-tabs-selection-bar-color: var(--color-primary)
-  paper-tab-ink: var(--color-primary)
+  paper-listbox-background-color: "#171225"
+  paper-listbox-color: "#f8f8f2"
+  paper-dropdown-menu-color: "#f8f8f2"
+  paper-dropdown-menu-label-color: "#d0c5e0"
+  input-dropdown-icon-color: "#ff00ff"
+  mdc-select-fill-color: "#1f1733"
+  mdc-select-ink-color: "#f8f8f2"
+  mdc-select-label-ink-color: "#d0c5e0"
+  mdc-select-idle-line-color: "#ff00ff"
+  mdc-select-dropdown-icon-color: "#ff00ff"
+  mdc-select-hover-line-color: "#ff00cc"
+  mdc-text-field-fill-color: "#1f1733"
+  mdc-text-field-disabled-fill-color: "#0f0c1a"
+  mdc-text-field-ink-color: "#f8f8f2"
+  mdc-text-field-label-ink-color: "#f8f8f2"
+  paper-tabs-selection-bar-color: "#ff00ff"
+  paper-tab-ink: "#ff00ff"
   paper-tabs-container-color: "transparent"
   paper-tabs-content-container_-_background-color: "transparent"
-  paper-tabs-selection-bar_-_border-color: var(--color-primary)
+  paper-tabs-selection-bar_-_border-color: "#ff00ff"
 
   # ============================================
   # FORMS & INPUTS
   # ============================================
-  input-background-color: var(--color-bg-elevated)
-  input-fill-color: var(--color-bg-elevated)
-  input-ink-color: var(--color-text)
-  input-label-ink-color: var(--color-text-muted)
-  input-disabled-ink-color: var(--color-text-disabled)
-  input-disabled-fill-color: var(--color-bg)
-  input-idle-line-color: var(--color-primary)
-  input-hover-line-color: var(--color-pink)
-  input-disabled-line-color: var(--color-muted-dark)
-  input-outlined-idle-border-color: var(--color-primary)
-  input-outlined-hover-border-color: var(--color-pink)
-  input-outlined-disabled-border-color: var(--color-muted-dark)
-  paper-input-container-color: var(--color-text-muted)
-  paper-input-container-focus-color: var(--color-primary)
-  paper-input-container-invalid-color: var(--color-red)
-  paper-input-container-input-color: var(--color-text)
-  paper-checkbox-checkmark-color: var(--color-text-on-accent)
-  paper-checkbox-checked-color: var(--color-primary)
-  paper-checkbox-checked-ink-color: var(--color-primary)
-  paper-checkbox-unchecked-color: var(--color-primary)
-  paper-checkbox-unchecked-ink-color: var(--color-primary)
-  paper-checkbox-label-color: var(--color-text)
-  paper-checkbox-label-checked-color: var(--color-text)
-  paper-checkbox-disabled-color: var(--color-muted-dark)
-  paper-checkbox-disabled-ink-color: var(--color-muted-dark)
-  mdc-checkbox-unchecked-color: var(--color-muted)
-  paper-radio-button-checked-color: var(--color-primary)
-  paper-radio-button-checked-ink-color: var(--color-primary)
-  paper-radio-button-unchecked-color: var(--color-primary)
-  paper-radio-button-unchecked-ink-color: var(--color-primary)
-  paper-radio-button-label-color: var(--color-text)
-  paper-radio-button-disabled-color: var(--color-muted-dark)
+  input-background-color: "#1f1733"
+  input-fill-color: "#1f1733"
+  input-ink-color: "#f8f8f2"
+  input-label-ink-color: "#d0c5e0"
+  input-disabled-ink-color: "#8c86a8"
+  input-disabled-fill-color: "#0f0c1a"
+  input-idle-line-color: "#ff00ff"
+  input-hover-line-color: "#ff00cc"
+  input-disabled-line-color: "#4a4a68"
+  input-outlined-idle-border-color: "#ff00ff"
+  input-outlined-hover-border-color: "#ff00cc"
+  input-outlined-disabled-border-color: "#4a4a68"
+  paper-input-container-color: "#d0c5e0"
+  paper-input-container-focus-color: "#ff00ff"
+  paper-input-container-invalid-color: "#ff3366"
+  paper-input-container-input-color: "#f8f8f2"
+  paper-checkbox-checkmark-color: "#0f0c1a"
+  paper-checkbox-checked-color: "#ff00ff"
+  paper-checkbox-checked-ink-color: "#ff00ff"
+  paper-checkbox-unchecked-color: "#ff00ff"
+  paper-checkbox-unchecked-ink-color: "#ff00ff"
+  paper-checkbox-label-color: "#f8f8f2"
+  paper-checkbox-label-checked-color: "#f8f8f2"
+  paper-checkbox-disabled-color: "#4a4a68"
+  paper-checkbox-disabled-ink-color: "#4a4a68"
+  mdc-checkbox-unchecked-color: "#7a7a9c"
+  paper-radio-button-checked-color: "#ff00ff"
+  paper-radio-button-checked-ink-color: "#ff00ff"
+  paper-radio-button-unchecked-color: "#ff00ff"
+  paper-radio-button-unchecked-ink-color: "#ff00ff"
+  paper-radio-button-label-color: "#f8f8f2"
+  paper-radio-button-disabled-color: "#4a4a68"
   paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
-  paper-button-disabled-text-color: var(--color-text-disabled)
+  paper-button-disabled-text-color: "#8c86a8"
   paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
-  paper-button-disabled_-_color: var(--color-text-disabled)
+  paper-button-disabled_-_color: "#8c86a8"
   paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
-  paper-dialog-button-color: var(--color-primary)
+  paper-dialog-button-color: "#ff00ff"
 
   # ============================================
   # MDC THEMING
   # ============================================
-  mdc-theme-primary: var(--color-primary)
-  mdc-theme-secondary: var(--color-pink)
-  mdc-theme-background: var(--color-bg)
-  mdc-theme-surface: var(--color-bg-card)
-  mdc-theme-on-primary: var(--color-text-on-accent)
-  mdc-theme-on-secondary: var(--color-text-on-accent)
-  mdc-theme-on-surface: var(--color-text)
+  mdc-theme-primary: "#ff00ff"
+  mdc-theme-secondary: "#ff00cc"
+  mdc-theme-background: "#0f0c1a"
+  mdc-theme-surface: "#171225"
+  mdc-theme-on-primary: "#0f0c1a"
+  mdc-theme-on-secondary: "#0f0c1a"
+  mdc-theme-on-surface: "#f8f8f2"
 
   # ============================================
   # CHIPS, DIALOGS, BADGES
   # ============================================
-  paper-chip-background-color: var(--color-bg-card)
-  paper-chip-icon-color: var(--color-primary)
-  paper-chip-text-color: var(--color-text)
+  paper-chip-background-color: "#171225"
+  paper-chip-icon-color: "#ff00ff"
+  paper-chip-text-color: "#f8f8f2"
   paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-chip-selected-text-color: var(--color-text)
-  paper-toast-background-color: var(--color-bg-card)
-  paper-datepicker-ink-color: var(--color-text)
-  paper-datepicker-accent-color: var(--color-primary)
-  paper-datepicker-toggled-color: var(--color-primary)
-  paper-datepicker-disabled-color: var(--color-muted-dark)
-  paper-datepicker-calendar-color: var(--color-bg-card)
-  label-badge-red: var(--color-red)
-  label-badge-green: var(--color-green)
-  label-badge-blue: var(--color-cyan)
-  label-badge-yellow: var(--color-yellow)
-  label-badge-gray: var(--color-muted)
-  label-badge-text-color: var(--color-text)
+  paper-chip-selected-text-color: "#f8f8f2"
+  paper-toast-background-color: "#171225"
+  paper-datepicker-ink-color: "#f8f8f2"
+  paper-datepicker-accent-color: "#ff00ff"
+  paper-datepicker-toggled-color: "#ff00ff"
+  paper-datepicker-disabled-color: "#4a4a68"
+  paper-datepicker-calendar-color: "#171225"
+  label-badge-red: "#ff3366"
+  label-badge-green: "#00ff66"
+  label-badge-blue: "#00ffcc"
+  label-badge-yellow: "#ffcc00"
+  label-badge-gray: "#7a7a9c"
+  label-badge-text-color: "#f8f8f2"
   label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
 
   # ============================================
   # DOMAIN-SPECIFIC
   # ============================================
-  energy-grid-consumption-color: var(--color-red)
-  energy-grid-return-color: var(--color-green)
-  energy-solar-color: var(--color-yellow)
-  energy-battery-in-color: var(--color-cyan)
-  energy-battery-out-color: var(--color-orange)
-  energy-gas-color: var(--color-red)
-  energy-water-color: var(--color-cyan)
-  history-graph-color: var(--color-pink)
-  light-color: var(--color-yellow)
-  logbook-entry-color: var(--color-pink)
+  energy-grid-consumption-color: "#ff3366"
+  energy-grid-return-color: "#00ff66"
+  energy-solar-color: "#ffcc00"
+  energy-battery-in-color: "#00ffcc"
+  energy-battery-out-color: "#ff00aa"
+  energy-gas-color: "#ff3366"
+  energy-water-color: "#00ffcc"
+  history-graph-color: "#ff00cc"
+  light-color: "#ffcc00"
+  logbook-entry-color: "#ff00cc"
   media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
-  mini-media-player-base-color: var(--color-text)
-  mini-media-player-accent-color: var(--color-pink)
-  svg-card-presets-color: var(--color-text)
-  weather-day-color: var(--color-yellow)
-  weather-night-color: var(--color-cyan)
-  climate-heat-color: var(--color-red)
-  climate-cool-color: var(--color-cyan)
-  climate-fan-only-color: var(--color-green)
-  climate-auto-color: var(--color-primary)
-  climate-dry-color: var(--color-orange)
-  climate-idle-color: var(--color-text-muted)
-  climate-off-color: var(--color-muted-dark)
-  plant-ok-color: var(--color-green)
-  plant-problem-color: var(--color-red)
-  scrollbar-thumb-color: var(--color-divider)
+  mini-media-player-base-color: "#f8f8f2"
+  mini-media-player-accent-color: "#ff00cc"
+  svg-card-presets-color: "#f8f8f2"
+  weather-day-color: "#ffcc00"
+  weather-night-color: "#00ffcc"
+  climate-heat-color: "#ff3366"
+  climate-cool-color: "#00ffcc"
+  climate-fan-only-color: "#00ff66"
+  climate-auto-color: "#ff00ff"
+  climate-dry-color: "#ff00aa"
+  climate-idle-color: "#d0c5e0"
+  climate-off-color: "#4a4a68"
+  plant-ok-color: "#00ff66"
+  plant-problem-color: "#ff3366"
+  scrollbar-thumb-color: "#2e2348"
 
   # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
+  # SILK — variables for dashboards and cards
   # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
+  silk-style: "classic"
+  silk-bg: "#0f0c1a"
+  silk-panel: "#171225"
+  silk-raise: "#1f1733"
+  silk-line: "#2e2348"
+  silk-line-strong: "#4a4a68"
+  silk-fg: "#f8f8f2"
+  silk-dim: "#7a7a9c"
+  silk-mute: "#4a4a68"
+  silk-purple: "#ff00ff"
+  silk-cyan: "#00ffcc"
+  silk-coral: "#f78c6c"
+  silk-yellow: "#ffcc00"
+  silk-green: "#00ff66"
+  silk-red: "#ff3366"
+  silk-on-accent: "#0f0c1a"
+  silk-select: "#ff00ff"
+  silk-select-ink: "#0f0c1a"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
   modes:
     dark: {}
 
@@ -924,115 +825,134 @@ SilkCircuit Soft:
   color-divider-rgb: "62, 52, 86"
   color-glow: "#ff99dd"
   color-glow-rgb: "255, 153, 221"
-  card-mod-theme: SilkCircuit Soft
-
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
-  primary-color: var(--color-primary)
-  light-primary-color: var(--color-primary-light)
-  dark-primary-color: var(--color-primary-dark)
-  accent-color: var(--color-pink)
-  light-accent-color: var(--color-pink-light)
-  secondary-color: var(--color-cyan)
+  primary-color: "#e892ff"
+  light-primary-color: "#f1b8ff"
+  dark-primary-color: "#c06edd"
+  accent-color: "#ff99dd"
+  light-accent-color: "#ffc2ff"
+  secondary-color: "#99ffee"
 
   # Dashboard-facing palette aliases
-  purple-color: var(--color-primary)
-  pink-color: var(--color-pink)
-  light-pink-color: var(--color-pink-light)
-  dark-pink-color: var(--color-primary-dark)
-  magenta-color: var(--color-magenta)
-  blue-color: var(--color-cyan)
-  cyan-color: var(--color-cyan)
-  green-color: var(--color-green)
-  yellow-color: var(--color-yellow)
-  red-color: var(--color-red)
-  orange-color: var(--color-orange)
-  coral-color: var(--color-coral)
-  teal-color: var(--color-teal)
+  purple-color: "#e892ff"
+  pink-color: "#ff99dd"
+  light-pink-color: "#ffc2ff"
+  dark-pink-color: "#c06edd"
+  magenta-color: "#ff99ff"
+  blue-color: "#99ffee"
+  cyan-color: "#99ffee"
+  green-color: "#66ff99"
+  yellow-color: "#ffe699"
+  red-color: "#ff6677"
+  orange-color: "#ffb38c"
+  coral-color: "#ff99dd"
+  teal-color: "#80ffcc"
 
   # Status
-  info-color: var(--color-cyan)
-  success-color: var(--color-green)
-  warning-color: var(--color-yellow)
-  error-color: var(--color-red)
+  info-color: "#99ffee"
+  success-color: "#66ff99"
+  warning-color: "#ffe699"
+  error-color: "#ff6677"
 
   # ============================================
   # BACKGROUNDS
   # ============================================
-  primary-background-color: var(--color-bg)
-  secondary-background-color: var(--color-bg-card)
-  card-background-color: var(--color-bg-card)
-  ha-card-background: var(--color-bg-card)
-  divider-color: var(--color-divider)
-  paper-dialog-background-color: var(--color-bg-card)
-  markdown-code-background-color: var(--color-bg-elevated)
-  code-editor-background-color: var(--color-bg-elevated)
-  material-background-color: var(--color-bg-card)
-  material-secondary-background-color: var(--color-bg-elevated)
-  table-row-background-color: var(--color-bg-card)
-  table-row-alternative-background-color: var(--color-bg-elevated)
-  data-table-background-color: var(--color-bg)
+  primary-background-color: "#1a1626"
+  secondary-background-color: "#241f33"
+  card-background-color: "#241f33"
+  ha-card-background: "#241f33"
+  divider-color: "#3e3456"
+  paper-dialog-background-color: "#241f33"
+  markdown-code-background-color: "#2e2845"
+  code-editor-background-color: "#2e2845"
+  material-background-color: "#241f33"
+  material-secondary-background-color: "#2e2845"
+  table-row-background-color: "#241f33"
+  table-row-alternative-background-color: "#2e2845"
+  data-table-background-color: "#1a1626"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#1a1626"
+  ha-panel-toolbar-background: "#1a1626"
+  ha-data-table-background: "#1a1626"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#2e2845"
+  ha-color-form-background-hover: "#3e3456"
+  ha-color-form-background-disabled: "#1a1626"
+  ha-color-surface-default: "#241f33"
+  ha-color-surface-low: "#1a1626"
+  ha-color-on-surface-default: "#f0ecf8"
+  ha-color-border-neutral-quiet: "#3e3456"
+  ha-color-border-neutral-normal: "#5a5a7a"
+  ha-color-text-primary: "#f0ecf8"
+  ha-color-text-secondary: "#c8c0db"
+  ha-color-text-disabled: "#8c86a8"
+  ha-color-text-link: "#e892ff"
+  ha-color-focus: "#99ffee"
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
   # ============================================
-  text-primary-color: var(--color-text)
-  primary-text-color: var(--color-text)
-  text-secondary-color: var(--color-text-muted)
-  secondary-text-color: var(--color-text-muted)
-  text-accent-color: var(--color-text-on-accent)
-  text-dark-color: var(--color-text-on-accent)
-  text-very-light-color: var(--color-text)
-  disabled-text-color: var(--color-text-disabled)
-  app-header-text-color: var(--color-text)
-  paper-card-header-color: var(--color-text)
-  paper-card-header-text-color: var(--color-text)
-  paper-font-headline_-_color: var(--color-text)
-  paper-font-subhead_-_color: var(--color-text-muted)
-  paper-font-body1_-_color: var(--color-text)
-  paper-font-caption_-_color: var(--color-text-muted)
-  paper-grey-50: var(--color-text)
-  paper-grey-200: var(--color-bg-card)
+  text-primary-color: "#f0ecf8"
+  primary-text-color: "#f0ecf8"
+  text-secondary-color: "#c8c0db"
+  secondary-text-color: "#c8c0db"
+  text-accent-color: "#1a1626"
+  text-dark-color: "#1a1626"
+  text-very-light-color: "#f0ecf8"
+  disabled-text-color: "#8c86a8"
+  app-header-text-color: "#f0ecf8"
+  paper-card-header-color: "#f0ecf8"
+  paper-card-header-text-color: "#f0ecf8"
+  paper-font-headline_-_color: "#f0ecf8"
+  paper-font-subhead_-_color: "#c8c0db"
+  paper-font-body1_-_color: "#f0ecf8"
+  paper-font-caption_-_color: "#c8c0db"
+  paper-grey-50: "#f0ecf8"
+  paper-grey-200: "#241f33"
 
   # ============================================
   # SIDEBAR & HEADER
   # ============================================
-  sidebar-background-color: var(--color-bg-sidebar)
-  sidebar-icon-color: var(--color-primary)
-  sidebar-text-color: var(--color-text)
+  sidebar-background-color: "#141220"
+  sidebar-icon-color: "#e892ff"
+  sidebar-text-color: "#f0ecf8"
   sidebar-selected-background-color: rgba(var(--color-cyan-rgb), 0.18)
-  sidebar-selected-icon-color: var(--color-cyan)
-  sidebar-selected-text-color: var(--color-cyan)
-  app-header-background-color: var(--color-bg)
+  sidebar-selected-icon-color: "#99ffee"
+  sidebar-selected-text-color: "#99ffee"
+  app-header-background-color: "#1a1626"
   app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-drawer-background-color: var(--color-bg-sidebar)
-  paper-drawer-text-color: var(--color-text)
-  paper-drawer-selected-color: var(--color-primary)
-  paper-menu-background-color: var(--color-bg-card)
-  paper-menu-color: var(--color-text)
-  paper-menu-disabled-color: var(--color-text-disabled)
+  paper-drawer-background-color: "#141220"
+  paper-drawer-text-color: "#f0ecf8"
+  paper-drawer-selected-color: "#e892ff"
+  paper-menu-background-color: "#241f33"
+  paper-menu-color: "#f0ecf8"
+  paper-menu-disabled-color: "#8c86a8"
 
   # ============================================
   # CARDS & STATE
   # ============================================
   ha-card-border-radius: "12px"
   ha-card-box-shadow: "0 2px 4px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12), 0 0 12px rgba(var(--color-glow-rgb), 0.3)"
-  paper-card-background-color: var(--color-bg-card)
-  state-icon-color: var(--color-primary)
-  state-icon-active-color: var(--color-pink)
-  state-icon-unavailable-color: var(--color-muted-dark)
-  state-on-color: var(--color-green)
-  state-off-color: var(--color-red)
-  state-idle-color: var(--color-cyan)
-  state-standby-color: var(--color-orange)
-  state-unknown-color: var(--color-muted)
-  paper-item-icon-color: var(--color-primary)
-  paper-item-icon-active-color: var(--color-pink)
-  paper-item-icon_-_color: var(--color-primary)
+  paper-card-background-color: "#241f33"
+  state-icon-color: "#e892ff"
+  state-icon-active-color: "#ff99dd"
+  state-icon-unavailable-color: "#5a5a7a"
+  state-on-color: "#66ff99"
+  state-off-color: "#ff6677"
+  state-idle-color: "#99ffee"
+  state-standby-color: "#ffb38c"
+  state-unknown-color: "#8c8cb0"
+  paper-item-icon-color: "#e892ff"
+  paper-item-icon-active-color: "#ff99dd"
+  paper-item-icon_-_color: "#e892ff"
   paper-item-min-height: "36px"
   paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-item-selected_-_color: var(--color-text)
+  paper-item-selected_-_color: "#f0ecf8"
   paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused-before_-_opacity: "0.12"
@@ -1041,255 +961,186 @@ SilkCircuit Soft:
   # ============================================
   # CONTROLS — sliders, switches, toggles
   # ============================================
-  paper-slider-knob-color: var(--color-primary)
-  paper-slider-knob-start-color: var(--color-muted)
-  paper-slider-pin-color: var(--color-primary)
-  paper-slider-active-color: var(--color-primary)
-  paper-slider-secondary-color: var(--color-pink)
+  paper-slider-knob-color: "#e892ff"
+  paper-slider-knob-start-color: "#8c8cb0"
+  paper-slider-pin-color: "#e892ff"
+  paper-slider-active-color: "#e892ff"
+  paper-slider-secondary-color: "#ff99dd"
   paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
-  switch-checked-button-color: var(--color-primary)
+  switch-checked-button-color: "#e892ff"
   switch-checked-track-color: rgba(var(--color-primary-rgb), 0.6)
-  switch-unchecked-button-color: var(--color-muted)
+  switch-unchecked-button-color: "#8c8cb0"
   switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-toggle-button-checked-button-color: var(--color-primary)
+  paper-toggle-button-checked-button-color: "#e892ff"
   paper-toggle-button-checked-bar-color: rgba(var(--color-primary-rgb), 0.6)
-  paper-toggle-button-unchecked-button-color: var(--color-muted)
+  paper-toggle-button-unchecked-button-color: "#8c8cb0"
   paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-active-color: var(--color-primary)
+  paper-progress-active-color: "#e892ff"
   paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-disabled-active-color: var(--color-text-disabled)
-  paper-progress-secondary-color: var(--color-pink)
-  paper-spinner-color: var(--color-primary)
-  paper-spinner-layer-1-color: var(--color-primary)
-  paper-spinner-layer-2-color: var(--color-green)
-  paper-spinner-layer-3-color: var(--color-pink)
-  paper-spinner-layer-4-color: var(--color-cyan)
+  paper-progress-disabled-active-color: "#8c86a8"
+  paper-progress-secondary-color: "#ff99dd"
+  paper-spinner-color: "#e892ff"
+  paper-spinner-layer-1-color: "#e892ff"
+  paper-spinner-layer-2-color: "#66ff99"
+  paper-spinner-layer-3-color: "#ff99dd"
+  paper-spinner-layer-4-color: "#99ffee"
 
   # ============================================
   # DROPDOWNS, MENUS & TABS
   # ============================================
-  paper-listbox-background-color: var(--color-bg-card)
-  paper-listbox-color: var(--color-text)
-  paper-dropdown-menu-color: var(--color-text)
-  paper-dropdown-menu-label-color: var(--color-text-muted)
-  input-dropdown-icon-color: var(--color-primary)
-  mdc-select-fill-color: var(--color-bg-elevated)
-  mdc-select-ink-color: var(--color-text)
-  mdc-select-label-ink-color: var(--color-text-muted)
-  mdc-select-idle-line-color: var(--color-primary)
-  mdc-select-dropdown-icon-color: var(--color-primary)
-  mdc-select-hover-line-color: var(--color-pink)
-  mdc-text-field-fill-color: var(--color-bg-elevated)
-  mdc-text-field-disabled-fill-color: var(--color-bg)
-  mdc-text-field-ink-color: var(--color-text)
-  mdc-text-field-label-ink-color: var(--color-text)
-  paper-tabs-selection-bar-color: var(--color-primary)
-  paper-tab-ink: var(--color-primary)
+  paper-listbox-background-color: "#241f33"
+  paper-listbox-color: "#f0ecf8"
+  paper-dropdown-menu-color: "#f0ecf8"
+  paper-dropdown-menu-label-color: "#c8c0db"
+  input-dropdown-icon-color: "#e892ff"
+  mdc-select-fill-color: "#2e2845"
+  mdc-select-ink-color: "#f0ecf8"
+  mdc-select-label-ink-color: "#c8c0db"
+  mdc-select-idle-line-color: "#e892ff"
+  mdc-select-dropdown-icon-color: "#e892ff"
+  mdc-select-hover-line-color: "#ff99dd"
+  mdc-text-field-fill-color: "#2e2845"
+  mdc-text-field-disabled-fill-color: "#1a1626"
+  mdc-text-field-ink-color: "#f0ecf8"
+  mdc-text-field-label-ink-color: "#f0ecf8"
+  paper-tabs-selection-bar-color: "#e892ff"
+  paper-tab-ink: "#e892ff"
   paper-tabs-container-color: "transparent"
   paper-tabs-content-container_-_background-color: "transparent"
-  paper-tabs-selection-bar_-_border-color: var(--color-primary)
+  paper-tabs-selection-bar_-_border-color: "#e892ff"
 
   # ============================================
   # FORMS & INPUTS
   # ============================================
-  input-background-color: var(--color-bg-elevated)
-  input-fill-color: var(--color-bg-elevated)
-  input-ink-color: var(--color-text)
-  input-label-ink-color: var(--color-text-muted)
-  input-disabled-ink-color: var(--color-text-disabled)
-  input-disabled-fill-color: var(--color-bg)
-  input-idle-line-color: var(--color-primary)
-  input-hover-line-color: var(--color-pink)
-  input-disabled-line-color: var(--color-muted-dark)
-  input-outlined-idle-border-color: var(--color-primary)
-  input-outlined-hover-border-color: var(--color-pink)
-  input-outlined-disabled-border-color: var(--color-muted-dark)
-  paper-input-container-color: var(--color-text-muted)
-  paper-input-container-focus-color: var(--color-primary)
-  paper-input-container-invalid-color: var(--color-red)
-  paper-input-container-input-color: var(--color-text)
-  paper-checkbox-checkmark-color: var(--color-text-on-accent)
-  paper-checkbox-checked-color: var(--color-primary)
-  paper-checkbox-checked-ink-color: var(--color-primary)
-  paper-checkbox-unchecked-color: var(--color-primary)
-  paper-checkbox-unchecked-ink-color: var(--color-primary)
-  paper-checkbox-label-color: var(--color-text)
-  paper-checkbox-label-checked-color: var(--color-text)
-  paper-checkbox-disabled-color: var(--color-muted-dark)
-  paper-checkbox-disabled-ink-color: var(--color-muted-dark)
-  mdc-checkbox-unchecked-color: var(--color-muted)
-  paper-radio-button-checked-color: var(--color-primary)
-  paper-radio-button-checked-ink-color: var(--color-primary)
-  paper-radio-button-unchecked-color: var(--color-primary)
-  paper-radio-button-unchecked-ink-color: var(--color-primary)
-  paper-radio-button-label-color: var(--color-text)
-  paper-radio-button-disabled-color: var(--color-muted-dark)
+  input-background-color: "#2e2845"
+  input-fill-color: "#2e2845"
+  input-ink-color: "#f0ecf8"
+  input-label-ink-color: "#c8c0db"
+  input-disabled-ink-color: "#8c86a8"
+  input-disabled-fill-color: "#1a1626"
+  input-idle-line-color: "#e892ff"
+  input-hover-line-color: "#ff99dd"
+  input-disabled-line-color: "#5a5a7a"
+  input-outlined-idle-border-color: "#e892ff"
+  input-outlined-hover-border-color: "#ff99dd"
+  input-outlined-disabled-border-color: "#5a5a7a"
+  paper-input-container-color: "#c8c0db"
+  paper-input-container-focus-color: "#e892ff"
+  paper-input-container-invalid-color: "#ff6677"
+  paper-input-container-input-color: "#f0ecf8"
+  paper-checkbox-checkmark-color: "#1a1626"
+  paper-checkbox-checked-color: "#e892ff"
+  paper-checkbox-checked-ink-color: "#e892ff"
+  paper-checkbox-unchecked-color: "#e892ff"
+  paper-checkbox-unchecked-ink-color: "#e892ff"
+  paper-checkbox-label-color: "#f0ecf8"
+  paper-checkbox-label-checked-color: "#f0ecf8"
+  paper-checkbox-disabled-color: "#5a5a7a"
+  paper-checkbox-disabled-ink-color: "#5a5a7a"
+  mdc-checkbox-unchecked-color: "#8c8cb0"
+  paper-radio-button-checked-color: "#e892ff"
+  paper-radio-button-checked-ink-color: "#e892ff"
+  paper-radio-button-unchecked-color: "#e892ff"
+  paper-radio-button-unchecked-ink-color: "#e892ff"
+  paper-radio-button-label-color: "#f0ecf8"
+  paper-radio-button-disabled-color: "#5a5a7a"
   paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
-  paper-button-disabled-text-color: var(--color-text-disabled)
+  paper-button-disabled-text-color: "#8c86a8"
   paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
-  paper-button-disabled_-_color: var(--color-text-disabled)
+  paper-button-disabled_-_color: "#8c86a8"
   paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
-  paper-dialog-button-color: var(--color-primary)
+  paper-dialog-button-color: "#e892ff"
 
   # ============================================
   # MDC THEMING
   # ============================================
-  mdc-theme-primary: var(--color-primary)
-  mdc-theme-secondary: var(--color-pink)
-  mdc-theme-background: var(--color-bg)
-  mdc-theme-surface: var(--color-bg-card)
-  mdc-theme-on-primary: var(--color-text-on-accent)
-  mdc-theme-on-secondary: var(--color-text-on-accent)
-  mdc-theme-on-surface: var(--color-text)
+  mdc-theme-primary: "#e892ff"
+  mdc-theme-secondary: "#ff99dd"
+  mdc-theme-background: "#1a1626"
+  mdc-theme-surface: "#241f33"
+  mdc-theme-on-primary: "#1a1626"
+  mdc-theme-on-secondary: "#1a1626"
+  mdc-theme-on-surface: "#f0ecf8"
 
   # ============================================
   # CHIPS, DIALOGS, BADGES
   # ============================================
-  paper-chip-background-color: var(--color-bg-card)
-  paper-chip-icon-color: var(--color-primary)
-  paper-chip-text-color: var(--color-text)
+  paper-chip-background-color: "#241f33"
+  paper-chip-icon-color: "#e892ff"
+  paper-chip-text-color: "#f0ecf8"
   paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-chip-selected-text-color: var(--color-text)
-  paper-toast-background-color: var(--color-bg-card)
-  paper-datepicker-ink-color: var(--color-text)
-  paper-datepicker-accent-color: var(--color-primary)
-  paper-datepicker-toggled-color: var(--color-primary)
-  paper-datepicker-disabled-color: var(--color-muted-dark)
-  paper-datepicker-calendar-color: var(--color-bg-card)
-  label-badge-red: var(--color-red)
-  label-badge-green: var(--color-green)
-  label-badge-blue: var(--color-cyan)
-  label-badge-yellow: var(--color-yellow)
-  label-badge-gray: var(--color-muted)
-  label-badge-text-color: var(--color-text)
+  paper-chip-selected-text-color: "#f0ecf8"
+  paper-toast-background-color: "#241f33"
+  paper-datepicker-ink-color: "#f0ecf8"
+  paper-datepicker-accent-color: "#e892ff"
+  paper-datepicker-toggled-color: "#e892ff"
+  paper-datepicker-disabled-color: "#5a5a7a"
+  paper-datepicker-calendar-color: "#241f33"
+  label-badge-red: "#ff6677"
+  label-badge-green: "#66ff99"
+  label-badge-blue: "#99ffee"
+  label-badge-yellow: "#ffe699"
+  label-badge-gray: "#8c8cb0"
+  label-badge-text-color: "#f0ecf8"
   label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
 
   # ============================================
   # DOMAIN-SPECIFIC
   # ============================================
-  energy-grid-consumption-color: var(--color-red)
-  energy-grid-return-color: var(--color-green)
-  energy-solar-color: var(--color-yellow)
-  energy-battery-in-color: var(--color-cyan)
-  energy-battery-out-color: var(--color-orange)
-  energy-gas-color: var(--color-red)
-  energy-water-color: var(--color-cyan)
-  history-graph-color: var(--color-pink)
-  light-color: var(--color-yellow)
-  logbook-entry-color: var(--color-pink)
+  energy-grid-consumption-color: "#ff6677"
+  energy-grid-return-color: "#66ff99"
+  energy-solar-color: "#ffe699"
+  energy-battery-in-color: "#99ffee"
+  energy-battery-out-color: "#ffb38c"
+  energy-gas-color: "#ff6677"
+  energy-water-color: "#99ffee"
+  history-graph-color: "#ff99dd"
+  light-color: "#ffe699"
+  logbook-entry-color: "#ff99dd"
   media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
-  mini-media-player-base-color: var(--color-text)
-  mini-media-player-accent-color: var(--color-pink)
-  svg-card-presets-color: var(--color-text)
-  weather-day-color: var(--color-yellow)
-  weather-night-color: var(--color-cyan)
-  climate-heat-color: var(--color-red)
-  climate-cool-color: var(--color-cyan)
-  climate-fan-only-color: var(--color-green)
-  climate-auto-color: var(--color-primary)
-  climate-dry-color: var(--color-orange)
-  climate-idle-color: var(--color-text-muted)
-  climate-off-color: var(--color-muted-dark)
-  plant-ok-color: var(--color-green)
-  plant-problem-color: var(--color-red)
-  scrollbar-thumb-color: var(--color-divider)
+  mini-media-player-base-color: "#f0ecf8"
+  mini-media-player-accent-color: "#ff99dd"
+  svg-card-presets-color: "#f0ecf8"
+  weather-day-color: "#ffe699"
+  weather-night-color: "#99ffee"
+  climate-heat-color: "#ff6677"
+  climate-cool-color: "#99ffee"
+  climate-fan-only-color: "#66ff99"
+  climate-auto-color: "#e892ff"
+  climate-dry-color: "#ffb38c"
+  climate-idle-color: "#c8c0db"
+  climate-off-color: "#5a5a7a"
+  plant-ok-color: "#66ff99"
+  plant-problem-color: "#ff6677"
+  scrollbar-thumb-color: "#3e3456"
 
   # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
+  # SILK — variables for dashboards and cards
   # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
+  silk-style: "classic"
+  silk-bg: "#1a1626"
+  silk-panel: "#241f33"
+  silk-raise: "#2e2845"
+  silk-line: "#3e3456"
+  silk-line-strong: "#5a5a7a"
+  silk-fg: "#f0ecf8"
+  silk-dim: "#8c8cb0"
+  silk-mute: "#5a5a7a"
+  silk-purple: "#e892ff"
+  silk-cyan: "#99ffee"
+  silk-coral: "#ff99dd"
+  silk-yellow: "#ffe699"
+  silk-green: "#66ff99"
+  silk-red: "#ff6677"
+  silk-on-accent: "#1a1626"
+  silk-select: "#e892ff"
+  silk-select-ink: "#1a1626"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
   modes:
     dark: {}
 
@@ -1353,115 +1204,134 @@ SilkCircuit Glow:
   color-divider-rgb: "42, 10, 68"
   color-glow: "#ff00ff"
   color-glow-rgb: "255, 0, 255"
-  card-mod-theme: SilkCircuit Glow
-
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
-  primary-color: var(--color-primary)
-  light-primary-color: var(--color-primary-light)
-  dark-primary-color: var(--color-primary-dark)
-  accent-color: var(--color-pink)
-  light-accent-color: var(--color-pink-light)
-  secondary-color: var(--color-cyan)
+  primary-color: "#ff00ff"
+  light-primary-color: "#ff66ff"
+  dark-primary-color: "#cc66ff"
+  accent-color: "#ff66ff"
+  light-accent-color: "#ff99ff"
+  secondary-color: "#00ffff"
 
   # Dashboard-facing palette aliases
-  purple-color: var(--color-primary)
-  pink-color: var(--color-pink)
-  light-pink-color: var(--color-pink-light)
-  dark-pink-color: var(--color-primary-dark)
-  magenta-color: var(--color-magenta)
-  blue-color: var(--color-cyan)
-  cyan-color: var(--color-cyan)
-  green-color: var(--color-green)
-  yellow-color: var(--color-yellow)
-  red-color: var(--color-red)
-  orange-color: var(--color-orange)
-  coral-color: var(--color-coral)
-  teal-color: var(--color-teal)
+  purple-color: "#ff00ff"
+  pink-color: "#ff66ff"
+  light-pink-color: "#ff99ff"
+  dark-pink-color: "#cc66ff"
+  magenta-color: "#ff00ff"
+  blue-color: "#00ffff"
+  cyan-color: "#00ffff"
+  green-color: "#00ff00"
+  yellow-color: "#ffff00"
+  red-color: "#ff0066"
+  orange-color: "#ff66ff"
+  coral-color: "#ff66ff"
+  teal-color: "#00ffcc"
 
   # Status
-  info-color: var(--color-cyan)
-  success-color: var(--color-green)
-  warning-color: var(--color-yellow)
-  error-color: var(--color-red)
+  info-color: "#00ffff"
+  success-color: "#00ff00"
+  warning-color: "#ffff00"
+  error-color: "#ff0066"
 
   # ============================================
   # BACKGROUNDS
   # ============================================
-  primary-background-color: var(--color-bg)
-  secondary-background-color: var(--color-bg-card)
-  card-background-color: var(--color-bg-card)
-  ha-card-background: var(--color-bg-card)
-  divider-color: var(--color-divider)
-  paper-dialog-background-color: var(--color-bg-card)
-  markdown-code-background-color: var(--color-bg-elevated)
-  code-editor-background-color: var(--color-bg-elevated)
-  material-background-color: var(--color-bg-card)
-  material-secondary-background-color: var(--color-bg-elevated)
-  table-row-background-color: var(--color-bg-card)
-  table-row-alternative-background-color: var(--color-bg-elevated)
-  data-table-background-color: var(--color-bg)
+  primary-background-color: "#0a0816"
+  secondary-background-color: "#14091f"
+  card-background-color: "#14091f"
+  ha-card-background: "#14091f"
+  divider-color: "#2a0a44"
+  paper-dialog-background-color: "#14091f"
+  markdown-code-background-color: "#1a0033"
+  code-editor-background-color: "#1a0033"
+  material-background-color: "#14091f"
+  material-secondary-background-color: "#1a0033"
+  table-row-background-color: "#14091f"
+  table-row-alternative-background-color: "#1a0033"
+  data-table-background-color: "#0a0816"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#0a0816"
+  ha-panel-toolbar-background: "#0a0816"
+  ha-data-table-background: "#0a0816"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#1a0033"
+  ha-color-form-background-hover: "#2a0a44"
+  ha-color-form-background-disabled: "#0a0816"
+  ha-color-surface-default: "#14091f"
+  ha-color-surface-low: "#0a0816"
+  ha-color-on-surface-default: "#ffffff"
+  ha-color-border-neutral-quiet: "#2a0a44"
+  ha-color-border-neutral-normal: "#444444"
+  ha-color-text-primary: "#ffffff"
+  ha-color-text-secondary: "#cc99ff"
+  ha-color-text-disabled: "#9977bb"
+  ha-color-text-link: "#ff00ff"
+  ha-color-focus: "#00ffff"
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
   # ============================================
-  text-primary-color: var(--color-text)
-  primary-text-color: var(--color-text)
-  text-secondary-color: var(--color-text-muted)
-  secondary-text-color: var(--color-text-muted)
-  text-accent-color: var(--color-text-on-accent)
-  text-dark-color: var(--color-text-on-accent)
-  text-very-light-color: var(--color-text)
-  disabled-text-color: var(--color-text-disabled)
-  app-header-text-color: var(--color-text)
-  paper-card-header-color: var(--color-text)
-  paper-card-header-text-color: var(--color-text)
-  paper-font-headline_-_color: var(--color-text)
-  paper-font-subhead_-_color: var(--color-text-muted)
-  paper-font-body1_-_color: var(--color-text)
-  paper-font-caption_-_color: var(--color-text-muted)
-  paper-grey-50: var(--color-text)
-  paper-grey-200: var(--color-bg-card)
+  text-primary-color: "#ffffff"
+  primary-text-color: "#ffffff"
+  text-secondary-color: "#cc99ff"
+  secondary-text-color: "#cc99ff"
+  text-accent-color: "#000000"
+  text-dark-color: "#000000"
+  text-very-light-color: "#ffffff"
+  disabled-text-color: "#9977bb"
+  app-header-text-color: "#ffffff"
+  paper-card-header-color: "#ffffff"
+  paper-card-header-text-color: "#ffffff"
+  paper-font-headline_-_color: "#ffffff"
+  paper-font-subhead_-_color: "#cc99ff"
+  paper-font-body1_-_color: "#ffffff"
+  paper-font-caption_-_color: "#cc99ff"
+  paper-grey-50: "#ffffff"
+  paper-grey-200: "#14091f"
 
   # ============================================
   # SIDEBAR & HEADER
   # ============================================
-  sidebar-background-color: var(--color-bg-sidebar)
-  sidebar-icon-color: var(--color-primary)
-  sidebar-text-color: var(--color-text)
+  sidebar-background-color: "#000000"
+  sidebar-icon-color: "#ff00ff"
+  sidebar-text-color: "#ffffff"
   sidebar-selected-background-color: rgba(var(--color-cyan-rgb), 0.18)
-  sidebar-selected-icon-color: var(--color-cyan)
-  sidebar-selected-text-color: var(--color-cyan)
-  app-header-background-color: var(--color-bg)
+  sidebar-selected-icon-color: "#00ffff"
+  sidebar-selected-text-color: "#00ffff"
+  app-header-background-color: "#0a0816"
   app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-drawer-background-color: var(--color-bg-sidebar)
-  paper-drawer-text-color: var(--color-text)
-  paper-drawer-selected-color: var(--color-primary)
-  paper-menu-background-color: var(--color-bg-card)
-  paper-menu-color: var(--color-text)
-  paper-menu-disabled-color: var(--color-text-disabled)
+  paper-drawer-background-color: "#000000"
+  paper-drawer-text-color: "#ffffff"
+  paper-drawer-selected-color: "#ff00ff"
+  paper-menu-background-color: "#14091f"
+  paper-menu-color: "#ffffff"
+  paper-menu-disabled-color: "#9977bb"
 
   # ============================================
   # CARDS & STATE
   # ============================================
   ha-card-border-radius: "12px"
   ha-card-box-shadow: "0 2px 4px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12), 0 0 12px rgba(var(--color-glow-rgb), 0.3)"
-  paper-card-background-color: var(--color-bg-card)
-  state-icon-color: var(--color-primary)
-  state-icon-active-color: var(--color-pink)
-  state-icon-unavailable-color: var(--color-muted-dark)
-  state-on-color: var(--color-green)
-  state-off-color: var(--color-red)
-  state-idle-color: var(--color-cyan)
-  state-standby-color: var(--color-orange)
-  state-unknown-color: var(--color-muted)
-  paper-item-icon-color: var(--color-primary)
-  paper-item-icon-active-color: var(--color-pink)
-  paper-item-icon_-_color: var(--color-primary)
+  paper-card-background-color: "#14091f"
+  state-icon-color: "#ff00ff"
+  state-icon-active-color: "#ff66ff"
+  state-icon-unavailable-color: "#444444"
+  state-on-color: "#00ff00"
+  state-off-color: "#ff0066"
+  state-idle-color: "#00ffff"
+  state-standby-color: "#ff66ff"
+  state-unknown-color: "#666666"
+  paper-item-icon-color: "#ff00ff"
+  paper-item-icon-active-color: "#ff66ff"
+  paper-item-icon_-_color: "#ff00ff"
   paper-item-min-height: "36px"
   paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-item-selected_-_color: var(--color-text)
+  paper-item-selected_-_color: "#ffffff"
   paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused-before_-_opacity: "0.12"
@@ -1470,255 +1340,186 @@ SilkCircuit Glow:
   # ============================================
   # CONTROLS — sliders, switches, toggles
   # ============================================
-  paper-slider-knob-color: var(--color-primary)
-  paper-slider-knob-start-color: var(--color-muted)
-  paper-slider-pin-color: var(--color-primary)
-  paper-slider-active-color: var(--color-primary)
-  paper-slider-secondary-color: var(--color-pink)
+  paper-slider-knob-color: "#ff00ff"
+  paper-slider-knob-start-color: "#666666"
+  paper-slider-pin-color: "#ff00ff"
+  paper-slider-active-color: "#ff00ff"
+  paper-slider-secondary-color: "#ff66ff"
   paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
-  switch-checked-button-color: var(--color-primary)
+  switch-checked-button-color: "#ff00ff"
   switch-checked-track-color: rgba(var(--color-primary-rgb), 0.6)
-  switch-unchecked-button-color: var(--color-muted)
+  switch-unchecked-button-color: "#666666"
   switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-toggle-button-checked-button-color: var(--color-primary)
+  paper-toggle-button-checked-button-color: "#ff00ff"
   paper-toggle-button-checked-bar-color: rgba(var(--color-primary-rgb), 0.6)
-  paper-toggle-button-unchecked-button-color: var(--color-muted)
+  paper-toggle-button-unchecked-button-color: "#666666"
   paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-active-color: var(--color-primary)
+  paper-progress-active-color: "#ff00ff"
   paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-disabled-active-color: var(--color-text-disabled)
-  paper-progress-secondary-color: var(--color-pink)
-  paper-spinner-color: var(--color-primary)
-  paper-spinner-layer-1-color: var(--color-primary)
-  paper-spinner-layer-2-color: var(--color-green)
-  paper-spinner-layer-3-color: var(--color-pink)
-  paper-spinner-layer-4-color: var(--color-cyan)
+  paper-progress-disabled-active-color: "#9977bb"
+  paper-progress-secondary-color: "#ff66ff"
+  paper-spinner-color: "#ff00ff"
+  paper-spinner-layer-1-color: "#ff00ff"
+  paper-spinner-layer-2-color: "#00ff00"
+  paper-spinner-layer-3-color: "#ff66ff"
+  paper-spinner-layer-4-color: "#00ffff"
 
   # ============================================
   # DROPDOWNS, MENUS & TABS
   # ============================================
-  paper-listbox-background-color: var(--color-bg-card)
-  paper-listbox-color: var(--color-text)
-  paper-dropdown-menu-color: var(--color-text)
-  paper-dropdown-menu-label-color: var(--color-text-muted)
-  input-dropdown-icon-color: var(--color-primary)
-  mdc-select-fill-color: var(--color-bg-elevated)
-  mdc-select-ink-color: var(--color-text)
-  mdc-select-label-ink-color: var(--color-text-muted)
-  mdc-select-idle-line-color: var(--color-primary)
-  mdc-select-dropdown-icon-color: var(--color-primary)
-  mdc-select-hover-line-color: var(--color-pink)
-  mdc-text-field-fill-color: var(--color-bg-elevated)
-  mdc-text-field-disabled-fill-color: var(--color-bg)
-  mdc-text-field-ink-color: var(--color-text)
-  mdc-text-field-label-ink-color: var(--color-text)
-  paper-tabs-selection-bar-color: var(--color-primary)
-  paper-tab-ink: var(--color-primary)
+  paper-listbox-background-color: "#14091f"
+  paper-listbox-color: "#ffffff"
+  paper-dropdown-menu-color: "#ffffff"
+  paper-dropdown-menu-label-color: "#cc99ff"
+  input-dropdown-icon-color: "#ff00ff"
+  mdc-select-fill-color: "#1a0033"
+  mdc-select-ink-color: "#ffffff"
+  mdc-select-label-ink-color: "#cc99ff"
+  mdc-select-idle-line-color: "#ff00ff"
+  mdc-select-dropdown-icon-color: "#ff00ff"
+  mdc-select-hover-line-color: "#ff66ff"
+  mdc-text-field-fill-color: "#1a0033"
+  mdc-text-field-disabled-fill-color: "#0a0816"
+  mdc-text-field-ink-color: "#ffffff"
+  mdc-text-field-label-ink-color: "#ffffff"
+  paper-tabs-selection-bar-color: "#ff00ff"
+  paper-tab-ink: "#ff00ff"
   paper-tabs-container-color: "transparent"
   paper-tabs-content-container_-_background-color: "transparent"
-  paper-tabs-selection-bar_-_border-color: var(--color-primary)
+  paper-tabs-selection-bar_-_border-color: "#ff00ff"
 
   # ============================================
   # FORMS & INPUTS
   # ============================================
-  input-background-color: var(--color-bg-elevated)
-  input-fill-color: var(--color-bg-elevated)
-  input-ink-color: var(--color-text)
-  input-label-ink-color: var(--color-text-muted)
-  input-disabled-ink-color: var(--color-text-disabled)
-  input-disabled-fill-color: var(--color-bg)
-  input-idle-line-color: var(--color-primary)
-  input-hover-line-color: var(--color-pink)
-  input-disabled-line-color: var(--color-muted-dark)
-  input-outlined-idle-border-color: var(--color-primary)
-  input-outlined-hover-border-color: var(--color-pink)
-  input-outlined-disabled-border-color: var(--color-muted-dark)
-  paper-input-container-color: var(--color-text-muted)
-  paper-input-container-focus-color: var(--color-primary)
-  paper-input-container-invalid-color: var(--color-red)
-  paper-input-container-input-color: var(--color-text)
-  paper-checkbox-checkmark-color: var(--color-text-on-accent)
-  paper-checkbox-checked-color: var(--color-primary)
-  paper-checkbox-checked-ink-color: var(--color-primary)
-  paper-checkbox-unchecked-color: var(--color-primary)
-  paper-checkbox-unchecked-ink-color: var(--color-primary)
-  paper-checkbox-label-color: var(--color-text)
-  paper-checkbox-label-checked-color: var(--color-text)
-  paper-checkbox-disabled-color: var(--color-muted-dark)
-  paper-checkbox-disabled-ink-color: var(--color-muted-dark)
-  mdc-checkbox-unchecked-color: var(--color-muted)
-  paper-radio-button-checked-color: var(--color-primary)
-  paper-radio-button-checked-ink-color: var(--color-primary)
-  paper-radio-button-unchecked-color: var(--color-primary)
-  paper-radio-button-unchecked-ink-color: var(--color-primary)
-  paper-radio-button-label-color: var(--color-text)
-  paper-radio-button-disabled-color: var(--color-muted-dark)
+  input-background-color: "#1a0033"
+  input-fill-color: "#1a0033"
+  input-ink-color: "#ffffff"
+  input-label-ink-color: "#cc99ff"
+  input-disabled-ink-color: "#9977bb"
+  input-disabled-fill-color: "#0a0816"
+  input-idle-line-color: "#ff00ff"
+  input-hover-line-color: "#ff66ff"
+  input-disabled-line-color: "#444444"
+  input-outlined-idle-border-color: "#ff00ff"
+  input-outlined-hover-border-color: "#ff66ff"
+  input-outlined-disabled-border-color: "#444444"
+  paper-input-container-color: "#cc99ff"
+  paper-input-container-focus-color: "#ff00ff"
+  paper-input-container-invalid-color: "#ff0066"
+  paper-input-container-input-color: "#ffffff"
+  paper-checkbox-checkmark-color: "#000000"
+  paper-checkbox-checked-color: "#ff00ff"
+  paper-checkbox-checked-ink-color: "#ff00ff"
+  paper-checkbox-unchecked-color: "#ff00ff"
+  paper-checkbox-unchecked-ink-color: "#ff00ff"
+  paper-checkbox-label-color: "#ffffff"
+  paper-checkbox-label-checked-color: "#ffffff"
+  paper-checkbox-disabled-color: "#444444"
+  paper-checkbox-disabled-ink-color: "#444444"
+  mdc-checkbox-unchecked-color: "#666666"
+  paper-radio-button-checked-color: "#ff00ff"
+  paper-radio-button-checked-ink-color: "#ff00ff"
+  paper-radio-button-unchecked-color: "#ff00ff"
+  paper-radio-button-unchecked-ink-color: "#ff00ff"
+  paper-radio-button-label-color: "#ffffff"
+  paper-radio-button-disabled-color: "#444444"
   paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
-  paper-button-disabled-text-color: var(--color-text-disabled)
+  paper-button-disabled-text-color: "#9977bb"
   paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
-  paper-button-disabled_-_color: var(--color-text-disabled)
+  paper-button-disabled_-_color: "#9977bb"
   paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
-  paper-dialog-button-color: var(--color-primary)
+  paper-dialog-button-color: "#ff00ff"
 
   # ============================================
   # MDC THEMING
   # ============================================
-  mdc-theme-primary: var(--color-primary)
-  mdc-theme-secondary: var(--color-pink)
-  mdc-theme-background: var(--color-bg)
-  mdc-theme-surface: var(--color-bg-card)
-  mdc-theme-on-primary: var(--color-text-on-accent)
-  mdc-theme-on-secondary: var(--color-text-on-accent)
-  mdc-theme-on-surface: var(--color-text)
+  mdc-theme-primary: "#ff00ff"
+  mdc-theme-secondary: "#ff66ff"
+  mdc-theme-background: "#0a0816"
+  mdc-theme-surface: "#14091f"
+  mdc-theme-on-primary: "#000000"
+  mdc-theme-on-secondary: "#000000"
+  mdc-theme-on-surface: "#ffffff"
 
   # ============================================
   # CHIPS, DIALOGS, BADGES
   # ============================================
-  paper-chip-background-color: var(--color-bg-card)
-  paper-chip-icon-color: var(--color-primary)
-  paper-chip-text-color: var(--color-text)
+  paper-chip-background-color: "#14091f"
+  paper-chip-icon-color: "#ff00ff"
+  paper-chip-text-color: "#ffffff"
   paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-chip-selected-text-color: var(--color-text)
-  paper-toast-background-color: var(--color-bg-card)
-  paper-datepicker-ink-color: var(--color-text)
-  paper-datepicker-accent-color: var(--color-primary)
-  paper-datepicker-toggled-color: var(--color-primary)
-  paper-datepicker-disabled-color: var(--color-muted-dark)
-  paper-datepicker-calendar-color: var(--color-bg-card)
-  label-badge-red: var(--color-red)
-  label-badge-green: var(--color-green)
-  label-badge-blue: var(--color-cyan)
-  label-badge-yellow: var(--color-yellow)
-  label-badge-gray: var(--color-muted)
-  label-badge-text-color: var(--color-text)
+  paper-chip-selected-text-color: "#ffffff"
+  paper-toast-background-color: "#14091f"
+  paper-datepicker-ink-color: "#ffffff"
+  paper-datepicker-accent-color: "#ff00ff"
+  paper-datepicker-toggled-color: "#ff00ff"
+  paper-datepicker-disabled-color: "#444444"
+  paper-datepicker-calendar-color: "#14091f"
+  label-badge-red: "#ff0066"
+  label-badge-green: "#00ff00"
+  label-badge-blue: "#00ffff"
+  label-badge-yellow: "#ffff00"
+  label-badge-gray: "#666666"
+  label-badge-text-color: "#ffffff"
   label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
 
   # ============================================
   # DOMAIN-SPECIFIC
   # ============================================
-  energy-grid-consumption-color: var(--color-red)
-  energy-grid-return-color: var(--color-green)
-  energy-solar-color: var(--color-yellow)
-  energy-battery-in-color: var(--color-cyan)
-  energy-battery-out-color: var(--color-orange)
-  energy-gas-color: var(--color-red)
-  energy-water-color: var(--color-cyan)
-  history-graph-color: var(--color-pink)
-  light-color: var(--color-yellow)
-  logbook-entry-color: var(--color-pink)
+  energy-grid-consumption-color: "#ff0066"
+  energy-grid-return-color: "#00ff00"
+  energy-solar-color: "#ffff00"
+  energy-battery-in-color: "#00ffff"
+  energy-battery-out-color: "#ff66ff"
+  energy-gas-color: "#ff0066"
+  energy-water-color: "#00ffff"
+  history-graph-color: "#ff66ff"
+  light-color: "#ffff00"
+  logbook-entry-color: "#ff66ff"
   media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
-  mini-media-player-base-color: var(--color-text)
-  mini-media-player-accent-color: var(--color-pink)
-  svg-card-presets-color: var(--color-text)
-  weather-day-color: var(--color-yellow)
-  weather-night-color: var(--color-cyan)
-  climate-heat-color: var(--color-red)
-  climate-cool-color: var(--color-cyan)
-  climate-fan-only-color: var(--color-green)
-  climate-auto-color: var(--color-primary)
-  climate-dry-color: var(--color-orange)
-  climate-idle-color: var(--color-text-muted)
-  climate-off-color: var(--color-muted-dark)
-  plant-ok-color: var(--color-green)
-  plant-problem-color: var(--color-red)
-  scrollbar-thumb-color: var(--color-divider)
+  mini-media-player-base-color: "#ffffff"
+  mini-media-player-accent-color: "#ff66ff"
+  svg-card-presets-color: "#ffffff"
+  weather-day-color: "#ffff00"
+  weather-night-color: "#00ffff"
+  climate-heat-color: "#ff0066"
+  climate-cool-color: "#00ffff"
+  climate-fan-only-color: "#00ff00"
+  climate-auto-color: "#ff00ff"
+  climate-dry-color: "#ff66ff"
+  climate-idle-color: "#cc99ff"
+  climate-off-color: "#444444"
+  plant-ok-color: "#00ff00"
+  plant-problem-color: "#ff0066"
+  scrollbar-thumb-color: "#2a0a44"
 
   # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
+  # SILK — variables for dashboards and cards
   # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
+  silk-style: "classic"
+  silk-bg: "#0a0816"
+  silk-panel: "#14091f"
+  silk-raise: "#1a0033"
+  silk-line: "#2a0a44"
+  silk-line-strong: "#444444"
+  silk-fg: "#ffffff"
+  silk-dim: "#666666"
+  silk-mute: "#444444"
+  silk-purple: "#ff00ff"
+  silk-cyan: "#00ffff"
+  silk-coral: "#ff66ff"
+  silk-yellow: "#ffff00"
+  silk-green: "#00ff00"
+  silk-red: "#ff0066"
+  silk-on-accent: "#000000"
+  silk-select: "#ff00ff"
+  silk-select-ink: "#000000"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
   modes:
     dark: {}
 
@@ -1782,115 +1583,134 @@ SilkCircuit Dawn:
   color-divider-rgb: "224, 214, 245"
   color-glow: "#b40077"
   color-glow-rgb: "180, 0, 119"
-  card-mod-theme: SilkCircuit Dawn
-
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
-  primary-color: var(--color-primary)
-  light-primary-color: var(--color-primary-light)
-  dark-primary-color: var(--color-primary-dark)
-  accent-color: var(--color-pink)
-  light-accent-color: var(--color-pink-light)
-  secondary-color: var(--color-cyan)
+  primary-color: "#7e2bd5"
+  light-primary-color: "#9654e0"
+  dark-primary-color: "#5e1ba8"
+  accent-color: "#b40077"
+  light-accent-color: "#c04a8f"
+  secondary-color: "#007f8e"
 
   # Dashboard-facing palette aliases
-  purple-color: var(--color-primary)
-  pink-color: var(--color-pink)
-  light-pink-color: var(--color-pink-light)
-  dark-pink-color: var(--color-primary-dark)
-  magenta-color: var(--color-magenta)
-  blue-color: var(--color-cyan)
-  cyan-color: var(--color-cyan)
-  green-color: var(--color-green)
-  yellow-color: var(--color-yellow)
-  red-color: var(--color-red)
-  orange-color: var(--color-orange)
-  coral-color: var(--color-coral)
-  teal-color: var(--color-teal)
+  purple-color: "#7e2bd5"
+  pink-color: "#b40077"
+  light-pink-color: "#c04a8f"
+  dark-pink-color: "#5e1ba8"
+  magenta-color: "#b40077"
+  blue-color: "#007f8e"
+  cyan-color: "#007f8e"
+  green-color: "#2d8659"
+  yellow-color: "#a88600"
+  red-color: "#c1272d"
+  orange-color: "#c05621"
+  coral-color: "#c74a8c"
+  teal-color: "#1f9e7a"
 
   # Status
-  info-color: var(--color-cyan)
-  success-color: var(--color-green)
-  warning-color: var(--color-yellow)
-  error-color: var(--color-red)
+  info-color: "#007f8e"
+  success-color: "#2d8659"
+  warning-color: "#a88600"
+  error-color: "#c1272d"
 
   # ============================================
   # BACKGROUNDS
   # ============================================
-  primary-background-color: var(--color-bg)
-  secondary-background-color: var(--color-bg-card)
-  card-background-color: var(--color-bg-card)
-  ha-card-background: var(--color-bg-card)
-  divider-color: var(--color-divider)
-  paper-dialog-background-color: var(--color-bg-card)
-  markdown-code-background-color: var(--color-bg-elevated)
-  code-editor-background-color: var(--color-bg-elevated)
-  material-background-color: var(--color-bg-card)
-  material-secondary-background-color: var(--color-bg-elevated)
-  table-row-background-color: var(--color-bg-card)
-  table-row-alternative-background-color: var(--color-bg-elevated)
-  data-table-background-color: var(--color-bg)
+  primary-background-color: "#faf8ff"
+  secondary-background-color: "#ffffff"
+  card-background-color: "#ffffff"
+  ha-card-background: "#ffffff"
+  divider-color: "#e0d6f5"
+  paper-dialog-background-color: "#ffffff"
+  markdown-code-background-color: "#f1ecff"
+  code-editor-background-color: "#f1ecff"
+  material-background-color: "#ffffff"
+  material-secondary-background-color: "#f1ecff"
+  table-row-background-color: "#ffffff"
+  table-row-alternative-background-color: "#f1ecff"
+  data-table-background-color: "#faf8ff"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#faf8ff"
+  ha-panel-toolbar-background: "#faf8ff"
+  ha-data-table-background: "#faf8ff"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#f1ecff"
+  ha-color-form-background-hover: "#e0d6f5"
+  ha-color-form-background-disabled: "#faf8ff"
+  ha-color-surface-default: "#ffffff"
+  ha-color-surface-low: "#faf8ff"
+  ha-color-on-surface-default: "#2b2540"
+  ha-color-border-neutral-quiet: "#e0d6f5"
+  ha-color-border-neutral-normal: "#6b5f80"
+  ha-color-text-primary: "#2b2540"
+  ha-color-text-secondary: "#5a4d6e"
+  ha-color-text-disabled: "#8e84a8"
+  ha-color-text-link: "#7e2bd5"
+  ha-color-focus: "#007f8e"
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
   # ============================================
-  text-primary-color: var(--color-text)
-  primary-text-color: var(--color-text)
-  text-secondary-color: var(--color-text-muted)
-  secondary-text-color: var(--color-text-muted)
-  text-accent-color: var(--color-text-on-accent)
-  text-dark-color: var(--color-text-on-accent)
-  text-very-light-color: var(--color-text)
-  disabled-text-color: var(--color-text-disabled)
-  app-header-text-color: var(--color-text)
-  paper-card-header-color: var(--color-text)
-  paper-card-header-text-color: var(--color-text)
-  paper-font-headline_-_color: var(--color-text)
-  paper-font-subhead_-_color: var(--color-text-muted)
-  paper-font-body1_-_color: var(--color-text)
-  paper-font-caption_-_color: var(--color-text-muted)
-  paper-grey-50: var(--color-text)
-  paper-grey-200: var(--color-bg-card)
+  text-primary-color: "#2b2540"
+  primary-text-color: "#2b2540"
+  text-secondary-color: "#5a4d6e"
+  secondary-text-color: "#5a4d6e"
+  text-accent-color: "#ffffff"
+  text-dark-color: "#ffffff"
+  text-very-light-color: "#2b2540"
+  disabled-text-color: "#8e84a8"
+  app-header-text-color: "#2b2540"
+  paper-card-header-color: "#2b2540"
+  paper-card-header-text-color: "#2b2540"
+  paper-font-headline_-_color: "#2b2540"
+  paper-font-subhead_-_color: "#5a4d6e"
+  paper-font-body1_-_color: "#2b2540"
+  paper-font-caption_-_color: "#5a4d6e"
+  paper-grey-50: "#2b2540"
+  paper-grey-200: "#ffffff"
 
   # ============================================
   # SIDEBAR & HEADER
   # ============================================
-  sidebar-background-color: var(--color-bg-sidebar)
-  sidebar-icon-color: var(--color-primary)
-  sidebar-text-color: var(--color-text)
+  sidebar-background-color: "#f1ecff"
+  sidebar-icon-color: "#7e2bd5"
+  sidebar-text-color: "#2b2540"
   sidebar-selected-background-color: rgba(var(--color-cyan-rgb), 0.18)
-  sidebar-selected-icon-color: var(--color-cyan)
-  sidebar-selected-text-color: var(--color-cyan)
-  app-header-background-color: var(--color-bg)
+  sidebar-selected-icon-color: "#007f8e"
+  sidebar-selected-text-color: "#007f8e"
+  app-header-background-color: "#faf8ff"
   app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-drawer-background-color: var(--color-bg-sidebar)
-  paper-drawer-text-color: var(--color-text)
-  paper-drawer-selected-color: var(--color-primary)
-  paper-menu-background-color: var(--color-bg-card)
-  paper-menu-color: var(--color-text)
-  paper-menu-disabled-color: var(--color-text-disabled)
+  paper-drawer-background-color: "#f1ecff"
+  paper-drawer-text-color: "#2b2540"
+  paper-drawer-selected-color: "#7e2bd5"
+  paper-menu-background-color: "#ffffff"
+  paper-menu-color: "#2b2540"
+  paper-menu-disabled-color: "#8e84a8"
 
   # ============================================
   # CARDS & STATE
   # ============================================
   ha-card-border-radius: "12px"
   ha-card-box-shadow: "0 2px 4px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12), 0 0 12px rgba(var(--color-glow-rgb), 0.3)"
-  paper-card-background-color: var(--color-bg-card)
-  state-icon-color: var(--color-primary)
-  state-icon-active-color: var(--color-pink)
-  state-icon-unavailable-color: var(--color-muted-dark)
-  state-on-color: var(--color-green)
-  state-off-color: var(--color-red)
-  state-idle-color: var(--color-cyan)
-  state-standby-color: var(--color-orange)
-  state-unknown-color: var(--color-muted)
-  paper-item-icon-color: var(--color-primary)
-  paper-item-icon-active-color: var(--color-pink)
-  paper-item-icon_-_color: var(--color-primary)
+  paper-card-background-color: "#ffffff"
+  state-icon-color: "#7e2bd5"
+  state-icon-active-color: "#b40077"
+  state-icon-unavailable-color: "#6b5f80"
+  state-on-color: "#2d8659"
+  state-off-color: "#c1272d"
+  state-idle-color: "#007f8e"
+  state-standby-color: "#c05621"
+  state-unknown-color: "#8e84a8"
+  paper-item-icon-color: "#7e2bd5"
+  paper-item-icon-active-color: "#b40077"
+  paper-item-icon_-_color: "#7e2bd5"
   paper-item-min-height: "36px"
   paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-item-selected_-_color: var(--color-text)
+  paper-item-selected_-_color: "#2b2540"
   paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
   paper-item-focused-before_-_opacity: "0.12"
@@ -1899,261 +1719,1746 @@ SilkCircuit Dawn:
   # ============================================
   # CONTROLS — sliders, switches, toggles
   # ============================================
-  paper-slider-knob-color: var(--color-primary)
-  paper-slider-knob-start-color: var(--color-muted)
-  paper-slider-pin-color: var(--color-primary)
-  paper-slider-active-color: var(--color-primary)
-  paper-slider-secondary-color: var(--color-pink)
+  paper-slider-knob-color: "#7e2bd5"
+  paper-slider-knob-start-color: "#8e84a8"
+  paper-slider-pin-color: "#7e2bd5"
+  paper-slider-active-color: "#7e2bd5"
+  paper-slider-secondary-color: "#b40077"
   paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
-  switch-checked-button-color: var(--color-primary)
+  switch-checked-button-color: "#7e2bd5"
   switch-checked-track-color: rgba(var(--color-primary-rgb), 0.6)
-  switch-unchecked-button-color: var(--color-muted)
+  switch-unchecked-button-color: "#8e84a8"
   switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-toggle-button-checked-button-color: var(--color-primary)
+  paper-toggle-button-checked-button-color: "#7e2bd5"
   paper-toggle-button-checked-bar-color: rgba(var(--color-primary-rgb), 0.6)
-  paper-toggle-button-unchecked-button-color: var(--color-muted)
+  paper-toggle-button-unchecked-button-color: "#8e84a8"
   paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-active-color: var(--color-primary)
+  paper-progress-active-color: "#7e2bd5"
   paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
-  paper-progress-disabled-active-color: var(--color-text-disabled)
-  paper-progress-secondary-color: var(--color-pink)
-  paper-spinner-color: var(--color-primary)
-  paper-spinner-layer-1-color: var(--color-primary)
-  paper-spinner-layer-2-color: var(--color-green)
-  paper-spinner-layer-3-color: var(--color-pink)
-  paper-spinner-layer-4-color: var(--color-cyan)
+  paper-progress-disabled-active-color: "#8e84a8"
+  paper-progress-secondary-color: "#b40077"
+  paper-spinner-color: "#7e2bd5"
+  paper-spinner-layer-1-color: "#7e2bd5"
+  paper-spinner-layer-2-color: "#2d8659"
+  paper-spinner-layer-3-color: "#b40077"
+  paper-spinner-layer-4-color: "#007f8e"
 
   # ============================================
   # DROPDOWNS, MENUS & TABS
   # ============================================
-  paper-listbox-background-color: var(--color-bg-card)
-  paper-listbox-color: var(--color-text)
-  paper-dropdown-menu-color: var(--color-text)
-  paper-dropdown-menu-label-color: var(--color-text-muted)
-  input-dropdown-icon-color: var(--color-primary)
-  mdc-select-fill-color: var(--color-bg-elevated)
-  mdc-select-ink-color: var(--color-text)
-  mdc-select-label-ink-color: var(--color-text-muted)
-  mdc-select-idle-line-color: var(--color-primary)
-  mdc-select-dropdown-icon-color: var(--color-primary)
-  mdc-select-hover-line-color: var(--color-pink)
-  mdc-text-field-fill-color: var(--color-bg-elevated)
-  mdc-text-field-disabled-fill-color: var(--color-bg)
-  mdc-text-field-ink-color: var(--color-text)
-  mdc-text-field-label-ink-color: var(--color-text)
-  paper-tabs-selection-bar-color: var(--color-primary)
-  paper-tab-ink: var(--color-primary)
+  paper-listbox-background-color: "#ffffff"
+  paper-listbox-color: "#2b2540"
+  paper-dropdown-menu-color: "#2b2540"
+  paper-dropdown-menu-label-color: "#5a4d6e"
+  input-dropdown-icon-color: "#7e2bd5"
+  mdc-select-fill-color: "#f1ecff"
+  mdc-select-ink-color: "#2b2540"
+  mdc-select-label-ink-color: "#5a4d6e"
+  mdc-select-idle-line-color: "#7e2bd5"
+  mdc-select-dropdown-icon-color: "#7e2bd5"
+  mdc-select-hover-line-color: "#b40077"
+  mdc-text-field-fill-color: "#f1ecff"
+  mdc-text-field-disabled-fill-color: "#faf8ff"
+  mdc-text-field-ink-color: "#2b2540"
+  mdc-text-field-label-ink-color: "#2b2540"
+  paper-tabs-selection-bar-color: "#7e2bd5"
+  paper-tab-ink: "#7e2bd5"
   paper-tabs-container-color: "transparent"
   paper-tabs-content-container_-_background-color: "transparent"
-  paper-tabs-selection-bar_-_border-color: var(--color-primary)
+  paper-tabs-selection-bar_-_border-color: "#7e2bd5"
 
   # ============================================
   # FORMS & INPUTS
   # ============================================
-  input-background-color: var(--color-bg-elevated)
-  input-fill-color: var(--color-bg-elevated)
-  input-ink-color: var(--color-text)
-  input-label-ink-color: var(--color-text-muted)
-  input-disabled-ink-color: var(--color-text-disabled)
-  input-disabled-fill-color: var(--color-bg)
-  input-idle-line-color: var(--color-primary)
-  input-hover-line-color: var(--color-pink)
-  input-disabled-line-color: var(--color-muted-dark)
-  input-outlined-idle-border-color: var(--color-primary)
-  input-outlined-hover-border-color: var(--color-pink)
-  input-outlined-disabled-border-color: var(--color-muted-dark)
-  paper-input-container-color: var(--color-text-muted)
-  paper-input-container-focus-color: var(--color-primary)
-  paper-input-container-invalid-color: var(--color-red)
-  paper-input-container-input-color: var(--color-text)
-  paper-checkbox-checkmark-color: var(--color-text-on-accent)
-  paper-checkbox-checked-color: var(--color-primary)
-  paper-checkbox-checked-ink-color: var(--color-primary)
-  paper-checkbox-unchecked-color: var(--color-primary)
-  paper-checkbox-unchecked-ink-color: var(--color-primary)
-  paper-checkbox-label-color: var(--color-text)
-  paper-checkbox-label-checked-color: var(--color-text)
-  paper-checkbox-disabled-color: var(--color-muted-dark)
-  paper-checkbox-disabled-ink-color: var(--color-muted-dark)
-  mdc-checkbox-unchecked-color: var(--color-muted)
-  paper-radio-button-checked-color: var(--color-primary)
-  paper-radio-button-checked-ink-color: var(--color-primary)
-  paper-radio-button-unchecked-color: var(--color-primary)
-  paper-radio-button-unchecked-ink-color: var(--color-primary)
-  paper-radio-button-label-color: var(--color-text)
-  paper-radio-button-disabled-color: var(--color-muted-dark)
+  input-background-color: "#f1ecff"
+  input-fill-color: "#f1ecff"
+  input-ink-color: "#2b2540"
+  input-label-ink-color: "#5a4d6e"
+  input-disabled-ink-color: "#8e84a8"
+  input-disabled-fill-color: "#faf8ff"
+  input-idle-line-color: "#7e2bd5"
+  input-hover-line-color: "#b40077"
+  input-disabled-line-color: "#6b5f80"
+  input-outlined-idle-border-color: "#7e2bd5"
+  input-outlined-hover-border-color: "#b40077"
+  input-outlined-disabled-border-color: "#6b5f80"
+  paper-input-container-color: "#5a4d6e"
+  paper-input-container-focus-color: "#7e2bd5"
+  paper-input-container-invalid-color: "#c1272d"
+  paper-input-container-input-color: "#2b2540"
+  paper-checkbox-checkmark-color: "#ffffff"
+  paper-checkbox-checked-color: "#7e2bd5"
+  paper-checkbox-checked-ink-color: "#7e2bd5"
+  paper-checkbox-unchecked-color: "#7e2bd5"
+  paper-checkbox-unchecked-ink-color: "#7e2bd5"
+  paper-checkbox-label-color: "#2b2540"
+  paper-checkbox-label-checked-color: "#2b2540"
+  paper-checkbox-disabled-color: "#6b5f80"
+  paper-checkbox-disabled-ink-color: "#6b5f80"
+  mdc-checkbox-unchecked-color: "#8e84a8"
+  paper-radio-button-checked-color: "#7e2bd5"
+  paper-radio-button-checked-ink-color: "#7e2bd5"
+  paper-radio-button-unchecked-color: "#7e2bd5"
+  paper-radio-button-unchecked-ink-color: "#7e2bd5"
+  paper-radio-button-label-color: "#2b2540"
+  paper-radio-button-disabled-color: "#6b5f80"
   paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
-  paper-button-disabled-text-color: var(--color-text-disabled)
+  paper-button-disabled-text-color: "#8e84a8"
   paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
-  paper-button-disabled_-_color: var(--color-text-disabled)
+  paper-button-disabled_-_color: "#8e84a8"
   paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
-  paper-dialog-button-color: var(--color-primary)
+  paper-dialog-button-color: "#7e2bd5"
 
   # ============================================
   # MDC THEMING
   # ============================================
-  mdc-theme-primary: var(--color-primary)
-  mdc-theme-secondary: var(--color-pink)
-  mdc-theme-background: var(--color-bg)
-  mdc-theme-surface: var(--color-bg-card)
-  mdc-theme-on-primary: var(--color-text-on-accent)
-  mdc-theme-on-secondary: var(--color-text-on-accent)
-  mdc-theme-on-surface: var(--color-text)
+  mdc-theme-primary: "#7e2bd5"
+  mdc-theme-secondary: "#b40077"
+  mdc-theme-background: "#faf8ff"
+  mdc-theme-surface: "#ffffff"
+  mdc-theme-on-primary: "#ffffff"
+  mdc-theme-on-secondary: "#ffffff"
+  mdc-theme-on-surface: "#2b2540"
 
   # ============================================
   # CHIPS, DIALOGS, BADGES
   # ============================================
-  paper-chip-background-color: var(--color-bg-card)
-  paper-chip-icon-color: var(--color-primary)
-  paper-chip-text-color: var(--color-text)
+  paper-chip-background-color: "#ffffff"
+  paper-chip-icon-color: "#7e2bd5"
+  paper-chip-text-color: "#2b2540"
   paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
-  paper-chip-selected-text-color: var(--color-text)
-  paper-toast-background-color: var(--color-bg-card)
-  paper-datepicker-ink-color: var(--color-text)
-  paper-datepicker-accent-color: var(--color-primary)
-  paper-datepicker-toggled-color: var(--color-primary)
-  paper-datepicker-disabled-color: var(--color-muted-dark)
-  paper-datepicker-calendar-color: var(--color-bg-card)
-  label-badge-red: var(--color-red)
-  label-badge-green: var(--color-green)
-  label-badge-blue: var(--color-cyan)
-  label-badge-yellow: var(--color-yellow)
-  label-badge-gray: var(--color-muted)
-  label-badge-text-color: var(--color-text)
+  paper-chip-selected-text-color: "#2b2540"
+  paper-toast-background-color: "#ffffff"
+  paper-datepicker-ink-color: "#2b2540"
+  paper-datepicker-accent-color: "#7e2bd5"
+  paper-datepicker-toggled-color: "#7e2bd5"
+  paper-datepicker-disabled-color: "#6b5f80"
+  paper-datepicker-calendar-color: "#ffffff"
+  label-badge-red: "#c1272d"
+  label-badge-green: "#2d8659"
+  label-badge-blue: "#007f8e"
+  label-badge-yellow: "#a88600"
+  label-badge-gray: "#8e84a8"
+  label-badge-text-color: "#2b2540"
   label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
 
   # ============================================
   # DOMAIN-SPECIFIC
   # ============================================
-  energy-grid-consumption-color: var(--color-red)
-  energy-grid-return-color: var(--color-green)
-  energy-solar-color: var(--color-yellow)
-  energy-battery-in-color: var(--color-cyan)
-  energy-battery-out-color: var(--color-orange)
-  energy-gas-color: var(--color-red)
-  energy-water-color: var(--color-cyan)
-  history-graph-color: var(--color-pink)
-  light-color: var(--color-yellow)
-  logbook-entry-color: var(--color-pink)
+  energy-grid-consumption-color: "#c1272d"
+  energy-grid-return-color: "#2d8659"
+  energy-solar-color: "#a88600"
+  energy-battery-in-color: "#007f8e"
+  energy-battery-out-color: "#c05621"
+  energy-gas-color: "#c1272d"
+  energy-water-color: "#007f8e"
+  history-graph-color: "#b40077"
+  light-color: "#a88600"
+  logbook-entry-color: "#b40077"
   media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
-  mini-media-player-base-color: var(--color-text)
-  mini-media-player-accent-color: var(--color-pink)
-  svg-card-presets-color: var(--color-text)
-  weather-day-color: var(--color-yellow)
-  weather-night-color: var(--color-cyan)
-  climate-heat-color: var(--color-red)
-  climate-cool-color: var(--color-cyan)
-  climate-fan-only-color: var(--color-green)
-  climate-auto-color: var(--color-primary)
-  climate-dry-color: var(--color-orange)
-  climate-idle-color: var(--color-text-muted)
-  climate-off-color: var(--color-muted-dark)
-  plant-ok-color: var(--color-green)
-  plant-problem-color: var(--color-red)
-  scrollbar-thumb-color: var(--color-divider)
+  mini-media-player-base-color: "#2b2540"
+  mini-media-player-accent-color: "#b40077"
+  svg-card-presets-color: "#2b2540"
+  weather-day-color: "#a88600"
+  weather-night-color: "#007f8e"
+  climate-heat-color: "#c1272d"
+  climate-cool-color: "#007f8e"
+  climate-fan-only-color: "#2d8659"
+  climate-auto-color: "#7e2bd5"
+  climate-dry-color: "#c05621"
+  climate-idle-color: "#5a4d6e"
+  climate-off-color: "#6b5f80"
+  plant-ok-color: "#2d8659"
+  plant-problem-color: "#c1272d"
+  scrollbar-thumb-color: "#e0d6f5"
 
   # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
+  # SILK — variables for dashboards and cards
   # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
+  silk-style: "classic"
+  silk-bg: "#faf8ff"
+  silk-panel: "#ffffff"
+  silk-raise: "#f1ecff"
+  silk-line: "#e0d6f5"
+  silk-line-strong: "#6b5f80"
+  silk-fg: "#2b2540"
+  silk-dim: "#8e84a8"
+  silk-mute: "#6b5f80"
+  silk-purple: "#7e2bd5"
+  silk-cyan: "#007f8e"
+  silk-coral: "#c74a8c"
+  silk-yellow: "#a88600"
+  silk-green: "#2d8659"
+  silk-red: "#c1272d"
+  silk-on-accent: "#ffffff"
+  silk-select: "#7e2bd5"
+  silk-select-ink: "#ffffff"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
   modes:
     light: {}
 
-SilkCircuit Auto:
-  card-mod-theme: SilkCircuit Auto
+SilkCircuit Wire:
+  # SilkCircuit wire palette
+  color-primary: "#e135ff"
+  color-primary-rgb: "225, 53, 255"
+  color-primary-light: "#f2a6ff"
+  color-primary-light-rgb: "242, 166, 255"
+  color-primary-dark: "#b06cff"
+  color-primary-dark-rgb: "176, 108, 255"
+  color-pink: "#ff6ac1"
+  color-pink-rgb: "255, 106, 193"
+  color-pink-light: "#ff99dd"
+  color-pink-light-rgb: "255, 153, 221"
+  color-magenta: "#ff00ff"
+  color-magenta-rgb: "255, 0, 255"
+  color-cyan: "#80ffea"
+  color-cyan-rgb: "128, 255, 234"
+  color-cyan-light: "#b3fff2"
+  color-cyan-light-rgb: "179, 255, 242"
+  color-green: "#50fa7b"
+  color-green-rgb: "80, 250, 123"
+  color-green-light: "#7dffa0"
+  color-green-light-rgb: "125, 255, 160"
+  color-yellow: "#f1fa8c"
+  color-yellow-rgb: "241, 250, 140"
+  color-orange: "#ffb86c"
+  color-orange-rgb: "255, 184, 108"
+  color-coral: "#ff6ac1"
+  color-coral-rgb: "255, 106, 193"
+  color-teal: "#4fffb0"
+  color-teal-rgb: "79, 255, 176"
+  color-red: "#ff6363"
+  color-red-rgb: "255, 99, 99"
+  color-text: "#f4f2fb"
+  color-text-rgb: "244, 242, 251"
+  color-text-muted: "#d6d0ee"
+  color-text-muted-rgb: "214, 208, 238"
+  color-text-disabled: "#6c6c90"
+  color-text-disabled-rgb: "108, 108, 144"
+  color-text-on-accent: "#12001a"
+  color-text-on-accent-rgb: "18, 0, 26"
+  color-muted: "#9c9cc0"
+  color-muted-rgb: "156, 156, 192"
+  color-muted-dark: "#5a5a7a"
+  color-muted-dark-rgb: "90, 90, 122"
+  color-white: "#ffffff"
+  color-white-rgb: "255, 255, 255"
+  color-off-white: "#f4f2fb"
+  color-off-white-rgb: "244, 242, 251"
+  color-bg: "#0a0812"
+  color-bg-rgb: "10, 8, 18"
+  color-bg-card: "#151225"
+  color-bg-card-rgb: "21, 18, 37"
+  color-bg-elevated: "#1e1a32"
+  color-bg-elevated-rgb: "30, 26, 50"
+  color-bg-sidebar: "#151225"
+  color-bg-sidebar-rgb: "21, 18, 37"
+  color-divider: "#34305a"
+  color-divider-rgb: "52, 48, 90"
+  color-glow: "#e135ff"
+  color-glow-rgb: "225, 53, 255"
+  # ============================================
+  # CORE COLORS — purple primary, pink emphasis
+  # ============================================
+  primary-color: "#e135ff"
+  light-primary-color: "#f2a6ff"
+  dark-primary-color: "#b06cff"
+  accent-color: "#80ffea"
+  light-accent-color: "#b3fff2"
+  secondary-color: "#80ffea"
 
+  # Dashboard-facing palette aliases
+  purple-color: "#e135ff"
+  pink-color: "#ff6ac1"
+  light-pink-color: "#ff99dd"
+  dark-pink-color: "#b06cff"
+  magenta-color: "#ff00ff"
+  blue-color: "#80ffea"
+  cyan-color: "#80ffea"
+  green-color: "#50fa7b"
+  yellow-color: "#f1fa8c"
+  red-color: "#ff6363"
+  orange-color: "#ffb86c"
+  coral-color: "#ff6ac1"
+  teal-color: "#4fffb0"
+
+  # Status
+  info-color: "#80ffea"
+  success-color: "#50fa7b"
+  warning-color: "#f1fa8c"
+  error-color: "#ff6363"
+
+  # ============================================
+  # BACKGROUNDS
+  # ============================================
+  primary-background-color: "#0a0812"
+  secondary-background-color: "#151225"
+  card-background-color: "#151225"
+  ha-card-background: "#151225"
+  divider-color: "#34305a"
+  paper-dialog-background-color: "#151225"
+  markdown-code-background-color: "#1e1a32"
+  code-editor-background-color: "#1e1a32"
+  material-background-color: "#151225"
+  material-secondary-background-color: "#1e1a32"
+  table-row-background-color: "#151225"
+  table-row-alternative-background-color: "#1e1a32"
+  data-table-background-color: "#0a0812"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#0a0812"
+  ha-panel-toolbar-background: "#0a0812"
+  ha-data-table-background: "#0a0812"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#1e1a32"
+  ha-color-form-background-hover: "#34305a"
+  ha-color-form-background-disabled: "#0a0812"
+  ha-color-surface-default: "#151225"
+  ha-color-surface-low: "#0a0812"
+  ha-color-on-surface-default: "#f4f2fb"
+  ha-color-border-neutral-quiet: "#34305a"
+  ha-color-border-neutral-normal: "#5a5a7a"
+  ha-color-text-primary: "#f4f2fb"
+  ha-color-text-secondary: "#d6d0ee"
+  ha-color-text-disabled: "#6c6c90"
+  ha-color-text-link: "#e135ff"
+  ha-color-focus: "#80ffea"
+
+  # ============================================
+  # TEXT — roles invert for the light (Dawn) variant
+  # ============================================
+  text-primary-color: "#f4f2fb"
+  primary-text-color: "#f4f2fb"
+  text-secondary-color: "#d6d0ee"
+  secondary-text-color: "#d6d0ee"
+  text-accent-color: "#12001a"
+  text-dark-color: "#12001a"
+  text-very-light-color: "#f4f2fb"
+  disabled-text-color: "#6c6c90"
+  app-header-text-color: "#f4f2fb"
+  paper-card-header-color: "#f4f2fb"
+  paper-card-header-text-color: "#f4f2fb"
+  paper-font-headline_-_color: "#f4f2fb"
+  paper-font-subhead_-_color: "#d6d0ee"
+  paper-font-body1_-_color: "#f4f2fb"
+  paper-font-caption_-_color: "#d6d0ee"
+  paper-grey-50: "#f4f2fb"
+  paper-grey-200: "#151225"
+
+  # ============================================
+  # SIDEBAR & HEADER
+  # ============================================
+  sidebar-background-color: "#151225"
+  sidebar-icon-color: "#9c9cc0"
+  sidebar-text-color: "#f4f2fb"
+  sidebar-selected-background-color: "#1e1a32"
+  sidebar-selected-icon-color: "#e135ff"
+  sidebar-selected-text-color: "#e135ff"
+  app-header-background-color: "#0a0812"
+  app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-drawer-background-color: "#151225"
+  paper-drawer-text-color: "#f4f2fb"
+  paper-drawer-selected-color: "#e135ff"
+  paper-menu-background-color: "#151225"
+  paper-menu-color: "#f4f2fb"
+  paper-menu-disabled-color: "#6c6c90"
+
+  # ============================================
+  # CARDS & STATE
+  # ============================================
+  ha-card-border-radius: "8px"
+  ha-card-box-shadow: "none"
+  paper-card-background-color: "#151225"
+  state-icon-color: "#9c9cc0"
+  state-icon-active-color: "#80ffea"
+  state-icon-unavailable-color: "#5a5a7a"
+  state-on-color: "#80ffea"
+  state-off-color: "#5a5a7a"
+  state-idle-color: "#80ffea"
+  state-standby-color: "#ffb86c"
+  state-unknown-color: "#9c9cc0"
+  paper-item-icon-color: "#9c9cc0"
+  paper-item-icon-active-color: "#80ffea"
+  paper-item-icon_-_color: "#9c9cc0"
+  paper-item-min-height: "36px"
+  paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-item-selected_-_color: "#f4f2fb"
+  paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused-before_-_opacity: "0.12"
+  paper-icon-item_-_background-color: "transparent"
+
+  # ============================================
+  # CONTROLS — sliders, switches, toggles
+  # ============================================
+  paper-slider-knob-color: "#80ffea"
+  paper-slider-knob-start-color: "#9c9cc0"
+  paper-slider-pin-color: "#80ffea"
+  paper-slider-active-color: "#80ffea"
+  paper-slider-secondary-color: "#e135ff"
+  paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
+  switch-checked-button-color: "#0a0812"
+  switch-checked-track-color: "#80ffea"
+  switch-unchecked-button-color: "#9c9cc0"
+  switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-toggle-button-checked-button-color: "#0a0812"
+  paper-toggle-button-checked-bar-color: "#80ffea"
+  paper-toggle-button-unchecked-button-color: "#9c9cc0"
+  paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-active-color: "#e135ff"
+  paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-disabled-active-color: "#6c6c90"
+  paper-progress-secondary-color: "#ff6ac1"
+  paper-spinner-color: "#e135ff"
+  paper-spinner-layer-1-color: "#e135ff"
+  paper-spinner-layer-2-color: "#50fa7b"
+  paper-spinner-layer-3-color: "#ff6ac1"
+  paper-spinner-layer-4-color: "#80ffea"
+
+  # ============================================
+  # DROPDOWNS, MENUS & TABS
+  # ============================================
+  paper-listbox-background-color: "#151225"
+  paper-listbox-color: "#f4f2fb"
+  paper-dropdown-menu-color: "#f4f2fb"
+  paper-dropdown-menu-label-color: "#d6d0ee"
+  input-dropdown-icon-color: "#e135ff"
+  mdc-select-fill-color: "#1e1a32"
+  mdc-select-ink-color: "#f4f2fb"
+  mdc-select-label-ink-color: "#d6d0ee"
+  mdc-select-idle-line-color: "#e135ff"
+  mdc-select-dropdown-icon-color: "#e135ff"
+  mdc-select-hover-line-color: "#ff6ac1"
+  mdc-text-field-fill-color: "#1e1a32"
+  mdc-text-field-disabled-fill-color: "#0a0812"
+  mdc-text-field-ink-color: "#f4f2fb"
+  mdc-text-field-label-ink-color: "#f4f2fb"
+  paper-tabs-selection-bar-color: "#e135ff"
+  paper-tab-ink: "#e135ff"
+  paper-tabs-container-color: "transparent"
+  paper-tabs-content-container_-_background-color: "transparent"
+  paper-tabs-selection-bar_-_border-color: "#e135ff"
+
+  # ============================================
+  # FORMS & INPUTS
+  # ============================================
+  input-background-color: "#1e1a32"
+  input-fill-color: "#1e1a32"
+  input-ink-color: "#f4f2fb"
+  input-label-ink-color: "#d6d0ee"
+  input-disabled-ink-color: "#6c6c90"
+  input-disabled-fill-color: "#0a0812"
+  input-idle-line-color: "#e135ff"
+  input-hover-line-color: "#ff6ac1"
+  input-disabled-line-color: "#5a5a7a"
+  input-outlined-idle-border-color: "#e135ff"
+  input-outlined-hover-border-color: "#ff6ac1"
+  input-outlined-disabled-border-color: "#5a5a7a"
+  paper-input-container-color: "#d6d0ee"
+  paper-input-container-focus-color: "#e135ff"
+  paper-input-container-invalid-color: "#ff6363"
+  paper-input-container-input-color: "#f4f2fb"
+  paper-checkbox-checkmark-color: "#12001a"
+  paper-checkbox-checked-color: "#e135ff"
+  paper-checkbox-checked-ink-color: "#e135ff"
+  paper-checkbox-unchecked-color: "#e135ff"
+  paper-checkbox-unchecked-ink-color: "#e135ff"
+  paper-checkbox-label-color: "#f4f2fb"
+  paper-checkbox-label-checked-color: "#f4f2fb"
+  paper-checkbox-disabled-color: "#5a5a7a"
+  paper-checkbox-disabled-ink-color: "#5a5a7a"
+  mdc-checkbox-unchecked-color: "#9c9cc0"
+  paper-radio-button-checked-color: "#e135ff"
+  paper-radio-button-checked-ink-color: "#e135ff"
+  paper-radio-button-unchecked-color: "#e135ff"
+  paper-radio-button-unchecked-ink-color: "#e135ff"
+  paper-radio-button-label-color: "#f4f2fb"
+  paper-radio-button-disabled-color: "#5a5a7a"
+  paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
+  paper-button-disabled-text-color: "#6c6c90"
+  paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
+  paper-button-disabled_-_color: "#6c6c90"
+  paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
+  paper-dialog-button-color: "#e135ff"
+
+  # ============================================
+  # MDC THEMING
+  # ============================================
+  mdc-theme-primary: "#e135ff"
+  mdc-theme-secondary: "#80ffea"
+  mdc-theme-background: "#0a0812"
+  mdc-theme-surface: "#151225"
+  mdc-theme-on-primary: "#12001a"
+  mdc-theme-on-secondary: "#12001a"
+  mdc-theme-on-surface: "#f4f2fb"
+
+  # ============================================
+  # CHIPS, DIALOGS, BADGES
+  # ============================================
+  paper-chip-background-color: "#151225"
+  paper-chip-icon-color: "#e135ff"
+  paper-chip-text-color: "#f4f2fb"
+  paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-chip-selected-text-color: "#f4f2fb"
+  paper-toast-background-color: "#151225"
+  paper-datepicker-ink-color: "#f4f2fb"
+  paper-datepicker-accent-color: "#e135ff"
+  paper-datepicker-toggled-color: "#e135ff"
+  paper-datepicker-disabled-color: "#5a5a7a"
+  paper-datepicker-calendar-color: "#151225"
+  label-badge-red: "#ff6363"
+  label-badge-green: "#50fa7b"
+  label-badge-blue: "#80ffea"
+  label-badge-yellow: "#f1fa8c"
+  label-badge-gray: "#9c9cc0"
+  label-badge-text-color: "#f4f2fb"
+  label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
+
+  # ============================================
+  # DOMAIN-SPECIFIC
+  # ============================================
+  energy-grid-consumption-color: "#ff6363"
+  energy-grid-return-color: "#50fa7b"
+  energy-solar-color: "#f1fa8c"
+  energy-battery-in-color: "#80ffea"
+  energy-battery-out-color: "#ffb86c"
+  energy-gas-color: "#ff6363"
+  energy-water-color: "#80ffea"
+  history-graph-color: "#ff6ac1"
+  light-color: "#f1fa8c"
+  logbook-entry-color: "#ff6ac1"
+  media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
+  mini-media-player-base-color: "#f4f2fb"
+  mini-media-player-accent-color: "#80ffea"
+  svg-card-presets-color: "#f4f2fb"
+  weather-day-color: "#f1fa8c"
+  weather-night-color: "#80ffea"
+  climate-heat-color: "#ff6363"
+  climate-cool-color: "#80ffea"
+  climate-fan-only-color: "#50fa7b"
+  climate-auto-color: "#e135ff"
+  climate-dry-color: "#ffb86c"
+  climate-idle-color: "#d6d0ee"
+  climate-off-color: "#5a5a7a"
+  plant-ok-color: "#50fa7b"
+  plant-problem-color: "#ff6363"
+  scrollbar-thumb-color: "#34305a"
+
+  # ============================================
+  # HOUSE STYLE — flat panels, hairlines, Sora and Manrope
+  # ============================================
+  ha-card-border-width: "1px"
+  ha-card-border-color: "#34305a"
+  app-header-border-bottom: "1px solid var(--color-divider)"
+  ha-font-family-body: '"Manrope", Roboto, Noto, sans-serif'
+  ha-font-family-heading: '"Sora", "Manrope", Roboto, Noto, sans-serif'
+  ha-card-header-font-family: var(--ha-font-family-heading)
+
+  # ============================================
+  # SILK — variables for dashboards and cards
+  # ============================================
+  silk-style: "wire"
+  silk-bg: "#0a0812"
+  silk-panel: "#151225"
+  silk-raise: "#1e1a32"
+  silk-line: "#34305a"
+  silk-line-strong: "#474070"
+  silk-fg: "#f4f2fb"
+  silk-dim: "#9c9cc0"
+  silk-mute: "#5a5a7a"
+  silk-purple: "#e135ff"
+  silk-cyan: "#80ffea"
+  silk-coral: "#ff6ac1"
+  silk-yellow: "#f1fa8c"
+  silk-green: "#50fa7b"
+  silk-red: "#ff6363"
+  silk-on-accent: "#12001a"
+  silk-select: "#e135ff"
+  silk-select-ink: "#12001a"
+  silk-foil: "0"
+  silk-scan: "0"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
+  modes:
+    dark: {}
+
+SilkCircuit Foil:
+  # SilkCircuit foil palette
+  color-primary: "#e135ff"
+  color-primary-rgb: "225, 53, 255"
+  color-primary-light: "#f2a6ff"
+  color-primary-light-rgb: "242, 166, 255"
+  color-primary-dark: "#b06cff"
+  color-primary-dark-rgb: "176, 108, 255"
+  color-pink: "#ff6ac1"
+  color-pink-rgb: "255, 106, 193"
+  color-pink-light: "#ff99dd"
+  color-pink-light-rgb: "255, 153, 221"
+  color-magenta: "#ff00ff"
+  color-magenta-rgb: "255, 0, 255"
+  color-cyan: "#80ffea"
+  color-cyan-rgb: "128, 255, 234"
+  color-cyan-light: "#b3fff2"
+  color-cyan-light-rgb: "179, 255, 242"
+  color-green: "#50fa7b"
+  color-green-rgb: "80, 250, 123"
+  color-green-light: "#7dffa0"
+  color-green-light-rgb: "125, 255, 160"
+  color-yellow: "#f1fa8c"
+  color-yellow-rgb: "241, 250, 140"
+  color-orange: "#ffb86c"
+  color-orange-rgb: "255, 184, 108"
+  color-coral: "#ff6ac1"
+  color-coral-rgb: "255, 106, 193"
+  color-teal: "#4fffb0"
+  color-teal-rgb: "79, 255, 176"
+  color-red: "#ff6363"
+  color-red-rgb: "255, 99, 99"
+  color-text: "#eceaf6"
+  color-text-rgb: "236, 234, 246"
+  color-text-muted: "#c9c2e6"
+  color-text-muted-rgb: "201, 194, 230"
+  color-text-disabled: "#5a5a7a"
+  color-text-disabled-rgb: "90, 90, 122"
+  color-text-on-accent: "#12001a"
+  color-text-on-accent-rgb: "18, 0, 26"
+  color-muted: "#8c8cb0"
+  color-muted-rgb: "140, 140, 176"
+  color-muted-dark: "#5a5a7a"
+  color-muted-dark-rgb: "90, 90, 122"
+  color-white: "#ffffff"
+  color-white-rgb: "255, 255, 255"
+  color-off-white: "#eceaf6"
+  color-off-white-rgb: "236, 234, 246"
+  color-bg: "#0a0812"
+  color-bg-rgb: "10, 8, 18"
+  color-bg-card: "#12101a"
+  color-bg-card-rgb: "18, 16, 26"
+  color-bg-elevated: "#1a162a"
+  color-bg-elevated-rgb: "26, 22, 42"
+  color-bg-sidebar: "#12101a"
+  color-bg-sidebar-rgb: "18, 16, 26"
+  color-divider: "#2a2440"
+  color-divider-rgb: "42, 36, 64"
+  color-glow: "#e135ff"
+  color-glow-rgb: "225, 53, 255"
+  # ============================================
+  # CORE COLORS — purple primary, pink emphasis
+  # ============================================
+  primary-color: "#e135ff"
+  light-primary-color: "#f2a6ff"
+  dark-primary-color: "#b06cff"
+  accent-color: "#80ffea"
+  light-accent-color: "#b3fff2"
+  secondary-color: "#80ffea"
+
+  # Dashboard-facing palette aliases
+  purple-color: "#e135ff"
+  pink-color: "#ff6ac1"
+  light-pink-color: "#ff99dd"
+  dark-pink-color: "#b06cff"
+  magenta-color: "#ff00ff"
+  blue-color: "#80ffea"
+  cyan-color: "#80ffea"
+  green-color: "#50fa7b"
+  yellow-color: "#f1fa8c"
+  red-color: "#ff6363"
+  orange-color: "#ffb86c"
+  coral-color: "#ff6ac1"
+  teal-color: "#4fffb0"
+
+  # Status
+  info-color: "#80ffea"
+  success-color: "#50fa7b"
+  warning-color: "#f1fa8c"
+  error-color: "#ff6363"
+
+  # ============================================
+  # BACKGROUNDS
+  # ============================================
+  primary-background-color: "#0a0812"
+  secondary-background-color: "#12101a"
+  card-background-color: "#12101a"
+  ha-card-background: "#12101a"
+  divider-color: "#2a2440"
+  paper-dialog-background-color: "#12101a"
+  markdown-code-background-color: "#1a162a"
+  code-editor-background-color: "#1a162a"
+  material-background-color: "#12101a"
+  material-secondary-background-color: "#1a162a"
+  table-row-background-color: "#12101a"
+  table-row-alternative-background-color: "#1a162a"
+  data-table-background-color: "#0a0812"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#0a0812"
+  ha-panel-toolbar-background: "#0a0812"
+  ha-data-table-background: "#0a0812"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#1a162a"
+  ha-color-form-background-hover: "#2a2440"
+  ha-color-form-background-disabled: "#0a0812"
+  ha-color-surface-default: "#12101a"
+  ha-color-surface-low: "#0a0812"
+  ha-color-on-surface-default: "#eceaf6"
+  ha-color-border-neutral-quiet: "#2a2440"
+  ha-color-border-neutral-normal: "#5a5a7a"
+  ha-color-text-primary: "#eceaf6"
+  ha-color-text-secondary: "#c9c2e6"
+  ha-color-text-disabled: "#5a5a7a"
+  ha-color-text-link: "#e135ff"
+  ha-color-focus: "#80ffea"
+
+  # ============================================
+  # TEXT — roles invert for the light (Dawn) variant
+  # ============================================
+  text-primary-color: "#eceaf6"
+  primary-text-color: "#eceaf6"
+  text-secondary-color: "#c9c2e6"
+  secondary-text-color: "#c9c2e6"
+  text-accent-color: "#12001a"
+  text-dark-color: "#12001a"
+  text-very-light-color: "#eceaf6"
+  disabled-text-color: "#5a5a7a"
+  app-header-text-color: "#eceaf6"
+  paper-card-header-color: "#eceaf6"
+  paper-card-header-text-color: "#eceaf6"
+  paper-font-headline_-_color: "#eceaf6"
+  paper-font-subhead_-_color: "#c9c2e6"
+  paper-font-body1_-_color: "#eceaf6"
+  paper-font-caption_-_color: "#c9c2e6"
+  paper-grey-50: "#eceaf6"
+  paper-grey-200: "#12101a"
+
+  # ============================================
+  # SIDEBAR & HEADER
+  # ============================================
+  sidebar-background-color: "#12101a"
+  sidebar-icon-color: "#8c8cb0"
+  sidebar-text-color: "#eceaf6"
+  sidebar-selected-background-color: "#1a162a"
+  sidebar-selected-icon-color: "#e135ff"
+  sidebar-selected-text-color: "#e135ff"
+  app-header-background-color: "#0a0812"
+  app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-drawer-background-color: "#12101a"
+  paper-drawer-text-color: "#eceaf6"
+  paper-drawer-selected-color: "#e135ff"
+  paper-menu-background-color: "#12101a"
+  paper-menu-color: "#eceaf6"
+  paper-menu-disabled-color: "#5a5a7a"
+
+  # ============================================
+  # CARDS & STATE
+  # ============================================
+  ha-card-border-radius: "8px"
+  ha-card-box-shadow: "none"
+  paper-card-background-color: "#12101a"
+  state-icon-color: "#8c8cb0"
+  state-icon-active-color: "#80ffea"
+  state-icon-unavailable-color: "#5a5a7a"
+  state-on-color: "#80ffea"
+  state-off-color: "#5a5a7a"
+  state-idle-color: "#80ffea"
+  state-standby-color: "#ffb86c"
+  state-unknown-color: "#8c8cb0"
+  paper-item-icon-color: "#8c8cb0"
+  paper-item-icon-active-color: "#80ffea"
+  paper-item-icon_-_color: "#8c8cb0"
+  paper-item-min-height: "36px"
+  paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-item-selected_-_color: "#eceaf6"
+  paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused-before_-_opacity: "0.12"
+  paper-icon-item_-_background-color: "transparent"
+
+  # ============================================
+  # CONTROLS — sliders, switches, toggles
+  # ============================================
+  paper-slider-knob-color: "#80ffea"
+  paper-slider-knob-start-color: "#8c8cb0"
+  paper-slider-pin-color: "#80ffea"
+  paper-slider-active-color: "#80ffea"
+  paper-slider-secondary-color: "#e135ff"
+  paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
+  switch-checked-button-color: "#0a0812"
+  switch-checked-track-color: "#80ffea"
+  switch-unchecked-button-color: "#8c8cb0"
+  switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-toggle-button-checked-button-color: "#0a0812"
+  paper-toggle-button-checked-bar-color: "#80ffea"
+  paper-toggle-button-unchecked-button-color: "#8c8cb0"
+  paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-active-color: "#e135ff"
+  paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-disabled-active-color: "#5a5a7a"
+  paper-progress-secondary-color: "#ff6ac1"
+  paper-spinner-color: "#e135ff"
+  paper-spinner-layer-1-color: "#e135ff"
+  paper-spinner-layer-2-color: "#50fa7b"
+  paper-spinner-layer-3-color: "#ff6ac1"
+  paper-spinner-layer-4-color: "#80ffea"
+
+  # ============================================
+  # DROPDOWNS, MENUS & TABS
+  # ============================================
+  paper-listbox-background-color: "#12101a"
+  paper-listbox-color: "#eceaf6"
+  paper-dropdown-menu-color: "#eceaf6"
+  paper-dropdown-menu-label-color: "#c9c2e6"
+  input-dropdown-icon-color: "#e135ff"
+  mdc-select-fill-color: "#1a162a"
+  mdc-select-ink-color: "#eceaf6"
+  mdc-select-label-ink-color: "#c9c2e6"
+  mdc-select-idle-line-color: "#e135ff"
+  mdc-select-dropdown-icon-color: "#e135ff"
+  mdc-select-hover-line-color: "#ff6ac1"
+  mdc-text-field-fill-color: "#1a162a"
+  mdc-text-field-disabled-fill-color: "#0a0812"
+  mdc-text-field-ink-color: "#eceaf6"
+  mdc-text-field-label-ink-color: "#eceaf6"
+  paper-tabs-selection-bar-color: "#e135ff"
+  paper-tab-ink: "#e135ff"
+  paper-tabs-container-color: "transparent"
+  paper-tabs-content-container_-_background-color: "transparent"
+  paper-tabs-selection-bar_-_border-color: "#e135ff"
+
+  # ============================================
+  # FORMS & INPUTS
+  # ============================================
+  input-background-color: "#1a162a"
+  input-fill-color: "#1a162a"
+  input-ink-color: "#eceaf6"
+  input-label-ink-color: "#c9c2e6"
+  input-disabled-ink-color: "#5a5a7a"
+  input-disabled-fill-color: "#0a0812"
+  input-idle-line-color: "#e135ff"
+  input-hover-line-color: "#ff6ac1"
+  input-disabled-line-color: "#5a5a7a"
+  input-outlined-idle-border-color: "#e135ff"
+  input-outlined-hover-border-color: "#ff6ac1"
+  input-outlined-disabled-border-color: "#5a5a7a"
+  paper-input-container-color: "#c9c2e6"
+  paper-input-container-focus-color: "#e135ff"
+  paper-input-container-invalid-color: "#ff6363"
+  paper-input-container-input-color: "#eceaf6"
+  paper-checkbox-checkmark-color: "#12001a"
+  paper-checkbox-checked-color: "#e135ff"
+  paper-checkbox-checked-ink-color: "#e135ff"
+  paper-checkbox-unchecked-color: "#e135ff"
+  paper-checkbox-unchecked-ink-color: "#e135ff"
+  paper-checkbox-label-color: "#eceaf6"
+  paper-checkbox-label-checked-color: "#eceaf6"
+  paper-checkbox-disabled-color: "#5a5a7a"
+  paper-checkbox-disabled-ink-color: "#5a5a7a"
+  mdc-checkbox-unchecked-color: "#8c8cb0"
+  paper-radio-button-checked-color: "#e135ff"
+  paper-radio-button-checked-ink-color: "#e135ff"
+  paper-radio-button-unchecked-color: "#e135ff"
+  paper-radio-button-unchecked-ink-color: "#e135ff"
+  paper-radio-button-label-color: "#eceaf6"
+  paper-radio-button-disabled-color: "#5a5a7a"
+  paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
+  paper-button-disabled-text-color: "#5a5a7a"
+  paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
+  paper-button-disabled_-_color: "#5a5a7a"
+  paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
+  paper-dialog-button-color: "#e135ff"
+
+  # ============================================
+  # MDC THEMING
+  # ============================================
+  mdc-theme-primary: "#e135ff"
+  mdc-theme-secondary: "#80ffea"
+  mdc-theme-background: "#0a0812"
+  mdc-theme-surface: "#12101a"
+  mdc-theme-on-primary: "#12001a"
+  mdc-theme-on-secondary: "#12001a"
+  mdc-theme-on-surface: "#eceaf6"
+
+  # ============================================
+  # CHIPS, DIALOGS, BADGES
+  # ============================================
+  paper-chip-background-color: "#12101a"
+  paper-chip-icon-color: "#e135ff"
+  paper-chip-text-color: "#eceaf6"
+  paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-chip-selected-text-color: "#eceaf6"
+  paper-toast-background-color: "#12101a"
+  paper-datepicker-ink-color: "#eceaf6"
+  paper-datepicker-accent-color: "#e135ff"
+  paper-datepicker-toggled-color: "#e135ff"
+  paper-datepicker-disabled-color: "#5a5a7a"
+  paper-datepicker-calendar-color: "#12101a"
+  label-badge-red: "#ff6363"
+  label-badge-green: "#50fa7b"
+  label-badge-blue: "#80ffea"
+  label-badge-yellow: "#f1fa8c"
+  label-badge-gray: "#8c8cb0"
+  label-badge-text-color: "#eceaf6"
+  label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
+
+  # ============================================
+  # DOMAIN-SPECIFIC
+  # ============================================
+  energy-grid-consumption-color: "#ff6363"
+  energy-grid-return-color: "#50fa7b"
+  energy-solar-color: "#f1fa8c"
+  energy-battery-in-color: "#80ffea"
+  energy-battery-out-color: "#ffb86c"
+  energy-gas-color: "#ff6363"
+  energy-water-color: "#80ffea"
+  history-graph-color: "#ff6ac1"
+  light-color: "#f1fa8c"
+  logbook-entry-color: "#ff6ac1"
+  media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
+  mini-media-player-base-color: "#eceaf6"
+  mini-media-player-accent-color: "#80ffea"
+  svg-card-presets-color: "#eceaf6"
+  weather-day-color: "#f1fa8c"
+  weather-night-color: "#80ffea"
+  climate-heat-color: "#ff6363"
+  climate-cool-color: "#80ffea"
+  climate-fan-only-color: "#50fa7b"
+  climate-auto-color: "#e135ff"
+  climate-dry-color: "#ffb86c"
+  climate-idle-color: "#c9c2e6"
+  climate-off-color: "#5a5a7a"
+  plant-ok-color: "#50fa7b"
+  plant-problem-color: "#ff6363"
+  scrollbar-thumb-color: "#2a2440"
+
+  # ============================================
+  # HOUSE STYLE — flat panels, hairlines, Sora and Manrope
+  # ============================================
+  ha-card-border-width: "1px"
+  ha-card-border-color: "#2a2440"
+  app-header-border-bottom: "1px solid var(--color-divider)"
+  ha-font-family-body: '"Manrope", Roboto, Noto, sans-serif'
+  ha-font-family-heading: '"Sora", "Manrope", Roboto, Noto, sans-serif'
+  ha-card-header-font-family: var(--ha-font-family-heading)
+
+  # ============================================
+  # SILK — variables for dashboards and cards
+  # ============================================
+  silk-style: "foil"
+  silk-bg: "#0a0812"
+  silk-panel: "#12101a"
+  silk-raise: "#1a162a"
+  silk-line: "#2a2440"
+  silk-line-strong: "#3a3358"
+  silk-fg: "#eceaf6"
+  silk-dim: "#8c8cb0"
+  silk-mute: "#5a5a7a"
+  silk-purple: "#e135ff"
+  silk-cyan: "#80ffea"
+  silk-coral: "#ff6ac1"
+  silk-yellow: "#f1fa8c"
+  silk-green: "#50fa7b"
+  silk-red: "#ff6363"
+  silk-on-accent: "#12001a"
+  silk-select: "#e135ff"
+  silk-select-ink: "#12001a"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
+  modes:
+    dark: {}
+
+SilkCircuit Prism:
+  # SilkCircuit prism palette
+  color-primary: "#e135ff"
+  color-primary-rgb: "225, 53, 255"
+  color-primary-light: "#f2a6ff"
+  color-primary-light-rgb: "242, 166, 255"
+  color-primary-dark: "#b06cff"
+  color-primary-dark-rgb: "176, 108, 255"
+  color-pink: "#ff6ac1"
+  color-pink-rgb: "255, 106, 193"
+  color-pink-light: "#ff99dd"
+  color-pink-light-rgb: "255, 153, 221"
+  color-magenta: "#ff00ff"
+  color-magenta-rgb: "255, 0, 255"
+  color-cyan: "#80ffea"
+  color-cyan-rgb: "128, 255, 234"
+  color-cyan-light: "#b3fff2"
+  color-cyan-light-rgb: "179, 255, 242"
+  color-green: "#50fa7b"
+  color-green-rgb: "80, 250, 123"
+  color-green-light: "#7dffa0"
+  color-green-light-rgb: "125, 255, 160"
+  color-yellow: "#f1fa8c"
+  color-yellow-rgb: "241, 250, 140"
+  color-orange: "#ffb86c"
+  color-orange-rgb: "255, 184, 108"
+  color-coral: "#ff6ac1"
+  color-coral-rgb: "255, 106, 193"
+  color-teal: "#4fffb0"
+  color-teal-rgb: "79, 255, 176"
+  color-red: "#ff6363"
+  color-red-rgb: "255, 99, 99"
+  color-text: "#eceaf6"
+  color-text-rgb: "236, 234, 246"
+  color-text-muted: "#c9c2e6"
+  color-text-muted-rgb: "201, 194, 230"
+  color-text-disabled: "#5a5a7a"
+  color-text-disabled-rgb: "90, 90, 122"
+  color-text-on-accent: "#12001a"
+  color-text-on-accent-rgb: "18, 0, 26"
+  color-muted: "#8c8cb0"
+  color-muted-rgb: "140, 140, 176"
+  color-muted-dark: "#5a5a7a"
+  color-muted-dark-rgb: "90, 90, 122"
+  color-white: "#ffffff"
+  color-white-rgb: "255, 255, 255"
+  color-off-white: "#eceaf6"
+  color-off-white-rgb: "236, 234, 246"
+  color-bg: "#0a0812"
+  color-bg-rgb: "10, 8, 18"
+  color-bg-card: "#12101a"
+  color-bg-card-rgb: "18, 16, 26"
+  color-bg-elevated: "#1a162a"
+  color-bg-elevated-rgb: "26, 22, 42"
+  color-bg-sidebar: "#12101a"
+  color-bg-sidebar-rgb: "18, 16, 26"
+  color-divider: "#2a2440"
+  color-divider-rgb: "42, 36, 64"
+  color-glow: "#e135ff"
+  color-glow-rgb: "225, 53, 255"
+  # ============================================
+  # CORE COLORS — purple primary, pink emphasis
+  # ============================================
+  primary-color: "#e135ff"
+  light-primary-color: "#f2a6ff"
+  dark-primary-color: "#b06cff"
+  accent-color: "#80ffea"
+  light-accent-color: "#b3fff2"
+  secondary-color: "#80ffea"
+
+  # Dashboard-facing palette aliases
+  purple-color: "#e135ff"
+  pink-color: "#ff6ac1"
+  light-pink-color: "#ff99dd"
+  dark-pink-color: "#b06cff"
+  magenta-color: "#ff00ff"
+  blue-color: "#80ffea"
+  cyan-color: "#80ffea"
+  green-color: "#50fa7b"
+  yellow-color: "#f1fa8c"
+  red-color: "#ff6363"
+  orange-color: "#ffb86c"
+  coral-color: "#ff6ac1"
+  teal-color: "#4fffb0"
+
+  # Status
+  info-color: "#80ffea"
+  success-color: "#50fa7b"
+  warning-color: "#f1fa8c"
+  error-color: "#ff6363"
+
+  # ============================================
+  # BACKGROUNDS
+  # ============================================
+  primary-background-color: "#0a0812"
+  secondary-background-color: "#12101a"
+  card-background-color: "#12101a"
+  ha-card-background: "#12101a"
+  divider-color: "#2a2440"
+  paper-dialog-background-color: "#12101a"
+  markdown-code-background-color: "#1a162a"
+  code-editor-background-color: "#1a162a"
+  material-background-color: "#12101a"
+  material-secondary-background-color: "#1a162a"
+  table-row-background-color: "#12101a"
+  table-row-alternative-background-color: "#1a162a"
+  data-table-background-color: "#0a0812"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "linear-gradient(rgba(225, 53, 255, 0.07) 1px, transparent 1px) 0 0 / 100% 40px, linear-gradient(90deg, rgba(128, 255, 234, 0.05) 1px, transparent 1px) 0 0 / 40px 100%, #0a0812"
+  ha-panel-toolbar-background: "#0a0812"
+  ha-data-table-background: "#0a0812"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#1a162a"
+  ha-color-form-background-hover: "#2a2440"
+  ha-color-form-background-disabled: "#0a0812"
+  ha-color-surface-default: "#12101a"
+  ha-color-surface-low: "#0a0812"
+  ha-color-on-surface-default: "#eceaf6"
+  ha-color-border-neutral-quiet: "#2a2440"
+  ha-color-border-neutral-normal: "#5a5a7a"
+  ha-color-text-primary: "#eceaf6"
+  ha-color-text-secondary: "#c9c2e6"
+  ha-color-text-disabled: "#5a5a7a"
+  ha-color-text-link: "#e135ff"
+  ha-color-focus: "#80ffea"
+
+  # ============================================
+  # TEXT — roles invert for the light (Dawn) variant
+  # ============================================
+  text-primary-color: "#eceaf6"
+  primary-text-color: "#eceaf6"
+  text-secondary-color: "#c9c2e6"
+  secondary-text-color: "#c9c2e6"
+  text-accent-color: "#12001a"
+  text-dark-color: "#12001a"
+  text-very-light-color: "#eceaf6"
+  disabled-text-color: "#5a5a7a"
+  app-header-text-color: "#eceaf6"
+  paper-card-header-color: "#eceaf6"
+  paper-card-header-text-color: "#eceaf6"
+  paper-font-headline_-_color: "#eceaf6"
+  paper-font-subhead_-_color: "#c9c2e6"
+  paper-font-body1_-_color: "#eceaf6"
+  paper-font-caption_-_color: "#c9c2e6"
+  paper-grey-50: "#eceaf6"
+  paper-grey-200: "#12101a"
+
+  # ============================================
+  # SIDEBAR & HEADER
+  # ============================================
+  sidebar-background-color: "#12101a"
+  sidebar-icon-color: "#8c8cb0"
+  sidebar-text-color: "#eceaf6"
+  sidebar-selected-background-color: "#1a162a"
+  sidebar-selected-icon-color: "#e135ff"
+  sidebar-selected-text-color: "#e135ff"
+  app-header-background-color: "#0a0812"
+  app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-drawer-background-color: "#12101a"
+  paper-drawer-text-color: "#eceaf6"
+  paper-drawer-selected-color: "#e135ff"
+  paper-menu-background-color: "#12101a"
+  paper-menu-color: "#eceaf6"
+  paper-menu-disabled-color: "#5a5a7a"
+
+  # ============================================
+  # CARDS & STATE
+  # ============================================
+  ha-card-border-radius: "8px"
+  ha-card-box-shadow: "none"
+  paper-card-background-color: "#12101a"
+  state-icon-color: "#8c8cb0"
+  state-icon-active-color: "#80ffea"
+  state-icon-unavailable-color: "#5a5a7a"
+  state-on-color: "#80ffea"
+  state-off-color: "#5a5a7a"
+  state-idle-color: "#80ffea"
+  state-standby-color: "#ffb86c"
+  state-unknown-color: "#8c8cb0"
+  paper-item-icon-color: "#8c8cb0"
+  paper-item-icon-active-color: "#80ffea"
+  paper-item-icon_-_color: "#8c8cb0"
+  paper-item-min-height: "36px"
+  paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-item-selected_-_color: "#eceaf6"
+  paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused-before_-_opacity: "0.12"
+  paper-icon-item_-_background-color: "transparent"
+
+  # ============================================
+  # CONTROLS — sliders, switches, toggles
+  # ============================================
+  paper-slider-knob-color: "#80ffea"
+  paper-slider-knob-start-color: "#8c8cb0"
+  paper-slider-pin-color: "#80ffea"
+  paper-slider-active-color: "#80ffea"
+  paper-slider-secondary-color: "#e135ff"
+  paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
+  switch-checked-button-color: "#0a0812"
+  switch-checked-track-color: "#80ffea"
+  switch-unchecked-button-color: "#8c8cb0"
+  switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-toggle-button-checked-button-color: "#0a0812"
+  paper-toggle-button-checked-bar-color: "#80ffea"
+  paper-toggle-button-unchecked-button-color: "#8c8cb0"
+  paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-active-color: "#e135ff"
+  paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-disabled-active-color: "#5a5a7a"
+  paper-progress-secondary-color: "#ff6ac1"
+  paper-spinner-color: "#e135ff"
+  paper-spinner-layer-1-color: "#e135ff"
+  paper-spinner-layer-2-color: "#50fa7b"
+  paper-spinner-layer-3-color: "#ff6ac1"
+  paper-spinner-layer-4-color: "#80ffea"
+
+  # ============================================
+  # DROPDOWNS, MENUS & TABS
+  # ============================================
+  paper-listbox-background-color: "#12101a"
+  paper-listbox-color: "#eceaf6"
+  paper-dropdown-menu-color: "#eceaf6"
+  paper-dropdown-menu-label-color: "#c9c2e6"
+  input-dropdown-icon-color: "#e135ff"
+  mdc-select-fill-color: "#1a162a"
+  mdc-select-ink-color: "#eceaf6"
+  mdc-select-label-ink-color: "#c9c2e6"
+  mdc-select-idle-line-color: "#e135ff"
+  mdc-select-dropdown-icon-color: "#e135ff"
+  mdc-select-hover-line-color: "#ff6ac1"
+  mdc-text-field-fill-color: "#1a162a"
+  mdc-text-field-disabled-fill-color: "#0a0812"
+  mdc-text-field-ink-color: "#eceaf6"
+  mdc-text-field-label-ink-color: "#eceaf6"
+  paper-tabs-selection-bar-color: "#e135ff"
+  paper-tab-ink: "#e135ff"
+  paper-tabs-container-color: "transparent"
+  paper-tabs-content-container_-_background-color: "transparent"
+  paper-tabs-selection-bar_-_border-color: "#e135ff"
+
+  # ============================================
+  # FORMS & INPUTS
+  # ============================================
+  input-background-color: "#1a162a"
+  input-fill-color: "#1a162a"
+  input-ink-color: "#eceaf6"
+  input-label-ink-color: "#c9c2e6"
+  input-disabled-ink-color: "#5a5a7a"
+  input-disabled-fill-color: "#0a0812"
+  input-idle-line-color: "#e135ff"
+  input-hover-line-color: "#ff6ac1"
+  input-disabled-line-color: "#5a5a7a"
+  input-outlined-idle-border-color: "#e135ff"
+  input-outlined-hover-border-color: "#ff6ac1"
+  input-outlined-disabled-border-color: "#5a5a7a"
+  paper-input-container-color: "#c9c2e6"
+  paper-input-container-focus-color: "#e135ff"
+  paper-input-container-invalid-color: "#ff6363"
+  paper-input-container-input-color: "#eceaf6"
+  paper-checkbox-checkmark-color: "#12001a"
+  paper-checkbox-checked-color: "#e135ff"
+  paper-checkbox-checked-ink-color: "#e135ff"
+  paper-checkbox-unchecked-color: "#e135ff"
+  paper-checkbox-unchecked-ink-color: "#e135ff"
+  paper-checkbox-label-color: "#eceaf6"
+  paper-checkbox-label-checked-color: "#eceaf6"
+  paper-checkbox-disabled-color: "#5a5a7a"
+  paper-checkbox-disabled-ink-color: "#5a5a7a"
+  mdc-checkbox-unchecked-color: "#8c8cb0"
+  paper-radio-button-checked-color: "#e135ff"
+  paper-radio-button-checked-ink-color: "#e135ff"
+  paper-radio-button-unchecked-color: "#e135ff"
+  paper-radio-button-unchecked-ink-color: "#e135ff"
+  paper-radio-button-label-color: "#eceaf6"
+  paper-radio-button-disabled-color: "#5a5a7a"
+  paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
+  paper-button-disabled-text-color: "#5a5a7a"
+  paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
+  paper-button-disabled_-_color: "#5a5a7a"
+  paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
+  paper-dialog-button-color: "#e135ff"
+
+  # ============================================
+  # MDC THEMING
+  # ============================================
+  mdc-theme-primary: "#e135ff"
+  mdc-theme-secondary: "#80ffea"
+  mdc-theme-background: "#0a0812"
+  mdc-theme-surface: "#12101a"
+  mdc-theme-on-primary: "#12001a"
+  mdc-theme-on-secondary: "#12001a"
+  mdc-theme-on-surface: "#eceaf6"
+
+  # ============================================
+  # CHIPS, DIALOGS, BADGES
+  # ============================================
+  paper-chip-background-color: "#12101a"
+  paper-chip-icon-color: "#e135ff"
+  paper-chip-text-color: "#eceaf6"
+  paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-chip-selected-text-color: "#eceaf6"
+  paper-toast-background-color: "#12101a"
+  paper-datepicker-ink-color: "#eceaf6"
+  paper-datepicker-accent-color: "#e135ff"
+  paper-datepicker-toggled-color: "#e135ff"
+  paper-datepicker-disabled-color: "#5a5a7a"
+  paper-datepicker-calendar-color: "#12101a"
+  label-badge-red: "#ff6363"
+  label-badge-green: "#50fa7b"
+  label-badge-blue: "#80ffea"
+  label-badge-yellow: "#f1fa8c"
+  label-badge-gray: "#8c8cb0"
+  label-badge-text-color: "#eceaf6"
+  label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
+
+  # ============================================
+  # DOMAIN-SPECIFIC
+  # ============================================
+  energy-grid-consumption-color: "#ff6363"
+  energy-grid-return-color: "#50fa7b"
+  energy-solar-color: "#f1fa8c"
+  energy-battery-in-color: "#80ffea"
+  energy-battery-out-color: "#ffb86c"
+  energy-gas-color: "#ff6363"
+  energy-water-color: "#80ffea"
+  history-graph-color: "#ff6ac1"
+  light-color: "#f1fa8c"
+  logbook-entry-color: "#ff6ac1"
+  media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
+  mini-media-player-base-color: "#eceaf6"
+  mini-media-player-accent-color: "#80ffea"
+  svg-card-presets-color: "#eceaf6"
+  weather-day-color: "#f1fa8c"
+  weather-night-color: "#80ffea"
+  climate-heat-color: "#ff6363"
+  climate-cool-color: "#80ffea"
+  climate-fan-only-color: "#50fa7b"
+  climate-auto-color: "#e135ff"
+  climate-dry-color: "#ffb86c"
+  climate-idle-color: "#c9c2e6"
+  climate-off-color: "#5a5a7a"
+  plant-ok-color: "#50fa7b"
+  plant-problem-color: "#ff6363"
+  scrollbar-thumb-color: "#2a2440"
+
+  # ============================================
+  # HOUSE STYLE — flat panels, hairlines, Sora and Manrope
+  # ============================================
+  ha-card-border-width: "1px"
+  ha-card-border-color: "#2a2440"
+  app-header-border-bottom: "1px solid var(--color-divider)"
+  ha-font-family-body: '"Manrope", Roboto, Noto, sans-serif'
+  ha-font-family-heading: '"Sora", "Manrope", Roboto, Noto, sans-serif'
+  ha-card-header-font-family: var(--ha-font-family-heading)
+
+  # ============================================
+  # SILK — variables for dashboards and cards
+  # ============================================
+  silk-style: "prism"
+  silk-bg: "#0a0812"
+  silk-panel: "#12101a"
+  silk-raise: "#1a162a"
+  silk-line: "#2a2440"
+  silk-line-strong: "#3a3358"
+  silk-fg: "#eceaf6"
+  silk-dim: "#8c8cb0"
+  silk-mute: "#5a5a7a"
+  silk-purple: "#e135ff"
+  silk-cyan: "#80ffea"
+  silk-coral: "#ff6ac1"
+  silk-yellow: "#f1fa8c"
+  silk-green: "#50fa7b"
+  silk-red: "#ff6363"
+  silk-on-accent: "#12001a"
+  silk-select: "#e135ff"
+  silk-select-ink: "#12001a"
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "1"
+  silk-ticks: "1"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
+  modes:
+    dark: {}
+
+SilkCircuit Ember:
+  # SilkCircuit ember palette
+  color-primary: "#a02a8c"
+  color-primary-rgb: "160, 42, 140"
+  color-primary-light: "#c96ab8"
+  color-primary-light-rgb: "201, 106, 184"
+  color-primary-dark: "#6e1c60"
+  color-primary-dark-rgb: "110, 28, 96"
+  color-pink: "#ff6a8a"
+  color-pink-rgb: "255, 106, 138"
+  color-pink-light: "#ff9aae"
+  color-pink-light-rgb: "255, 154, 174"
+  color-magenta: "#a02a8c"
+  color-magenta-rgb: "160, 42, 140"
+  color-cyan: "#ff9a6c"
+  color-cyan-rgb: "255, 154, 108"
+  color-cyan-light: "#ffb894"
+  color-cyan-light-rgb: "255, 184, 148"
+  color-green: "#8a9a5c"
+  color-green-rgb: "138, 154, 92"
+  color-green-light: "#a3b277"
+  color-green-light-rgb: "163, 178, 119"
+  color-yellow: "#c9a35c"
+  color-yellow-rgb: "201, 163, 92"
+  color-orange: "#ff9a6c"
+  color-orange-rgb: "255, 154, 108"
+  color-coral: "#ff6a8a"
+  color-coral-rgb: "255, 106, 138"
+  color-teal: "#8a9a5c"
+  color-teal-rgb: "138, 154, 92"
+  color-red: "#ff6363"
+  color-red-rgb: "255, 99, 99"
+  color-text: "#c79aa6"
+  color-text-rgb: "199, 154, 166"
+  color-text-muted: "#9a7684"
+  color-text-muted-rgb: "154, 118, 132"
+  color-text-disabled: "#4a3844"
+  color-text-disabled-rgb: "74, 56, 68"
+  color-text-on-accent: "#e8b8c8"
+  color-text-on-accent-rgb: "232, 184, 200"
+  color-muted: "#6e5464"
+  color-muted-rgb: "110, 84, 100"
+  color-muted-dark: "#4a3844"
+  color-muted-dark-rgb: "74, 56, 68"
+  color-white: "#e8d8dc"
+  color-white-rgb: "232, 216, 220"
+  color-off-white: "#d8c0c8"
+  color-off-white-rgb: "216, 192, 200"
+  color-bg: "#050308"
+  color-bg-rgb: "5, 3, 8"
+  color-bg-card: "#0a070e"
+  color-bg-card-rgb: "10, 7, 14"
+  color-bg-elevated: "#120c16"
+  color-bg-elevated-rgb: "18, 12, 22"
+  color-bg-sidebar: "#0a070e"
+  color-bg-sidebar-rgb: "10, 7, 14"
+  color-divider: "#1c1220"
+  color-divider-rgb: "28, 18, 32"
+  color-glow: "#a02a8c"
+  color-glow-rgb: "160, 42, 140"
+  # ============================================
+  # CORE COLORS — purple primary, pink emphasis
+  # ============================================
+  primary-color: "#a02a8c"
+  light-primary-color: "#c96ab8"
+  dark-primary-color: "#6e1c60"
+  accent-color: "#ff9a6c"
+  light-accent-color: "#ffb894"
+  secondary-color: "#ff9a6c"
+
+  # Dashboard-facing palette aliases
+  purple-color: "#a02a8c"
+  pink-color: "#ff6a8a"
+  light-pink-color: "#ff9aae"
+  dark-pink-color: "#6e1c60"
+  magenta-color: "#a02a8c"
+  blue-color: "#ff9a6c"
+  cyan-color: "#ff9a6c"
+  green-color: "#8a9a5c"
+  yellow-color: "#c9a35c"
+  red-color: "#ff6363"
+  orange-color: "#ff9a6c"
+  coral-color: "#ff6a8a"
+  teal-color: "#8a9a5c"
+
+  # Status
+  info-color: "#ff9a6c"
+  success-color: "#8a9a5c"
+  warning-color: "#c9a35c"
+  error-color: "#ff6363"
+
+  # ============================================
+  # BACKGROUNDS
+  # ============================================
+  primary-background-color: "#050308"
+  secondary-background-color: "#0a070e"
+  card-background-color: "#0a070e"
+  ha-card-background: "#0a070e"
+  divider-color: "#1c1220"
+  paper-dialog-background-color: "#0a070e"
+  markdown-code-background-color: "#120c16"
+  code-editor-background-color: "#120c16"
+  material-background-color: "#0a070e"
+  material-secondary-background-color: "#120c16"
+  table-row-background-color: "#0a070e"
+  table-row-alternative-background-color: "#120c16"
+  data-table-background-color: "#050308"
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: "#050308"
+  ha-panel-toolbar-background: "#050308"
+  ha-data-table-background: "#050308"
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: "#120c16"
+  ha-color-form-background-hover: "#1c1220"
+  ha-color-form-background-disabled: "#050308"
+  ha-color-surface-default: "#0a070e"
+  ha-color-surface-low: "#050308"
+  ha-color-on-surface-default: "#c79aa6"
+  ha-color-border-neutral-quiet: "#1c1220"
+  ha-color-border-neutral-normal: "#4a3844"
+  ha-color-text-primary: "#c79aa6"
+  ha-color-text-secondary: "#9a7684"
+  ha-color-text-disabled: "#4a3844"
+  ha-color-text-link: "#a02a8c"
+  ha-color-focus: "#ff9a6c"
+
+  # ============================================
+  # TEXT — roles invert for the light (Dawn) variant
+  # ============================================
+  text-primary-color: "#c79aa6"
+  primary-text-color: "#c79aa6"
+  text-secondary-color: "#9a7684"
+  secondary-text-color: "#9a7684"
+  text-accent-color: "#e8b8c8"
+  text-dark-color: "#e8b8c8"
+  text-very-light-color: "#c79aa6"
+  disabled-text-color: "#4a3844"
+  app-header-text-color: "#c79aa6"
+  paper-card-header-color: "#c79aa6"
+  paper-card-header-text-color: "#c79aa6"
+  paper-font-headline_-_color: "#c79aa6"
+  paper-font-subhead_-_color: "#9a7684"
+  paper-font-body1_-_color: "#c79aa6"
+  paper-font-caption_-_color: "#9a7684"
+  paper-grey-50: "#c79aa6"
+  paper-grey-200: "#0a070e"
+
+  # ============================================
+  # SIDEBAR & HEADER
+  # ============================================
+  sidebar-background-color: "#0a070e"
+  sidebar-icon-color: "#6e5464"
+  sidebar-text-color: "#c79aa6"
+  sidebar-selected-background-color: "#120c16"
+  sidebar-selected-icon-color: "#a02a8c"
+  sidebar-selected-text-color: "#a02a8c"
+  app-header-background-color: "#050308"
+  app-header-edit-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-drawer-background-color: "#0a070e"
+  paper-drawer-text-color: "#c79aa6"
+  paper-drawer-selected-color: "#a02a8c"
+  paper-menu-background-color: "#0a070e"
+  paper-menu-color: "#c79aa6"
+  paper-menu-disabled-color: "#4a3844"
+
+  # ============================================
+  # CARDS & STATE
+  # ============================================
+  ha-card-border-radius: "8px"
+  ha-card-box-shadow: "none"
+  paper-card-background-color: "#0a070e"
+  state-icon-color: "#6e5464"
+  state-icon-active-color: "#ff9a6c"
+  state-icon-unavailable-color: "#4a3844"
+  state-on-color: "#ff9a6c"
+  state-off-color: "#4a3844"
+  state-idle-color: "#ff9a6c"
+  state-standby-color: "#ff9a6c"
+  state-unknown-color: "#6e5464"
+  paper-item-icon-color: "#6e5464"
+  paper-item-icon-active-color: "#ff9a6c"
+  paper-item-icon_-_color: "#6e5464"
+  paper-item-min-height: "36px"
+  paper-item-selected_-_background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-item-selected_-_color: "#c79aa6"
+  paper-item-hover_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused_-_background-color: rgba(var(--color-primary-rgb), 0.1)
+  paper-item-focused-before_-_opacity: "0.12"
+  paper-icon-item_-_background-color: "transparent"
+
+  # ============================================
+  # CONTROLS — sliders, switches, toggles
+  # ============================================
+  paper-slider-knob-color: "#ff9a6c"
+  paper-slider-knob-start-color: "#6e5464"
+  paper-slider-pin-color: "#ff9a6c"
+  paper-slider-active-color: "#ff9a6c"
+  paper-slider-secondary-color: "#a02a8c"
+  paper-slider-container-color: rgba(var(--color-muted-rgb), 0.4)
+  switch-checked-button-color: "#050308"
+  switch-checked-track-color: "#ff9a6c"
+  switch-unchecked-button-color: "#6e5464"
+  switch-unchecked-track-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-toggle-button-checked-button-color: "#050308"
+  paper-toggle-button-checked-bar-color: "#ff9a6c"
+  paper-toggle-button-unchecked-button-color: "#6e5464"
+  paper-toggle-button-unchecked-bar-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-active-color: "#a02a8c"
+  paper-progress-container-color: rgba(var(--color-muted-rgb), 0.4)
+  paper-progress-disabled-active-color: "#4a3844"
+  paper-progress-secondary-color: "#ff6a8a"
+  paper-spinner-color: "#a02a8c"
+  paper-spinner-layer-1-color: "#a02a8c"
+  paper-spinner-layer-2-color: "#8a9a5c"
+  paper-spinner-layer-3-color: "#ff6a8a"
+  paper-spinner-layer-4-color: "#ff9a6c"
+
+  # ============================================
+  # DROPDOWNS, MENUS & TABS
+  # ============================================
+  paper-listbox-background-color: "#0a070e"
+  paper-listbox-color: "#c79aa6"
+  paper-dropdown-menu-color: "#c79aa6"
+  paper-dropdown-menu-label-color: "#9a7684"
+  input-dropdown-icon-color: "#a02a8c"
+  mdc-select-fill-color: "#120c16"
+  mdc-select-ink-color: "#c79aa6"
+  mdc-select-label-ink-color: "#9a7684"
+  mdc-select-idle-line-color: "#a02a8c"
+  mdc-select-dropdown-icon-color: "#a02a8c"
+  mdc-select-hover-line-color: "#ff6a8a"
+  mdc-text-field-fill-color: "#120c16"
+  mdc-text-field-disabled-fill-color: "#050308"
+  mdc-text-field-ink-color: "#c79aa6"
+  mdc-text-field-label-ink-color: "#c79aa6"
+  paper-tabs-selection-bar-color: "#a02a8c"
+  paper-tab-ink: "#a02a8c"
+  paper-tabs-container-color: "transparent"
+  paper-tabs-content-container_-_background-color: "transparent"
+  paper-tabs-selection-bar_-_border-color: "#a02a8c"
+
+  # ============================================
+  # FORMS & INPUTS
+  # ============================================
+  input-background-color: "#120c16"
+  input-fill-color: "#120c16"
+  input-ink-color: "#c79aa6"
+  input-label-ink-color: "#9a7684"
+  input-disabled-ink-color: "#4a3844"
+  input-disabled-fill-color: "#050308"
+  input-idle-line-color: "#a02a8c"
+  input-hover-line-color: "#ff6a8a"
+  input-disabled-line-color: "#4a3844"
+  input-outlined-idle-border-color: "#a02a8c"
+  input-outlined-hover-border-color: "#ff6a8a"
+  input-outlined-disabled-border-color: "#4a3844"
+  paper-input-container-color: "#9a7684"
+  paper-input-container-focus-color: "#a02a8c"
+  paper-input-container-invalid-color: "#ff6363"
+  paper-input-container-input-color: "#c79aa6"
+  paper-checkbox-checkmark-color: "#e8b8c8"
+  paper-checkbox-checked-color: "#a02a8c"
+  paper-checkbox-checked-ink-color: "#a02a8c"
+  paper-checkbox-unchecked-color: "#a02a8c"
+  paper-checkbox-unchecked-ink-color: "#a02a8c"
+  paper-checkbox-label-color: "#c79aa6"
+  paper-checkbox-label-checked-color: "#c79aa6"
+  paper-checkbox-disabled-color: "#4a3844"
+  paper-checkbox-disabled-ink-color: "#4a3844"
+  mdc-checkbox-unchecked-color: "#6e5464"
+  paper-radio-button-checked-color: "#a02a8c"
+  paper-radio-button-checked-ink-color: "#a02a8c"
+  paper-radio-button-unchecked-color: "#a02a8c"
+  paper-radio-button-unchecked-ink-color: "#a02a8c"
+  paper-radio-button-label-color: "#c79aa6"
+  paper-radio-button-disabled-color: "#4a3844"
+  paper-button-active-keyboard-focus-background: rgba(var(--color-primary-rgb), 0.3)
+  paper-button-disabled-text-color: "#4a3844"
+  paper-button-disabled_-_background-color: rgba(var(--color-muted-rgb), 0.15)
+  paper-button-disabled_-_color: "#4a3844"
+  paper-button-raised-keyboard-focus_-_background-color: rgba(var(--color-primary-rgb), 0.2)
+  paper-dialog-button-color: "#a02a8c"
+
+  # ============================================
+  # MDC THEMING
+  # ============================================
+  mdc-theme-primary: "#a02a8c"
+  mdc-theme-secondary: "#ff9a6c"
+  mdc-theme-background: "#050308"
+  mdc-theme-surface: "#0a070e"
+  mdc-theme-on-primary: "#e8b8c8"
+  mdc-theme-on-secondary: "#e8b8c8"
+  mdc-theme-on-surface: "#c79aa6"
+
+  # ============================================
+  # CHIPS, DIALOGS, BADGES
+  # ============================================
+  paper-chip-background-color: "#0a070e"
+  paper-chip-icon-color: "#a02a8c"
+  paper-chip-text-color: "#c79aa6"
+  paper-chip-selected-background-color: rgba(var(--color-primary-rgb), 0.3)
+  paper-chip-selected-text-color: "#c79aa6"
+  paper-toast-background-color: "#0a070e"
+  paper-datepicker-ink-color: "#c79aa6"
+  paper-datepicker-accent-color: "#a02a8c"
+  paper-datepicker-toggled-color: "#a02a8c"
+  paper-datepicker-disabled-color: "#4a3844"
+  paper-datepicker-calendar-color: "#0a070e"
+  label-badge-red: "#ff6363"
+  label-badge-green: "#8a9a5c"
+  label-badge-blue: "#ff9a6c"
+  label-badge-yellow: "#c9a35c"
+  label-badge-gray: "#6e5464"
+  label-badge-text-color: "#c79aa6"
+  label-badge-background-color: rgba(var(--color-bg-card-rgb), 0.8)
+
+  # ============================================
+  # DOMAIN-SPECIFIC
+  # ============================================
+  energy-grid-consumption-color: "#ff6363"
+  energy-grid-return-color: "#8a9a5c"
+  energy-solar-color: "#c9a35c"
+  energy-battery-in-color: "#ff9a6c"
+  energy-battery-out-color: "#ff9a6c"
+  energy-gas-color: "#ff6363"
+  energy-water-color: "#ff9a6c"
+  history-graph-color: "#ff6a8a"
+  light-color: "#c9a35c"
+  logbook-entry-color: "#ff6a8a"
+  media-upload-hover-color: rgba(var(--color-primary-rgb), 0.3)
+  mini-media-player-base-color: "#c79aa6"
+  mini-media-player-accent-color: "#ff9a6c"
+  svg-card-presets-color: "#c79aa6"
+  weather-day-color: "#c9a35c"
+  weather-night-color: "#ff9a6c"
+  climate-heat-color: "#ff6363"
+  climate-cool-color: "#ff9a6c"
+  climate-fan-only-color: "#8a9a5c"
+  climate-auto-color: "#a02a8c"
+  climate-dry-color: "#ff9a6c"
+  climate-idle-color: "#9a7684"
+  climate-off-color: "#4a3844"
+  plant-ok-color: "#8a9a5c"
+  plant-problem-color: "#ff6363"
+  scrollbar-thumb-color: "#1c1220"
+
+  # ============================================
+  # HOUSE STYLE — flat panels, hairlines, Sora and Manrope
+  # ============================================
+  ha-card-border-width: "1px"
+  ha-card-border-color: "#1c1220"
+  app-header-border-bottom: "1px solid var(--color-divider)"
+  ha-font-family-body: '"Manrope", Roboto, Noto, sans-serif'
+  ha-font-family-heading: '"Sora", "Manrope", Roboto, Noto, sans-serif'
+  ha-card-header-font-family: var(--ha-font-family-heading)
+
+  # ============================================
+  # SILK — variables for dashboards and cards
+  # ============================================
+  silk-style: "ember"
+  silk-bg: "#050308"
+  silk-panel: "#0a070e"
+  silk-raise: "#120c16"
+  silk-line: "#1c1220"
+  silk-line-strong: "#2a1a2e"
+  silk-fg: "#c79aa6"
+  silk-dim: "#6e5464"
+  silk-mute: "#4a3844"
+  silk-purple: "#a02a8c"
+  silk-cyan: "#ff9a6c"
+  silk-coral: "#ff6a8a"
+  silk-yellow: "#c9a35c"
+  silk-green: "#8a9a5c"
+  silk-red: "#ff6363"
+  silk-on-accent: "#e8b8c8"
+  silk-select: "#5a1a52"
+  silk-select-ink: "#e8b8c8"
+  silk-foil: "0"
+  silk-scan: "0"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "0.5"
+  silk-pixel-saturation: "0.75"
+  modes:
+    dark: {}
+
+SilkCircuit Auto:
   # ============================================
   # CORE COLORS — purple primary, pink emphasis
   # ============================================
@@ -2201,6 +3506,27 @@ SilkCircuit Auto:
   table-row-background-color: var(--color-bg-card)
   table-row-alternative-background-color: var(--color-bg-elevated)
   data-table-background-color: var(--color-bg)
+
+  # Panel surfaces (Home Assistant 2026.11+). Older releases ignore these.
+  ha-panel-background: var(--color-bg)
+  ha-panel-toolbar-background: var(--color-bg)
+  ha-data-table-background: var(--color-bg)
+
+  # Form fields and surfaces of the post-Material components. Without these
+  # the search and text inputs fall back to a neutral grey fill.
+  ha-color-form-background: var(--color-bg-elevated)
+  ha-color-form-background-hover: var(--color-divider)
+  ha-color-form-background-disabled: var(--color-bg)
+  ha-color-surface-default: var(--color-bg-card)
+  ha-color-surface-low: var(--color-bg)
+  ha-color-on-surface-default: var(--color-text)
+  ha-color-border-neutral-quiet: var(--color-divider)
+  ha-color-border-neutral-normal: var(--color-muted-dark)
+  ha-color-text-primary: var(--color-text)
+  ha-color-text-secondary: var(--color-text-muted)
+  ha-color-text-disabled: var(--color-text-disabled)
+  ha-color-text-link: var(--color-primary)
+  ha-color-focus: var(--color-cyan)
 
   # ============================================
   # TEXT — roles invert for the light (Dawn) variant
@@ -2423,101 +3749,32 @@ SilkCircuit Auto:
   scrollbar-thumb-color: var(--color-divider)
 
   # ============================================
-  # CARD-MOD — the electric layer (glow, gradients)
+  # SILK — variables for dashboards and cards
   # ============================================
-  card-mod-root: |
-    :root {
-      --sc-glow: rgba(var(--color-glow-rgb), 0.3);
-      --sc-glow-strong: rgba(var(--color-glow-rgb), 0.5);
-      --sc-border: rgba(var(--color-primary-rgb), 0.2);
-      --sc-border-light: rgba(var(--color-primary-rgb), 0.3);
-      --sc-shadow-normal: rgba(0, 0, 0, 0.3);
-      --sc-shadow-strong: rgba(0, 0, 0, 0.5);
-    }
-    ha-sidebar {
-      background: linear-gradient(to bottom, var(--color-bg-sidebar), var(--color-bg)) !important;
-      border-right: 1px solid var(--sc-border);
-      box-shadow: 3px 0 15px var(--sc-shadow-strong);
-    }
-    [role="heading"], div.header {
-      color: var(--color-text) !important;
-      text-shadow: 0 0 8px var(--sc-glow) !important;
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-bg); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb { background: var(--color-divider); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sc-glow-strong); }
-    ha-card { transition: all 0.3s ease; }
-    ha-card:hover {
-      box-shadow: 0 5px 15px var(--sc-shadow-normal), 0 0 15px var(--sc-glow-strong) !important;
-      transform: translateY(-2px);
-    }
-  card-mod-card: |
-    ha-card { border: 1px solid var(--sc-border-light); }
-    .card-header { text-shadow: 0 0 8px var(--sc-glow); }
-    .card-content { padding: 16px; }
-    .entity-row { position: relative; overflow: hidden; }
-    .entity-row:after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--sc-border-light), transparent);
-    }
-  card-mod-view: |
-    .type-custom-button-card,
-    .type-entities,
-    .type-custom-hui-entities-card,
-    .type-history-graph,
-    .type-media-control,
-    .type-weather-forecast {
-      --ha-card-box-shadow: 0 2px 5px 0 var(--sc-shadow-normal);
-      --ha-card-border-radius: 12px;
-      --ha-card-background: var(--card-background-color);
-      margin-bottom: 10px;
-    }
-    .column > * { margin-bottom: 12px; }
-    #view {
-      background-image: radial-gradient(circle at 50% 50%, var(--sc-glow), rgba(0, 0, 0, 0) 70%);
-    }
-  card-mod-more-info: |
-    .mdc-dialog .mdc-dialog__container .mdc-dialog__surface {
-      border: 1px solid var(--sc-border-light);
-      box-shadow: 0 0 20px var(--sc-glow);
-      background: linear-gradient(145deg, var(--card-background-color), var(--primary-background-color));
-    }
-    .mdc-dialog .mdc-dialog__scrim {
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      background: rgba(0, 0, 0, 0.5) !important;
-    }
-    .mdc-dialog .mdc-dialog__title {
-      color: var(--color-text);
-      text-shadow: 0 0 8px var(--sc-glow);
-    }
-    .mdc-dialog .mdc-dialog__actions button { color: var(--color-pink); }
-    .mdc-dialog__container { filter: drop-shadow(0 0 10px var(--sc-border)); }
-  card-mod-button: |
-    ha-icon-button, ha-button {
-      color: var(--color-pink);
-      transition: all 0.2s ease;
-    }
-    ha-icon-button:hover, ha-button:hover {
-      color: var(--color-pink-light);
-      filter: brightness(1.2) drop-shadow(0 0 5px var(--sc-glow-strong));
-    }
-  card-mod-form: |
-    ha-textfield, ha-selector, ha-select {
-      --mdc-theme-primary: var(--color-primary);
-    }
-    ha-textfield:focus-within, ha-selector:focus-within, ha-select:focus-within {
-      --mdc-theme-primary: var(--color-pink);
-    }
-    ha-form-actions mwc-button {
-      --mdc-theme-primary: var(--color-primary);
-    }
+  silk-style: "classic"
+  silk-bg: var(--color-bg)
+  silk-panel: var(--color-bg-card)
+  silk-raise: var(--color-bg-elevated)
+  silk-line: var(--color-divider)
+  silk-line-strong: var(--color-muted-dark)
+  silk-fg: var(--color-text)
+  silk-dim: var(--color-muted)
+  silk-mute: var(--color-muted-dark)
+  silk-purple: var(--color-primary)
+  silk-cyan: var(--color-cyan)
+  silk-coral: var(--color-coral)
+  silk-yellow: var(--color-yellow)
+  silk-green: var(--color-green)
+  silk-red: var(--color-red)
+  silk-on-accent: var(--color-text-on-accent)
+  silk-select: var(--color-primary)
+  silk-select-ink: var(--color-text-on-accent)
+  silk-foil: "1"
+  silk-scan: "1"
+  silk-grid: "0"
+  silk-ticks: "0"
+  silk-pixel-brightness: "1"
+  silk-pixel-saturation: "1"
   modes:
     dark:
       # SilkCircuit neon palette
@@ -2579,6 +3836,12 @@ SilkCircuit Auto:
       color-divider-rgb: "51, 43, 77"
       color-glow: "#ff6ac1"
       color-glow-rgb: "255, 106, 193"
+      primary-color: "#e135ff"
+      accent-color: "#ff6ac1"
+      primary-text-color: "#f8f8f2"
+      secondary-text-color: "#c9c2e6"
+      primary-background-color: "#12101a"
+      card-background-color: "#1a162a"
     light:
       # SilkCircuit dawn palette
       color-primary: "#7e2bd5"
@@ -2639,4 +3902,10 @@ SilkCircuit Auto:
       color-divider-rgb: "224, 214, 245"
       color-glow: "#b40077"
       color-glow-rgb: "180, 0, 119"
+      primary-color: "#7e2bd5"
+      accent-color: "#b40077"
+      primary-text-color: "#2b2540"
+      secondary-text-color: "#5a4d6e"
+      primary-background-color: "#faf8ff"
+      card-background-color: "#ffffff"
 
